@@ -19,6 +19,7 @@ const nextConfig: NextConfig = {
   },
   experimental: {
     optimizePackageImports: ["@hugeicons/core-free-icons"],
+    agentUpgrade: "security",
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];
