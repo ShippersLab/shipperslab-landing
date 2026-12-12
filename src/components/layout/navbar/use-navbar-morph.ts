@@ -4,9 +4,9 @@ import { type RefObject } from "react";
 
 import { gsap, ScrollTrigger, useGSAP } from "@/lib/animation/gsap";
 
-const MORPH_DISTANCE = 160;
+const MORPH_DISTANCE = 120;
 const REDUCED_THRESHOLD = 24;
-const PILL_MAX_WIDTH = 760;
+const PILL_MAX_WIDTH = 660;
 
 function buildMorph(header: HTMLElement) {
   const width = () => {
@@ -16,26 +16,20 @@ function buildMorph(header: HTMLElement) {
 
   return gsap
     .timeline({ defaults: { ease: "none" }, paused: true })
-    .fromTo(header, { paddingTop: 24 }, { paddingTop: 12 }, 0)
+    .fromTo(header, { paddingTop: 32 }, { paddingTop: 16 }, 0)
     .fromTo(
       "[data-nav-bar]",
       { width, paddingInline: 0 },
-      { width: () => Math.min(PILL_MAX_WIDTH, width()), paddingInline: 20 },
+      { width: () => Math.min(PILL_MAX_WIDTH, width()), paddingInline: 16 },
       0,
     )
-    .fromTo("[data-nav-row]", { height: 48 }, { height: 44 }, 0)
     .fromTo(
       "[data-nav-glass]",
       { opacity: 0, borderRadius: 0 },
       { opacity: 1, borderRadius: 9999 },
       0,
     )
-    .fromTo(
-      "[data-nav-cta]",
-      { height: 48, paddingInline: 32, borderRadius: 6 },
-      { height: 36, paddingInline: 20, borderRadius: 9999 },
-      0,
-    );
+    .fromTo("[data-nav-cta]", { borderRadius: 6 }, { borderRadius: 9999 }, 0);
 }
 
 export function useNavbarMorph(scope: RefObject<HTMLElement | null>) {
@@ -49,7 +43,7 @@ export function useNavbarMorph(scope: RefObject<HTMLElement | null>) {
         ScrollTrigger.create({
           start: 0,
           end: MORPH_DISTANCE,
-          scrub: 0.4,
+          scrub: 0.6,
           invalidateOnRefresh: true,
           animation: buildMorph(header),
         });

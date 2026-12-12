@@ -33,7 +33,7 @@ export function Navbar() {
     <>
       <header
         ref={headerRef}
-        className="fixed inset-x-0 top-0 z-50 animate-navbar-in px-6 pt-6 sm:px-10 lg:px-14"
+        className="fixed inset-x-0 top-0 z-50 animate-navbar-in px-6 pt-8 sm:px-10 lg:px-14"
       >
         <div data-nav-bar className="relative mx-auto w-full">
           <div
@@ -41,8 +41,8 @@ export function Navbar() {
             data-nav-glass
             className="pointer-events-none absolute inset-0 border border-border bg-paper/75 opacity-0 backdrop-blur-md [@media(prefers-reduced-transparency:reduce)]:bg-paper [@media(prefers-reduced-transparency:reduce)]:backdrop-blur-none"
           />
-          <div data-nav-row className="relative flex h-12 items-center justify-between gap-6">
-            <div className="flex items-center gap-10">
+          <div data-nav-row className="relative flex h-14 items-center justify-between gap-6">
+            <div className="flex items-center gap-8">
               <LocalizedLink
                 href="/"
                 aria-label={site.name}
@@ -58,7 +58,7 @@ export function Navbar() {
                 />
               </LocalizedLink>
 
-              <nav className="hidden items-center gap-6 md:flex">
+              <nav className="hidden items-center gap-5 md:flex">
                 {NAV_LINKS.map((link) =>
                   link.kind === "anchor" ? (
                     <a key={link.key} href={localizePath(link.href, locale)} className={LINK_CLASS}>
@@ -79,13 +79,13 @@ export function Navbar() {
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={cn(LINK_CLASS, "hidden px-6 lg:block")}
+                  className={cn(LINK_CLASS, "hidden px-4 lg:block")}
                 >
                   {messages.nav.contact}
                   <span className="sr-only">({messages.common.opensNewTab})</span>
                 </a>
               ) : (
-                <LocalizedLink href="/empecemos" className={cn(LINK_CLASS, "hidden px-6 lg:block")}>
+                <LocalizedLink href="/empecemos" className={cn(LINK_CLASS, "hidden px-4 lg:block")}>
                   {messages.nav.contact}
                 </LocalizedLink>
               )}
@@ -96,7 +96,7 @@ export function Navbar() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(
-                  "hidden h-12 items-center rounded-md bg-accent px-8 text-sm font-medium whitespace-nowrap text-white transition-colors duration-200 ease-out hover:bg-accent/90 md:flex",
+                  "hidden h-11 items-center rounded-md bg-accent px-6 text-sm font-medium whitespace-nowrap text-white transition-colors duration-200 ease-out hover:bg-accent/90 md:flex",
                   FOCUS,
                 )}
               >
