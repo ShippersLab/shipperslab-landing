@@ -1,7 +1,5 @@
 import { type StaticImageData } from "next/image";
 
-import { TagTabs } from "@/components/sections/casos/tag-tabs";
-import { ArrowUpRightIcon } from "@/components/ui/icons";
 import { SkeletonImage } from "@/components/ui/skeleton/skeleton-image";
 import { LocalizedLink } from "@/i18n/link";
 
@@ -27,10 +25,9 @@ export function ProjectCard({
   return (
     <LocalizedLink
       href={href}
-      className="group flex h-full flex-col rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+      className="group flex h-full flex-col rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
     >
-      <TagTabs tags={tags} />
-      <div className="relative aspect-video overflow-hidden rounded-lg">
+      <div className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-border">
         <SkeletonImage
           src={image}
           alt={imageAlt}
@@ -38,17 +35,15 @@ export function ProjectCard({
           preload={priority}
           fetchPriority={priority ? "high" : "auto"}
           quality={90}
-          sizes="(min-width: 1200px) 544px, (min-width: 768px) calc((100vw - 112px) / 2), 100vw"
+          sizes="(min-width: 1100px) 520px, (min-width: 640px) calc((100vw - 72px) / 2), 100vw"
           className="object-cover"
         />
       </div>
-      <div className="mt-6 flex flex-1 items-start justify-between gap-8">
-        <div>
-          <h2 className="font-heading text-2xl text-ink">{title}</h2>
-          <p className="mt-2 text-base text-muted">{summary}</p>
-        </div>
-        <ArrowUpRightIcon className="mt-1 size-6 shrink-0 text-muted transition-[color,translate] duration-200 ease-out group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-ink" />
-      </div>
+      <p className="mt-5 text-sm text-muted">{tags.slice(0, 2).join(" · ")}</p>
+      <h2 className="mt-1 font-sans text-lg font-medium text-ink transition-colors duration-200 ease-out group-hover:text-muted">
+        {title}
+      </h2>
+      <p className="mt-2 line-clamp-2 text-base text-muted">{summary}</p>
     </LocalizedLink>
   );
 }

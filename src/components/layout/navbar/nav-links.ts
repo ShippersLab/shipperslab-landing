@@ -1,5 +1,5 @@
 export type NavLink = {
-  key: "services" | "casos" | "events";
+  key: "services" | "casos";
   href: string;
   kind: "anchor" | "page";
 };
@@ -7,5 +7,4 @@ export type NavLink = {
 export const NAV_LINKS: readonly NavLink[] = [
   { key: "services", href: "/#servicios", kind: "anchor" },
   { key: "casos", href: "/casos", kind: "page" },
-  { key: "events", href: "/eventos", kind: "page" },
 ];

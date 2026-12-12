@@ -1669,5 +1669,74 @@
     "ctaButton": "Tell us your problem",
     "home": "Home",
     "readingTime": "{minutes} min read"
+  },
+  "home": {
+    "hero": {
+      "title": "ShippersLab",
+      "lead": "Custom software for small businesses and shops.",
+      "description": "We design and build management systems, AI agents, automations and products from scratch.",
+      "employersLine": "A team of engineers who worked at",
+      "primaryCta": "Message us on WhatsApp",
+      "secondaryCta": "See our work",
+      "imageAlt": "A human hand and a robotic hand about to touch fingertips, drawn in orange line work on a white background",
+      "scrollHint": "What we do"
+    },
+    "services": {
+      "title": "Software that runs your business.",
+      "description": "Four ways we help, depending on where you are today.",
+      "items": [
+        {
+          "id": "systems",
+          "title": "Custom management systems",
+          "description": "Stock, orders, cash and appointments in one place, built around how your business works."
+        },
+        {
+          "id": "presence",
+          "title": "Websites, booking and catalogs",
+          "description": "Let customers find you, book an appointment or place an order without the back and forth."
+        },
+        {
+          "id": "bots",
+          "title": "WhatsApp bots and AI agents",
+          "description": "Answer questions and take orders around the clock. We flag you when a person is needed."
+        },
+        {
+          "id": "integrations",
+          "title": "Integrations with what you use",
+          "description": "We connect WhatsApp, spreadsheets and invoicing so you enter each piece of data once."
+        }
+      ]
+    },
+    "projects": {
+      "title": "What we have built.",
+      "description": "Our own products in production and projects we designed end to end.",
+      "allCta": "See all work",
+      "items": [
+        {
+          "id": "eventops",
+          "title": "EventOps",
+          "headline": "Operations for event companies.",
+          "description": "Calendar, staff and finances in one system. Event companies use it every day."
+        },
+        {
+          "id": "tuturnero",
+          "title": "Tuturnero",
+          "headline": "Online booking with no fees.",
+          "description": "A booking page with a link and QR code. Customers book without creating an account."
+        },
+        {
+          "id": "estacionar",
+          "title": "Estacionar",
+          "headline": "A parking space marketplace.",
+          "description": "Brand, web app and landing page to rent parking spots by city. Not launched yet."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Tell us what your business needs.",
+      "description": "The first call is free and takes 30 minutes. We tell you whether we can help and how.",
+      "primary": "Message us on WhatsApp",
+      "secondary": "Send us an email"
+    }
   }
 }

@@ -1,5 +1,4 @@
 import { PlusIcon } from "@/components/ui/icons";
-import { TextureButton } from "@/components/ui/button/texture-button";
 import { LocalizedLink } from "@/i18n/link";
 
 type SoonCardProps = {
@@ -10,15 +9,16 @@ type SoonCardProps = {
 
 export function SoonCard({ title, description, cta }: SoonCardProps) {
   return (
-    <div className="flex flex-col items-center rounded-lg border border-dashed border-muted/35 px-6 py-16 text-center sm:py-20">
-      <span className="flex size-12 items-center justify-center rounded-md border border-muted/35">
-        <PlusIcon className="size-6 text-muted" />
-      </span>
-      <h2 className="mt-6 font-heading text-2xl text-ink">{title}</h2>
-      <p className="mt-2 max-w-sm text-base text-muted">{description}</p>
-      <TextureButton asChild variant="primary" size="square" className="mt-8 w-full sm:w-auto">
-        <LocalizedLink href="/empecemos">{cta}</LocalizedLink>
-      </TextureButton>
-    </div>
+    <LocalizedLink
+      href="/empecemos"
+      className="group flex h-full flex-col rounded-2xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+    >
+      <div className="flex aspect-[16/10] items-center justify-center rounded-2xl border border-dashed border-border transition-colors duration-200 ease-out group-hover:border-muted">
+        <PlusIcon className="size-8 text-muted" />
+      </div>
+      <p className="mt-5 text-sm text-muted">{cta}</p>
+      <h2 className="mt-1 font-sans text-lg font-medium text-ink">{title}</h2>
+      <p className="mt-2 line-clamp-2 text-base text-muted">{description}</p>
+    </LocalizedLink>
   );
 }

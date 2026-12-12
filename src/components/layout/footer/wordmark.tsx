@@ -21,7 +21,7 @@ export function Wordmark() {
         y="152"
         textLength="1000"
         lengthAdjust="spacingAndGlyphs"
-        className="font-heading text-[200px] font-medium tracking-heading"
+        className="font-display text-[200px] tracking-display"
       >
         ShippersLab
       </text>

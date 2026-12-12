@@ -9,9 +9,10 @@
   --color-border: var(--border);
   --color-surface: var(--surface);
 
-  --font-sans: var(--font-geist-sans), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
   --font-mono: var(--font-dm-mono), monospace;
-  --font-heading: var(--font-hanken-grotesk), var(--font-geist-sans), sans-serif;
+  --font-heading: var(--display-face);
+  --font-display: var(--display-face);
 
   --text-hero: clamp(2.5rem, 6vw, 5rem);
   --text-hero--line-height: 0.96;
@@ -23,17 +24,18 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
   --tracking-hero: -0.06em;
-  --tracking-heading: -0.045em;
+  --tracking-heading: -0.02em;
+  --tracking-display: -0.025em;
   --tracking-label: 0.12em;
 
   --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;
-  --radius-xl: 8px;
-  --radius-2xl: 8px;
-  --radius-3xl: 8px;
-  --radius-4xl: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-4xl: 24px;
 
   --shadow-2xs: none;
   --shadow-xs: none;
@@ -44,16 +46,18 @@
   --shadow-2xl: none;
 
   --container-content: 75rem;
+  --container-narrow: 66rem;
   --spacing-section: 112px;
 }
 
 :root {
   --accent: #fe5634;
   --ink: #0b0f1a;
-  --paper: #fefefe;
-  --muted: #5f6777;
-  --border: #e0e3e9;
+  --paper: #faf9f6;
+  --muted: #6b6a67;
+  --border: #e9e5de;
   --surface: #ffffff;
+  --display-face: var(--font-geist-serif), Georgia, serif;
 }
 
 @layer base {
@@ -66,7 +70,7 @@
   h2,
   h3 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: var(--tracking-heading);
     line-height: 1.05;
   }
@@ -300,7 +304,7 @@ body [data-rmiz-modal-overlay="hidden"] {
 
   & h2 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: var(--tracking-heading);
     font-size: 1.625rem;
     line-height: 1.15;
@@ -312,7 +316,7 @@ body [data-rmiz-modal-overlay="hidden"] {
 
   & h3 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: var(--tracking-heading);
     font-size: 1.25rem;
     line-height: 1.2;
@@ -373,4 +377,38 @@ body [data-rmiz-modal-overlay="hidden"] {
   & code {
     border-radius: var(--radius-sm);
   }
+}
+
+@keyframes hero-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+    filter: blur(6px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes hero-rise-soft {
+  from {
+    transform: translateY(12px);
+    filter: blur(6px);
+  }
+
+  to {
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@utility animate-hero-rise {
+  animation: hero-rise 0.7s var(--ease-out) both;
+}
+
+@utility animate-hero-rise-soft {
+  animation: hero-rise-soft 0.7s var(--ease-out) both;
 }

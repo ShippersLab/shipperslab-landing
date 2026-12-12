@@ -5,7 +5,6 @@ import { getMessages } from "@/i18n/get-messages";
 import { localizedUrl } from "@/i18n/paths";
 import { getOrganizationCopy, organizationIdentity } from "@/lib/seo/shared/organization";
 import { plainText, singleLine } from "@/lib/seo/shared/text";
-import { buildFaqPage } from "@/lib/seo/structured-data/pages";
 import { ORGANIZATION_ID, websiteId } from "@/lib/seo/structured-data/shared";
 import { site, team } from "@/lib/site";
 
@@ -83,10 +82,6 @@ export function buildHomeStructuredData(lang: Locale): Graph {
 
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      organization,
-      website,
-      buildFaqPage(`${localizedUrl("/", lang)}/`, messages.faq.items, lang),
-    ],
+    "@graph": [organization, website],
   };
 }

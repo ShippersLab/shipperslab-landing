@@ -1,29 +1,18 @@
 "use client";
 
 import Image from "next/image";
-import { Fragment, type ReactNode } from "react";
 
 import { Wordmark } from "@/components/layout/footer/wordmark";
 import { LanguageToggle } from "@/components/layout/language-toggle";
-import { Container } from "@/components/ui/section/container";
-import { buildWhatsAppUrl } from "@/lib/contact/message";
 import { LocalizedLink } from "@/i18n/link";
 import { useI18n } from "@/i18n/provider";
-import { PEDIDOS_PATH, serviceRoutes, TIENDANUBE_PATH } from "@/lib/services";
+import { buildWhatsAppUrl } from "@/lib/contact/message";
 import { site } from "@/lib/site";
 
 const YEAR = new Date().getFullYear();
 
 const LINK_CLASS =
   "rounded-sm text-sm text-muted transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
-
-const EXPLORE_LINKS = [
-  { key: "empecemos", href: "/empecemos" },
-  { key: "como-trabajamos", href: "/como-trabajamos" },
-  { key: "casos", href: "/casos" },
-  { key: "eventos", href: "/eventos" },
-  { key: "blog", href: "/blog" },
-] as const;
 
 export function Footer() {
   const { messages } = useI18n();
@@ -32,12 +21,12 @@ export function Footer() {
 
   return (
     <footer className="overflow-hidden border-t border-border">
-      <Container>
-        <div className="flex flex-col gap-10 py-12 sm:flex-row sm:justify-between">
+      <div className="mx-auto w-full max-w-narrow px-4 sm:px-6">
+        <div className="flex flex-col gap-8 py-12 sm:flex-row sm:items-start sm:justify-between">
           <div className="flex flex-col gap-4">
             <LocalizedLink href="/" aria-label={site.name} className="w-fit">
               <Image
-                src="/logo/black.svg"
+                src="/logo/accent.svg"
                 alt="ShippersLab logo"
                 width={44}
                 height={24}
@@ -48,41 +37,7 @@ export function Footer() {
             <p className="max-w-sm text-sm text-muted">{footer.tagline}</p>
           </div>
 
-          <FooterColumn title={footer.servicesTitle}>
-            {serviceRoutes.map((route) => (
-              <Fragment key={route.slug}>
-                <li>
-                  <LocalizedLink href={`/${route.slug}`} className={LINK_CLASS}>
-                    {footer.links[route.slug]}
-                  </LocalizedLink>
-                </li>
-                {route.slug === "sistemas-de-gestion" ? (
-                  <li>
-                    <LocalizedLink href={PEDIDOS_PATH} className={LINK_CLASS}>
-                      {footer.links.pedidos}
-                    </LocalizedLink>
-                  </li>
-                ) : null}
-              </Fragment>
-            ))}
-            <li>
-              <LocalizedLink href={TIENDANUBE_PATH} className={LINK_CLASS}>
-                {footer.links.tiendanube}
-              </LocalizedLink>
-            </li>
-          </FooterColumn>
-
-          <FooterColumn title={footer.exploreTitle}>
-            {EXPLORE_LINKS.map((link) => (
-              <li key={link.key}>
-                <LocalizedLink href={link.href} className={LINK_CLASS}>
-                  {footer.links[link.key]}
-                </LocalizedLink>
-              </li>
-            ))}
-          </FooterColumn>
-
-          <FooterColumn title={site.name}>
+          <ul className="flex flex-wrap gap-x-6 gap-y-3 sm:justify-end">
             <li>
               <a href={`mailto:${site.emails.contact}`} className={LINK_CLASS}>
                 {site.emails.contact}
@@ -113,16 +68,6 @@ export function Footer() {
             </li>
             <li>
               <a
-                href={site.social.x}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={LINK_CLASS}
-              >
-                X
-              </a>
-            </li>
-            <li>
-              <a
                 href={site.social.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -131,7 +76,7 @@ export function Footer() {
                 LinkedIn
               </a>
             </li>
-          </FooterColumn>
+          </ul>
         </div>
 
         <div className="flex flex-col gap-4 border-t border-border py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
@@ -142,16 +87,7 @@ export function Footer() {
         </div>
 
         <Wordmark />
-      </Container>
+      </div>
     </footer>
-  );
-}
-
-function FooterColumn({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <div className="flex flex-col gap-3">
-      <p className="text-sm text-ink">{title}</p>
-      <ul className="flex flex-col gap-2">{children}</ul>
-    </div>
   );
 }

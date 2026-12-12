@@ -1669,5 +1669,74 @@
     "ctaButton": "Contanos tu problema",
     "home": "Inicio",
     "readingTime": "{minutes} min de lectura"
+  },
+  "home": {
+    "hero": {
+      "title": "ShippersLab",
+      "lead": "Software a medida para pymes y comercios.",
+      "description": "Diseñamos y construimos sistemas de gestión, agentes de IA, automatizaciones y productos desde cero.",
+      "employersLine": "Un equipo de ingenieros que trabajó en",
+      "primaryCta": "Escribinos por WhatsApp",
+      "secondaryCta": "Ver casos",
+      "imageAlt": "Una mano humana y una mano robótica a punto de tocarse con la punta de los dedos, dibujadas en trazo naranja sobre fondo blanco",
+      "scrollHint": "Qué hacemos"
+    },
+    "services": {
+      "title": "Software que ordena tu negocio.",
+      "description": "Cuatro formas de ayudarte, según dónde estés hoy.",
+      "items": [
+        {
+          "id": "systems",
+          "title": "Sistemas de gestión a medida",
+          "description": "Stock, pedidos, caja y turnos en un solo lugar, armado según cómo trabaja tu negocio."
+        },
+        {
+          "id": "presence",
+          "title": "Webs, turneros y catálogos",
+          "description": "Que tus clientes te encuentren, reserven un turno o te hagan un pedido sin vueltas."
+        },
+        {
+          "id": "bots",
+          "title": "Bots de WhatsApp y agentes de IA",
+          "description": "Respondé consultas y tomá pedidos a toda hora. Te avisamos cuando hace falta una persona."
+        },
+        {
+          "id": "integrations",
+          "title": "Integraciones con lo que ya usás",
+          "description": "Conectamos WhatsApp, planillas y facturación para que cargues cada dato una sola vez."
+        }
+      ]
+    },
+    "projects": {
+      "title": "Lo que ya construimos.",
+      "description": "Productos propios en producción y proyectos que diseñamos de punta a punta.",
+      "allCta": "Ver todos los casos",
+      "items": [
+        {
+          "id": "eventops",
+          "title": "EventOps",
+          "headline": "Gestión para empresas de eventos.",
+          "description": "Calendario, personal y finanzas en un solo sistema. Lo usan empresas de eventos."
+        },
+        {
+          "id": "tuturnero",
+          "title": "Tuturnero",
+          "headline": "Turnos online sin comisión.",
+          "description": "Una página de reservas con link y QR. Tus clientes reservan sin crear una cuenta."
+        },
+        {
+          "id": "estacionar",
+          "title": "Estacionar",
+          "headline": "Un marketplace de cocheras.",
+          "description": "Marca, web app y landing para alquilar cocheras por ciudad. Todavía no está lanzado."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Contanos qué necesita tu negocio.",
+      "description": "La primera llamada es gratis y dura 30 minutos. Te decimos si podemos ayudarte y cómo.",
+      "primary": "Escribinos por WhatsApp",
+      "secondary": "Mandanos un mail"
+    }
   }
 }

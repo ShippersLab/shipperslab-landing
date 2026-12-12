@@ -53,6 +53,7 @@ export function buildHomeMetadata(lang: Locale): Metadata {
   const url = localizedUrl("/", lang);
 
   return {
+    title: { absolute: site.name },
     alternates: {
       canonical: url,
       languages: languageAlternates("/"),
