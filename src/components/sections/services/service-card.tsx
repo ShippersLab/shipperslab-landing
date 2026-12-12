@@ -1,52 +1,83 @@
 "use client";
 
-import Image from "next/image";
-import { motion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 
-import { ServiceMock } from "@/components/sections/services/service-mock";
-import { SERVICE_IMAGES, type Locale } from "@/components/sections/services/mocks";
+import { EASE_OUT } from "@/components/sections/services/demos/motion-presets";
+import { ServiceVisual, type ServiceId } from "@/components/sections/services/service-visual";
+import { DiaTextReveal } from "@/components/ui/animation/dia-text-reveal";
+import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
+import { WordReveal } from "@/components/ui/animation/word-reveal";
+import { CheckIcon } from "@/components/ui/icons";
+import { cn } from "@/lib/utils";
 
 type ServiceCardProps = {
-  id: string;
+  id: ServiceId;
   index: number;
+  label: string;
   title: string;
   description: string;
-  locale: Locale;
+  benefits: readonly string[];
 };
 
-const WIDE_IDS = ["systems", "integrations"];
-
-export function ServiceCard({ id, index, title, description, locale }: ServiceCardProps) {
-  const wide = WIDE_IDS.includes(id);
+export function ServiceCard({ id, index, label, title, description, benefits }: ServiceCardProps) {
+  const reverse = index % 2 === 1;
+  const reduce = useReducedMotion();
 
   return (
-    <motion.li
-      initial={{ opacity: 0, y: 16 }}
-      whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, margin: "0px 0px -10% 0px" }}
-      transition={{ duration: 0.6, ease: [0.23, 1, 0.32, 1], delay: (index % 2) * 0.08 }}
-      className={`group flex flex-col overflow-hidden rounded-3xl border border-border bg-surface ${
-        wide ? "md:col-span-2" : ""
-      }`}
+    <li
+      className={cn(
+        "grid items-center gap-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] md:gap-16 lg:gap-24",
+        reverse && "md:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)]",
+      )}
     >
-      <div className="relative h-64 w-full overflow-hidden lg:h-72">
-        <Image
-          src={SERVICE_IMAGES[id]}
-          alt=""
-          fill
-          sizes={wide ? "(min-width: 1024px) 704px, 100vw" : "(min-width: 1024px) 344px, 100vw"}
-          className="object-cover transition-transform duration-500 ease-out motion-reduce:transition-none [@media(hover:hover)]:group-hover:scale-[1.03]"
-        />
-        <div className="absolute inset-0 flex items-center justify-center p-4 sm:p-8">
-          <ServiceMock id={id} locale={locale} />
-        </div>
+      <div className={cn("w-full", reverse && "md:order-2")}>
+        <ServiceVisual id={id} from={reverse ? "right" : "left"} />
       </div>
-      <div className="p-6 sm:p-8">
-        <h3 className="text-balance font-display text-2xl leading-[1.15] tracking-display">
-          {title}
+      <div className="flex max-w-md flex-col items-start">
+        <motion.span
+          initial={reduce ? false : { opacity: 0, y: 14, scale: 0.9, filter: "blur(6px)" }}
+          whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+          viewport={{ once: true, margin: "0px 0px -12% 0px" }}
+          transition={{ duration: 0.7, ease: EASE_OUT }}
+          className="inline-flex origin-left rounded-full bg-accent px-3.5 py-1.5 text-sm font-medium text-paper"
+        >
+          {label}
+        </motion.span>
+        <h3 className="mt-7 font-display text-3xl leading-tight tracking-display text-balance sm:text-4xl">
+          <DiaTextReveal
+            as="span"
+            text={title}
+            colors={["var(--accent)"]}
+            textColor="var(--ink)"
+            duration={0.9}
+            delay={0.12}
+            inViewMargin="0px 0px -10% 0px"
+            className="inline"
+          />
         </h3>
-        <p className="mt-3 max-w-md text-base text-muted">{description}</p>
+        <WordReveal
+          text={description}
+          delay={0.3}
+          className="mt-5 text-base text-muted sm:text-lg"
+        />
+        <StaggerReveal
+          as="ul"
+          delay={0.5}
+          className="mt-10 flex w-full flex-col border-t border-border"
+        >
+          {benefits.map((benefit) => (
+            <li
+              key={benefit}
+              className="flex items-center gap-3 border-b border-border py-3.5 text-base text-ink"
+            >
+              <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-accent/15 text-ink">
+                <CheckIcon size={12} />
+              </span>
+              {benefit}
+            </li>
+          ))}
+        </StaggerReveal>
       </div>
-    </motion.li>
+    </li>
   );
 }

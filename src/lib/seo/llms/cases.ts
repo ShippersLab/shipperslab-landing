@@ -3,6 +3,7 @@ import { type ProjectSlug } from "@/lib/projects";
 import {
   bullets,
   canonical,
+  contactUrl,
   heading,
   joinBlocks,
   labeled,
@@ -38,7 +39,7 @@ export function buildCasos() {
     copy.soon.description,
     heading(3, copy.ctaTitle),
     copy.ctaDescription,
-    `[${copy.ctaButton}](${canonical("/empecemos")})`,
+    `[${copy.ctaButton}](${contactUrl()})`,
   ]);
 }
 

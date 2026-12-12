@@ -17,7 +17,7 @@ import {
 import {
   absoluteUrl,
   bullets,
-  canonical,
+  contactUrl,
   heading,
   joinBlocks,
   labeled,
@@ -97,12 +97,13 @@ export function buildBlogPost(slug: BlogSlug) {
     ...post.faq.items.map((item) => joinBlocks([heading(4, item.question), item.answer])),
     heading(3, post.ctaTitle),
     post.ctaDescription,
-    `[${post.ctaButton}](${canonical("/empecemos")})`,
-    heading(3, post.related.title),
-    bullets(
-      post.related.links.map(
-        (item) => `[${item.label}](${absoluteUrl(item.href)}): ${item.description}`,
+    `[${post.ctaButton}](${contactUrl()})`,
+    post.related.links.length > 0 && heading(3, post.related.title),
+    post.related.links.length > 0 &&
+      bullets(
+        post.related.links.map(
+          (item) => `[${item.label}](${absoluteUrl(item.href)}): ${item.description}`,
+        ),
       ),
-    ),
   ]);
 }

@@ -30,7 +30,7 @@ export const organizationSummary = [
   "Qué hacemos: sistemas de gestión a medida, integraciones con las herramientas que ya usás, bots de WhatsApp y agentes de IA, y webs, turneros y catálogos.",
   "Para quién: pymes, comercios y emprendedores de Santa Fe y de toda Argentina.",
   `Cómo trabajamos: charla gratis de 30 minutos, alcance y precio por escrito, avances cada semana.`,
-  `Cómo contactarnos: ${site.emails.contact}, WhatsApp, el formulario de ${site.url}/empecemos o una llamada en ${site.calUrl}.`,
+  `Cómo contactarnos: ${site.emails.contact}, WhatsApp o una llamada en ${site.calUrl}.`,
 ].join(" ");
 
 const knowsAboutEn = [

@@ -221,11 +221,6 @@
     "title": "Seguí leyendo",
     "links": [
       {
-        "label": "Sistemas de gestión",
-        "href": "/sistemas-de-gestion",
-        "description": "Stock, pedidos, caja o turnos en un sistema armado para cómo trabaja tu pyme."
-      },
-      {
         "label": "Caso EventOps",
         "href": "/casos/eventops",
         "description": "Calendario, personal, presupuestos y finanzas para una empresa de eventos."

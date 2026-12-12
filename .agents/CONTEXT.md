@@ -14,9 +14,9 @@ Today ShippersLab operates as a studio for pymes and shops. It is built around t
 
 1. **Studio** (active): client work. We build management systems, integrations, bots and digital presence for small and mid-size businesses. It is the only thing the landing sells, and the main CTA is about starting a conversation about the client's business, never about ideas, products or founders.
 2. **Lab** (early): our own products and experiments. Today it has two own products in production: EventOps and Tuturnero. Where we want to go: test more ideas, learn and stay sharp.
-3. **Community** (planned): build nights, meetups and hackathons for people who build, starting in Santa Fe and growing across Argentina. The events page exists, there are no dates yet.
+3. **Community** (planned): build nights, meetups and hackathons for people who build, starting in Santa Fe and growing across Argentina. There are no dates yet and no events page.
 
-Public copy and the landing talk about the studio. Do not write copy that presents Lab or Community as active lines of work; mention them only as what we are building toward. The events page and the "Eventos" nav link stay reachable as they are.
+Public copy and the landing talk about the studio. Do not write copy that presents Lab or Community as active lines of work; mention them only as what we are building toward.
 
 ## Services
 
@@ -70,7 +70,7 @@ ShippersLab is new. Keep this in mind in every piece of copy and UI:
 - **Sponsors**: any company that wants to reach people who build, whether they make tools for them, are hiring, or want to be close to what is being made. Not limited to dev tool companies.
 ## Positioning status
 
-The pyme positioning is being validated in discovery talks during October to December 2026. The owner quotes and problem table in the internal positioning doc are hypotheses and must not be used as landing copy until they come up in real talks. The entry offer is a free 30-minute call, confirmed on 2026-10-16 and promised on /como-trabajamos; public copy may name it.
+The pyme positioning is being validated in discovery talks during October to December 2026. The owner quotes and problem table in the internal positioning doc are hypotheses and must not be used as landing copy until they come up in real talks. The entry offer is a free 30-minute call, confirmed on 2026-10-16; public copy may name it.
 
 Studio is the only active pillar. Public copy and the landing talk about the studio; Lab and Community appear only as what we are building toward, never as active lines of work. The main CTA is about the client's business, not about ideas, products or founders.
 

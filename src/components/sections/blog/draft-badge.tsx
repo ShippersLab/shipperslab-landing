@@ -9,7 +9,7 @@ export function DraftBadge({ label, className }: DraftBadgeProps) {
   return (
     <span
       className={cn(
-        "inline-flex rounded-md border border-border bg-paper px-3 py-1.5 font-mono text-sm tracking-tight text-muted",
+        "inline-flex rounded-md border border-border bg-paper px-3 py-1.5 font-sans text-sm tracking-tight text-muted",
         className,
       )}
     >

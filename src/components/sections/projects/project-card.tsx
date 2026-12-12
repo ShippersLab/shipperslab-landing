@@ -3,6 +3,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import Image, { type StaticImageData } from "next/image";
 
+import { DiaTextReveal } from "@/components/ui/animation/dia-text-reveal";
 import { LocalizedLink } from "@/i18n/link";
 import { BLUR_EASE } from "@/lib/animation/motion";
 
@@ -38,23 +39,29 @@ export function ProjectCard({
         href={`/casos/${id}`}
         className="group block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
       >
-        <div className="relative aspect-[424/368] overflow-hidden rounded-2xl border border-border bg-surface transition-opacity duration-200 ease-out group-hover:opacity-85">
+        <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-surface">
           <Image
             src={image}
             alt={alt}
             fill
             placeholder="blur"
             sizes="(min-width: 1024px) 33vw, 100vw"
-            className="object-cover"
+            className="object-cover transition-opacity duration-200 ease-out group-hover:opacity-85"
           />
         </div>
-        <p className="mt-6 text-base text-ink">
-          <span className="font-medium underline-offset-4 decoration-ink/0 transition-[text-decoration-color] duration-200 ease-out group-hover:underline group-hover:decoration-ink">
-            {index + 1}. {title}.
-          </span>{" "}
-          {headline}
-        </p>
-        <p className="mt-2 text-base text-muted">{description}</p>
+        <h3 className="mt-6 font-display text-2xl leading-tight tracking-display">
+          <DiaTextReveal
+            as="span"
+            text={`${index + 1}. ${title}.`}
+            colors={["var(--accent)"]}
+            textColor="var(--ink)"
+            duration={0.8}
+            inViewMargin="0px 0px -10% 0px"
+            className="inline"
+          />
+        </h3>
+        <p className="mt-3 text-base text-ink">{headline}</p>
+        <p className="mt-2 text-sm text-muted">{description}</p>
       </LocalizedLink>
     </motion.li>
   );

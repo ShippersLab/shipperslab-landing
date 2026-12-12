@@ -1,7 +1,7 @@
 "use client";
 
 import { DraftBadge } from "@/components/sections/blog/draft-badge";
-import { ServiceHero } from "@/components/sections/service-page/service-hero";
+import { ArticleHero } from "@/components/sections/blog/article-hero";
 import { Reveal } from "@/components/ui/animation/reveal";
 import { SkeletonImage } from "@/components/ui/skeleton/skeleton-image";
 import type { TeamMember } from "@/lib/site";
@@ -32,8 +32,7 @@ export function BlogPostHero({
   readingTime,
 }: BlogPostHeroProps) {
   return (
-    <ServiceHero
-      variant="article"
+    <ArticleHero
       title={title}
       lead={lead}
       eyebrowSlot={draftLabel ? <DraftBadge label={draftLabel} /> : undefined}
@@ -81,6 +80,6 @@ export function BlogPostHero({
           <span className="whitespace-nowrap">{readingTime}</span>
         </p>
       </Reveal>
-    </ServiceHero>
+    </ArticleHero>
   );
 }

@@ -6,7 +6,7 @@
   "answer": "Se puede migrar de WooCommerce a Tiendanube sin perder posicionamiento si el dominio sigue igual y cada URL vieja tiene una redirección 301 a la nueva. Tiendanube no tiene un importador nativo para WooCommerce: el CSV llega a 20.000 filas, una por variante, y no sube imágenes. Apps del marketplace como MigraShop o LitExtension hacen el pase, cada una con su alcance. Las contraseñas de los clientes no migran.",
   "intro": [
     "WooCommerce guarda el catálogo, las URLs y muchas veces el correo en el mismo dominio. Después de pasar a Tiendanube, Google sigue mandando gente a esas direcciones viejas. Si no las conectás con las nuevas, ese tráfico cae en un error.",
-    "Acá va qué se puede pasar, cómo ordenar variantes y categorías, las redirecciones, el DNS sin cortar el mail, el plan para vender mayorista, los pagos, los envíos y la medición. Si querés que lo hagamos nosotros, mirá [desarrollo e integración con Tiendanube](/integraciones/tiendanube)."
+    "Acá va qué se puede pasar, cómo ordenar variantes y categorías, las redirecciones, el DNS sin cortar el mail, el plan para vender mayorista, los pagos, los envíos y la medición. Si querés que lo hagamos nosotros, mirá [desarrollo e integración con Tiendanube](/#servicios)."
   ],
   "sections": [
     {
@@ -55,7 +55,7 @@
       ],
       "link": {
         "label": "Ver desarrollo e integración con Tiendanube",
-        "href": "/integraciones/tiendanube"
+        "href": "/#servicios"
       }
     },
     {
@@ -218,23 +218,7 @@
   },
   "related": {
     "title": "Seguí leyendo",
-    "links": [
-      {
-        "label": "Desarrollo e integración con Tiendanube",
-        "href": "/integraciones/tiendanube",
-        "description": "Migración del catálogo, mayorista, tema, stock con tu sistema y medición lista para pautar."
-      },
-      {
-        "label": "Integraciones",
-        "href": "/integraciones",
-        "description": "Mercado Pago, Tiendanube, facturación de ARCA, WhatsApp y planillas, conectados entre sí."
-      },
-      {
-        "label": "Sistemas de gestión",
-        "href": "/sistemas-de-gestion",
-        "description": "Cuando el precio mayorista tiene que salir de tu sistema, o la tienda ya no alcanza."
-      }
-    ]
+    "links": []
   },
   "ctaTitle": "¿Vas a pasar la tienda a Tiendanube?",
   "ctaDescription": "Contanos cuántos productos tenés, si vendés mayorista y quién administra el dominio y el correo. Te respondemos con alcance y precio por escrito.",

@@ -99,7 +99,7 @@
       ],
       "link": {
         "label": "See how we build websites and catalogs",
-        "href": "/webs-y-catalogos"
+        "href": "/#servicios"
       }
     }
   ],
@@ -144,18 +144,7 @@
   },
   "related": {
     "title": "Keep reading",
-    "links": [
-      {
-        "label": "Websites and catalogs",
-        "href": "/webs-y-catalogos",
-        "description": "How we build websites and catalogs for small businesses and shops."
-      },
-      {
-        "label": "How we work",
-        "href": "/como-trabajamos",
-        "description": "A free 30-minute call, written scope and weekly deliveries."
-      }
-    ]
+    "links": []
   },
   "ctaTitle": "Not sure if your business needs a website?",
   "ctaDescription": "Tell us how your customers find you today and what you want to solve. We reply with scope and price in writing.",

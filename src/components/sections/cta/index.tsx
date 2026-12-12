@@ -6,10 +6,11 @@ import Image from "next/image";
 import { DiaTextReveal } from "@/components/ui/animation/dia-text-reveal";
 import { WordReveal } from "@/components/ui/animation/word-reveal";
 import { TextureButton } from "@/components/ui/button/texture-button";
-import { LocalizedLink } from "@/i18n/link";
 import { useI18n } from "@/i18n/provider";
 import { BLUR_EASE, blurItem, staggerGroup } from "@/lib/animation/motion";
+import { buildWhatsAppUrl } from "@/lib/contact/message";
 import { SALTO_BLUR_DATA_URL } from "@/lib/images/blur-data";
+import { site } from "@/lib/site";
 
 const textGroup = staggerGroup(0.3);
 
@@ -17,6 +18,7 @@ export function Cta() {
   const { messages } = useI18n();
   const reducedMotion = useReducedMotion();
   const copy = messages.cta;
+  const whatsappUrl = buildWhatsAppUrl(site.whatsappNumber, messages.hero.whatsappMessage);
 
   return (
     <section className="mx-auto w-full max-w-narrow px-4 pb-24 sm:px-6 sm:pb-32">
@@ -60,11 +62,18 @@ export function Cta() {
           <WordReveal
             text={copy.description}
             delay={0.25}
-            className="mt-4 text-base text-paper/85 sm:text-lg"
+            className="mt-4 text-base text-paper/85"
           />
           <motion.div variants={blurItem} className="mt-8">
             <TextureButton asChild variant="paper" size="square" className="w-fit">
-              <LocalizedLink href="/empecemos">{copy.button}</LocalizedLink>
+              {whatsappUrl ? (
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                  {copy.button}
+                  <span className="sr-only">({messages.common.opensNewTab})</span>
+                </a>
+              ) : (
+                <a href={`mailto:${site.emails.contact}`}>{copy.button}</a>
+              )}
             </TextureButton>
           </motion.div>
         </motion.div>

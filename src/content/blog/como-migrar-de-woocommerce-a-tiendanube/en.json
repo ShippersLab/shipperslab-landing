@@ -6,7 +6,7 @@
   "answer": "You can migrate from WooCommerce to Tiendanube without losing rankings if the domain stays the same and every old URL has a 301 redirect to the new one. Tiendanube has no native importer for WooCommerce: the CSV stops at 20,000 rows, one per variant, and does not upload images. Marketplace apps such as MigraShop or LitExtension handle the move, each with its own scope. Customer passwords do not migrate.",
   "intro": [
     "WooCommerce keeps the catalog, the URLs and often email on the same domain. After the move to Tiendanube, Google keeps sending people to those old addresses. If you do not connect them to the new ones, that traffic lands on an error.",
-    "This guide covers what can move, how to tidy variants and categories, redirects, DNS without cutting email, the plan for selling wholesale, payments, shipping and measurement. If you want us to handle it, see [Tiendanube development and integration](/integraciones/tiendanube)."
+    "This guide covers what can move, how to tidy variants and categories, redirects, DNS without cutting email, the plan for selling wholesale, payments, shipping and measurement. If you want us to handle it, see [Tiendanube development and integration](/#servicios)."
   ],
   "sections": [
     {
@@ -55,7 +55,7 @@
       ],
       "link": {
         "label": "See Tiendanube development and integration",
-        "href": "/integraciones/tiendanube"
+        "href": "/#servicios"
       }
     },
     {
@@ -218,23 +218,7 @@
   },
   "related": {
     "title": "Keep reading",
-    "links": [
-      {
-        "label": "Tiendanube development and integration",
-        "href": "/integraciones/tiendanube",
-        "description": "Catalog migration, wholesale, a theme, stock synced with your system and measurement ready for ads."
-      },
-      {
-        "label": "Integrations",
-        "href": "/integraciones",
-        "description": "Mercado Pago, Tiendanube, ARCA invoicing, WhatsApp and spreadsheets, connected to each other."
-      },
-      {
-        "label": "Management systems",
-        "href": "/sistemas-de-gestion",
-        "description": "When the wholesale price has to come from your system, or the store is no longer enough."
-      }
-    ]
+    "links": []
   },
   "ctaTitle": "Moving the store to Tiendanube?",
   "ctaDescription": "Tell us how many products you have, whether you sell wholesale and who manages the domain and email. We reply with scope and price in writing.",

@@ -8,10 +8,13 @@ import { TextureButton } from "@/components/ui/button/texture-button";
 import { Container } from "@/components/ui/section/container";
 import { LocalizedLink } from "@/i18n/link";
 import { useI18n } from "@/i18n/provider";
+import { buildWhatsAppUrl } from "@/lib/contact/message";
+import { site } from "@/lib/site";
 
 export function CaseCta() {
   const { messages } = useI18n();
   const page = messages.casos;
+  const whatsappUrl = buildWhatsAppUrl(site.whatsappNumber, messages.hero.whatsappMessage);
 
   return (
     <section className="overflow-hidden border-t border-border pt-24 sm:pt-32">
@@ -30,7 +33,14 @@ export function CaseCta() {
             className="mt-10 flex w-full flex-col gap-3 sm:w-auto sm:flex-row"
           >
             <TextureButton asChild variant="primary" size="square" className="w-full sm:w-auto">
-              <LocalizedLink href="/empecemos">{page.ctaButton}</LocalizedLink>
+              {whatsappUrl ? (
+                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
+                  {page.ctaButton}
+                  <span className="sr-only"> ({messages.common.opensNewTab})</span>
+                </a>
+              ) : (
+                <a href={`mailto:${site.emails.contact}`}>{page.ctaButton}</a>
+              )}
             </TextureButton>
             <TextureButton asChild variant="secondary" size="square" className="w-full sm:w-auto">
               <LocalizedLink href="/casos">{page.ctaMore}</LocalizedLink>

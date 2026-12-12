@@ -1,7 +1,7 @@
 "use client";
 
 import { DraftBadge } from "@/components/sections/blog/draft-badge";
-import { ServiceCta } from "@/components/sections/service-page/service-cta";
+import { BlogCta } from "@/components/sections/blog/blog-cta";
 import { ArcBandsBackground } from "@/components/ui/background/arc-bands-background";
 import { SkeletonImage } from "@/components/ui/skeleton/skeleton-image";
 import { LocalizedLink } from "@/i18n/link";
@@ -71,11 +71,7 @@ export function BlogIndex({ posts }: BlogIndexProps) {
           </ul>
         )}
 
-        <ServiceCta
-          title={page.ctaTitle}
-          description={page.ctaDescription}
-          button={page.ctaButton}
-        />
+        <BlogCta title={page.ctaTitle} description={page.ctaDescription} button={page.ctaButton} />
       </div>
     </div>
   );

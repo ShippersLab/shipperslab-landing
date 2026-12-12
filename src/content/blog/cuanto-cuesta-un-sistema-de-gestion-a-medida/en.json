@@ -14,7 +14,7 @@
       "paragraphs": [
         "The price depends on the system. Tidying up inventory is one job. Adding orders, cash, role permissions and a close for the accountant is a much bigger one.",
         "That is why we do not publish a rate. We write the scope in the proposal and the price follows that scope. We look at the parts together: a short flow with no integrations takes less work than one with permissions, migration and closing reports.",
-        "A distributor that wants an order to reduce stock needs something different from a booking business that wants the team's schedule and the day's takings. How that order system is put together is in [order management system](/sistemas-de-gestion/pedidos). These are the parts that move the price the most:"
+        "A distributor that wants an order to reduce stock needs something different from a booking business that wants the team's schedule and the day's takings. How that order system is put together is in [order management system](/#servicios). These are the parts that move the price the most:"
       ],
       "items": [
         "Modules and screens. Inventory, orders, cash, bookings or clients add screens, states and rules. A short path takes less work than an operation with several stages.",
@@ -26,7 +26,7 @@
       "closing": "If the system is large, we split it and start with what hurts most, such as inventory or orders. What goes in now and what waits goes in writing, so the price does not include work we are not doing yet.",
       "link": {
         "label": "See management systems",
-        "href": "/sistemas-de-gestion"
+        "href": "/#servicios"
       }
     },
     {
@@ -38,7 +38,7 @@
       "closing": "Scope and price are put in writing before we start: what is in and what stays out.",
       "link": {
         "label": "Ask for the quote",
-        "href": "/empecemos"
+        "href": "mailto:hola@shipperslab.tech"
       }
     },
     {
@@ -51,7 +51,7 @@
       "closing": "If the full system is large, starting with inventory ties the price to that stage. What goes in now and what waits goes in writing.",
       "link": {
         "label": "Ask for an inventory quote",
-        "href": "/empecemos"
+        "href": "mailto:hola@shipperslab.tech"
       }
     },
     {
@@ -132,7 +132,7 @@
       "closing": "From that we write the document: what we build, what we do not, what we need from you, what the implementation costs and what maintenance costs. We agree it in writing before we start. We do not publish a typical timeline: the time depends on the system and goes in that document.",
       "link": {
         "label": "Ask for the quote",
-        "href": "/empecemos"
+        "href": "mailto:hola@shipperslab.tech"
       }
     },
     {
@@ -209,16 +209,6 @@
   "related": {
     "title": "Keep reading",
     "links": [
-      {
-        "label": "Management systems",
-        "href": "/sistemas-de-gestion",
-        "description": "Inventory, orders, cash or bookings in a system built around how your business works."
-      },
-      {
-        "label": "Order management system",
-        "href": "/sistemas-de-gestion/pedidos",
-        "description": "Orders, per-customer price lists and stock for factories, distributors and wholesalers."
-      },
       {
         "label": "EventOps case",
         "href": "/casos/eventops",

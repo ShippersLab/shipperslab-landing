@@ -9,12 +9,3 @@ export {
   buildTuturneroCaseStructuredData,
 } from "@/lib/seo/structured-data/cases";
 export { buildHomeStructuredData } from "@/lib/seo/structured-data/home";
-export {
-  buildComoTrabajamosStructuredData,
-  buildPageBreadcrumbStructuredData,
-} from "@/lib/seo/structured-data/pages";
-export {
-  buildPedidosStructuredData,
-  buildServiceStructuredData,
-  buildTiendanubeStructuredData,
-} from "@/lib/seo/structured-data/services";

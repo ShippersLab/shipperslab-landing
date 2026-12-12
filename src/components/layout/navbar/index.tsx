@@ -85,9 +85,12 @@ export function Navbar() {
                   <span className="sr-only">({messages.common.opensNewTab})</span>
                 </a>
               ) : (
-                <LocalizedLink href="/empecemos" className={cn(LINK_CLASS, "hidden px-4 lg:block")}>
+                <a
+                  href={`mailto:${site.emails.contact}`}
+                  className={cn(LINK_CLASS, "hidden px-4 lg:block")}
+                >
                   {messages.nav.contact}
-                </LocalizedLink>
+                </a>
               )}
 
               <a
@@ -100,7 +103,7 @@ export function Navbar() {
                   FOCUS,
                 )}
               >
-                {messages.onboarding.actions.call}
+                {messages.nav.call}
                 <span className="sr-only">({messages.common.opensNewTab})</span>
               </a>
 

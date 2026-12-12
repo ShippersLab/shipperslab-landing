@@ -7,7 +7,6 @@ const EVENT_BY_HREF = [
   { match: /^https:\/\/(wa\.me|api\.whatsapp\.com)\//, event: "whatsapp_click" },
   { match: /^mailto:/, event: "email_click" },
   { match: /^https:\/\/cal\.com\//, event: "call_click" },
-  { match: /\/empecemos$/, event: "cta_click" },
 ] as const;
 
 export function AnalyticsEvents() {

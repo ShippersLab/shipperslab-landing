@@ -101,7 +101,7 @@
       ],
       "link": {
         "label": "Ver cómo armamos webs y catálogos",
-        "href": "/webs-y-catalogos"
+        "href": "/#servicios"
       }
     }
   ],
@@ -146,18 +146,7 @@
   },
   "related": {
     "title": "Seguí leyendo",
-    "links": [
-      {
-        "label": "Webs y catálogos",
-        "href": "/webs-y-catalogos",
-        "description": "Cómo armamos webs y catálogos para pymes y comercios."
-      },
-      {
-        "label": "Cómo trabajamos",
-        "href": "/como-trabajamos",
-        "description": "Charla gratis de 30 minutos, alcance por escrito y entregas cada semana."
-      }
-    ]
+    "links": []
   },
   "ctaTitle": "¿No sabés si tu negocio necesita una web?",
   "ctaDescription": "Contanos cómo te encuentran hoy tus clientes y qué querés resolver. Te respondemos con alcance y precio por escrito.",

@@ -1,9 +1,15 @@
 import es from "@/i18n/messages/es.json";
-import { buildWhatsAppUrl } from "@/lib/contact/message";
-import { bullets, canonical, heading, joinBlocks, page, renderCopy } from "@/lib/seo/llms/copy";
+import {
+  bullets,
+  canonical,
+  contactUrl,
+  heading,
+  joinBlocks,
+  page,
+  renderCopy,
+} from "@/lib/seo/llms/copy";
 import { organizationIdentity } from "@/lib/seo/shared/organization";
-import { getServiceHref } from "@/lib/services";
-import { site, team } from "@/lib/site";
+import { team } from "@/lib/site";
 
 export function buildIdentity() {
   const founders = team.map((member) => {
@@ -35,7 +41,6 @@ export function buildIdentity() {
 
 function buildHomeServices() {
   const items = es.services.items.map((service) => {
-    const href = getServiceHref(service.id) ?? `/#${service.id}`;
     const preview = service.description.includes("{EventOps}")
       ? es.services.eventopsPreviewAlt
       : service.description.includes("{Tuturnero}")
@@ -43,7 +48,7 @@ function buildHomeServices() {
         : undefined;
 
     return joinBlocks([
-      heading(4, `[${service.title}](${canonical(href)})`),
+      heading(4, service.title),
       renderCopy(service.description),
       preview,
       bullets(service.includes.map(renderCopy)),
@@ -59,50 +64,17 @@ function buildHomeServices() {
   ]);
 }
 
-function buildHomeTeam() {
-  const members = team.map((member) => {
-    const copy = es.team.members[member.id];
-    const links = member.links.map((item) => `[${item.network}](${item.url})`).join(", ");
-
-    return joinBlocks([
-      heading(4, member.name),
-      copy.role,
-      copy.bio,
-      es.team.coverAlt.replace(/\{name\}/g, member.name),
-      `[${es.team.profileLink}](${member.profileUrl})`,
-      es.team.profileLabel.replace(/\{name\}/g, member.name),
-      links,
-    ]);
-  });
-
-  return joinBlocks([
-    heading(3, es.team.title),
-    es.team.description,
-    ...members,
-    es.team.employersLine,
-    "Mercado Libre, Coderhouse, PUMA, NFTYDoor",
-  ]);
-}
-
 export function buildHome() {
   return page("/", [
     heading(3, es.hero.title),
     es.hero.description,
     es.hero.imageAlt,
-    `[${es.hero.primaryCta}](${buildWhatsAppUrl(site.whatsappNumber, es.hero.whatsappMessage) ?? canonical("/empecemos")})`,
+    `[${es.hero.primaryCta}](${contactUrl()})`,
     es.hero.whatsappMessage,
     `[${es.hero.secondaryCta}](${canonical("/casos")})`,
     buildHomeServices(),
-    buildHomeTeam(),
-    heading(3, es.faq.label),
-    heading(4, es.faq.title),
-    `${es.faq.description} [${site.emails.contact}](mailto:${site.emails.contact}).`,
-    ...es.faq.items.map((item) => joinBlocks([heading(4, item.question), item.answer])),
-    heading(4, es.faq.help.title),
-    es.faq.help.description,
-    `[${es.faq.help.cta}](${canonical("/empecemos")})`,
     heading(3, es.cta.title),
     es.cta.description,
-    `[${es.cta.button}](${canonical("/empecemos")})`,
+    `[${es.cta.button}](${contactUrl()})`,
   ]);
 }

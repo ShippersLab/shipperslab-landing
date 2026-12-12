@@ -1,4 +1,6 @@
+import es from "@/i18n/messages/es.json";
 import { omitUnpublishedBlogLinks } from "@/lib/blog";
+import { buildWhatsAppUrl } from "@/lib/contact/message";
 import { singleLine } from "@/lib/seo/shared/text";
 import { site } from "@/lib/site";
 
@@ -7,6 +9,13 @@ const MIN_NEEDLE = 20;
 export function canonical(path: string) {
   if (path === "/") return site.url;
   return `${site.url}${path}`;
+}
+
+export function contactUrl() {
+  return (
+    buildWhatsAppUrl(site.whatsappNumber, es.hero.whatsappMessage) ??
+    `mailto:${site.emails.contact}`
+  );
 }
 
 export function absoluteUrl(href: string) {
@@ -30,10 +39,6 @@ export function heading(level: 3 | 4, text: string) {
 
 export function bullets(lines: readonly string[]) {
   return lines.map((line) => `- ${line}`).join("\n");
-}
-
-export function numbered(lines: readonly string[]) {
-  return lines.map((line, index) => `${index + 1}. ${line}`).join("\n");
 }
 
 export function joinBlocks(blocks: ReadonlyArray<string | false | null | undefined>) {

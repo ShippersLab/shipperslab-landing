@@ -14,7 +14,7 @@
       "paragraphs": [
         "El precio depende del sistema. Ordenar el stock es un trabajo. Sumar pedidos, caja, permisos por rol y un cierre para el contador es otro bastante más grande.",
         "Por eso no publicamos una tarifa. Escribimos el alcance en la propuesta y el precio acompaña ese alcance. Miramos las partes juntas: un flujo corto sin integraciones lleva menos trabajo que uno con permisos, migración y reportes de cierre.",
-        "Una distribuidora que quiere descontar stock al confirmar un pedido necesita algo distinto de un negocio de turnos que quiere la agenda y lo cobrado en el día. Cómo se arma ese sistema de pedidos está en [sistema de gestión de pedidos](/sistemas-de-gestion/pedidos). Estas son las partes que más mueven el precio:"
+        "Una distribuidora que quiere descontar stock al confirmar un pedido necesita algo distinto de un negocio de turnos que quiere la agenda y lo cobrado en el día. Cómo se arma ese sistema de pedidos está en [sistema de gestión de pedidos](/#servicios). Estas son las partes que más mueven el precio:"
       ],
       "items": [
         "Módulos y pantallas. Stock, pedidos, caja, turnos o clientes suman pantallas, estados y reglas. Un recorrido corto lleva menos trabajo que una operación con varias etapas.",
@@ -26,7 +26,7 @@
       "closing": "Si el sistema es grande, lo partimos y arrancamos por lo que más duele, como el stock o los pedidos. Qué entra ahora y qué queda para después va por escrito, así el precio no incluye trabajo que todavía no vamos a hacer.",
       "link": {
         "label": "Ver sistemas de gestión",
-        "href": "/sistemas-de-gestion"
+        "href": "/#servicios"
       }
     },
     {
@@ -38,7 +38,7 @@
       "closing": "Alcance y precio quedan por escrito antes de arrancar: qué entra y qué queda afuera.",
       "link": {
         "label": "Pedir el presupuesto",
-        "href": "/empecemos"
+        "href": "mailto:hola@shipperslab.tech"
       }
     },
     {
@@ -51,7 +51,7 @@
       "closing": "Si el sistema completo es grande, arrancar por el inventario deja el precio atado a esa etapa. Qué entra ahora y qué queda para después va por escrito.",
       "link": {
         "label": "Pedir el presupuesto del inventario",
-        "href": "/empecemos"
+        "href": "mailto:hola@shipperslab.tech"
       }
     },
     {
@@ -132,7 +132,7 @@
       "closing": "Con eso armamos el documento: qué construimos, qué no, qué hace falta de tu lado, cuánto sale la implementación y cuánto el mantenimiento. Lo acordamos por escrito antes de arrancar. No publicamos un plazo típico: el tiempo depende del sistema y queda en ese documento.",
       "link": {
         "label": "Pedir el presupuesto",
-        "href": "/empecemos"
+        "href": "mailto:hola@shipperslab.tech"
       }
     },
     {
@@ -209,16 +209,6 @@
   "related": {
     "title": "Seguí leyendo",
     "links": [
-      {
-        "label": "Sistemas de gestión",
-        "href": "/sistemas-de-gestion",
-        "description": "Stock, pedidos, caja o turnos en un sistema armado para cómo trabaja tu pyme."
-      },
-      {
-        "label": "Sistema de gestión de pedidos",
-        "href": "/sistemas-de-gestion/pedidos",
-        "description": "Pedidos, listas de precios por cliente y stock para fábricas, distribuidoras y mayoristas."
-      },
       {
         "label": "Caso EventOps",
         "href": "/casos/eventops",

@@ -98,7 +98,7 @@
           }
         ]
       },
-      "closing": "If the off-the-shelf tool covers the day to day and the team uses it without a spreadsheet beside it, there is no need to replace it. If you still go back to Excel, a custom system is worth a look. Invoicing, payments, WhatsApp, and what you already use connect separately: see [integrations](/integraciones)."
+      "closing": "If the off-the-shelf tool covers the day to day and the team uses it without a spreadsheet beside it, there is no need to replace it. If you still go back to Excel, a custom system is worth a look. Invoicing, payments, WhatsApp, and what you already use connect separately: see [integrations](/#servicios)."
     },
     {
       "title": "What you gain by switching",
@@ -114,7 +114,7 @@
       "closing": "The scope of each part is written for your operation. [Latest projects](/casos) is where our own products live. [EventOps](/casos/eventops) is the management system for event companies that coordinate dates and payments in spreadsheets.",
       "link": {
         "label": "See management systems",
-        "href": "/sistemas-de-gestion"
+        "href": "/#servicios"
       }
     },
     {
@@ -131,11 +131,7 @@
         "Run them in parallel. Real cases in the system, the spreadsheet as the reference, until those numbers match.",
         "Change the source one part at a time. When that part already runs in the system, that spreadsheet stops being edited."
       ],
-      "closing": "Each week there is a part for your team to try. If something does not match how you work, it gets adjusted while that part is still small.",
-      "link": {
-        "label": "See how we work",
-        "href": "/como-trabajamos"
-      }
+      "closing": "Each week there is a part for your team to try. If something does not match how you work, it gets adjusted while that part is still small."
     },
     {
       "title": "Which data from your spreadsheets you can reuse",
@@ -207,19 +203,9 @@
     "title": "Keep reading",
     "links": [
       {
-        "label": "Management systems",
-        "href": "/sistemas-de-gestion",
-        "description": "Inventory, orders, sales or bookings in a system built around how your business works."
-      },
-      {
         "label": "What a custom management system costs",
         "href": "/blog/cuanto-cuesta-un-sistema-de-gestion-a-medida",
         "description": "What drives the price, which costs sit outside the build, and what to bring to the first conversation."
-      },
-      {
-        "label": "How we work",
-        "href": "/como-trabajamos",
-        "description": "A conversation, scope in writing, and a part to try each week."
       }
     ]
   },

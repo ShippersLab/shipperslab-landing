@@ -61,9 +61,9 @@ export function MobileMenuPanel({ links, onNavigate, whatsappUrl }: MobileMenuPa
             <span className="sr-only">({messages.common.opensNewTab})</span>
           </a>
         ) : (
-          <LocalizedLink href="/empecemos" onClick={onNavigate} className={ctaClassName}>
+          <a href={`mailto:${site.emails.contact}`} onClick={onNavigate} className={ctaClassName}>
             {messages.nav.contact}
-          </LocalizedLink>
+          </a>
         )}
         <a
           href={site.calUrl}
@@ -72,7 +72,7 @@ export function MobileMenuPanel({ links, onNavigate, whatsappUrl }: MobileMenuPa
           onClick={onNavigate}
           className="flex items-center justify-center rounded-full border border-border px-6 py-3 text-base font-medium text-ink transition-colors duration-200 ease-out hover:bg-border/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
         >
-          {messages.onboarding.actions.call}
+          {messages.nav.call}
           <span className="sr-only">({messages.common.opensNewTab})</span>
         </a>
         <div>

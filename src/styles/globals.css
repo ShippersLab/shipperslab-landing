@@ -10,7 +10,6 @@
   --color-surface: var(--surface);
 
   --font-sans: var(--font-inter), sans-serif;
-  --font-mono: var(--font-dm-mono), monospace;
   --font-heading: var(--display-face);
   --font-display: var(--display-face);
 

@@ -221,11 +221,6 @@
     "title": "Keep reading",
     "links": [
       {
-        "label": "Management systems",
-        "href": "/sistemas-de-gestion",
-        "description": "Stock, orders, cash or appointments in a system built around how your business works."
-      },
-      {
         "label": "EventOps case",
         "href": "/casos/eventops",
         "description": "Calendar, crew, quotes and finances for an event company."

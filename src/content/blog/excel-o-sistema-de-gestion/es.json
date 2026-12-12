@@ -98,7 +98,7 @@
           }
         ]
       },
-      "closing": "Si el enlatado cubre el día a día y el equipo lo usa sin una planilla al lado, no hace falta reemplazarlo. Si igual volvés al Excel, conviene mirar un sistema a medida. Facturación, pagos, WhatsApp y lo que ya uses se conectan aparte: está en [integraciones](/integraciones)."
+      "closing": "Si el enlatado cubre el día a día y el equipo lo usa sin una planilla al lado, no hace falta reemplazarlo. Si igual volvés al Excel, conviene mirar un sistema a medida. Facturación, pagos, WhatsApp y lo que ya uses se conectan aparte: está en [integraciones](/#servicios)."
     },
     {
       "title": "Qué se gana al pasar",
@@ -114,7 +114,7 @@
       "closing": "El alcance de cada parte se escribe para tu operación. En [casos](/casos) están los productos propios. [EventOps](/casos/eventops) es el sistema de gestión para empresas de eventos que coordinan fechas y cobros con planillas.",
       "link": {
         "label": "Ver sistemas de gestión",
-        "href": "/sistemas-de-gestion"
+        "href": "/#servicios"
       }
     },
     {
@@ -131,11 +131,7 @@
         "Trabajá en paralelo. Casos reales en el sistema, planilla de referencia, hasta que esos números coinciden.",
         "Cambiá la fuente de a una. Cuando esa parte ya se opera en el sistema, esa planilla deja de editarse."
       ],
-      "closing": "Cada semana hay una parte para probar con tu equipo. Si algo no coincide con cómo trabajan, se ajusta mientras esa parte todavía es chica.",
-      "link": {
-        "label": "Ver cómo trabajamos",
-        "href": "/como-trabajamos"
-      }
+      "closing": "Cada semana hay una parte para probar con tu equipo. Si algo no coincide con cómo trabajan, se ajusta mientras esa parte todavía es chica."
     },
     {
       "title": "Qué datos de tus planillas se pueden aprovechar",
@@ -207,19 +203,9 @@
     "title": "Seguí leyendo",
     "links": [
       {
-        "label": "Sistemas de gestión",
-        "href": "/sistemas-de-gestion",
-        "description": "Stock, pedidos, caja o turnos en un sistema armado para cómo trabaja tu pyme."
-      },
-      {
         "label": "Cuánto cuesta un sistema de gestión a medida",
         "href": "/blog/cuanto-cuesta-un-sistema-de-gestion-a-medida",
         "description": "Qué mueve el precio, qué costos van aparte del desarrollo y qué llevar a la primera charla."
-      },
-      {
-        "label": "Cómo trabajamos",
-        "href": "/como-trabajamos",
-        "description": "Charla, alcance por escrito y una parte para probar cada semana."
       }
     ]
   },
