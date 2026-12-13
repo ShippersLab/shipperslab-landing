@@ -9,8 +9,8 @@ import {
   STAGGER_IN,
   type DemoProps,
 } from "@/components/sections/services/demos/motion-presets";
-import { Segmented } from "@/components/sections/services/demos/segmented";
 import { CheckIcon, MailIcon, RobotIcon, StockIcon, WhatsAppIcon } from "@/components/ui/icons";
+import { Segmented } from "@/components/sections/services/demos/segmented";
 import { useI18n } from "@/i18n/provider";
 import { cn } from "@/lib/utils";
 
@@ -30,13 +30,11 @@ function StepMarker({ state }: { state: StepState }) {
           state === "idle" ? "opacity-100" : "opacity-0",
         )}
       />
-      <motion.span
+      <span
         className={cn(
-          "absolute inset-0.5 rounded-full border-2 border-ink/10 border-t-ink transition-opacity duration-300",
+          "absolute inset-0.5 animate-spin rounded-full border-2 border-ink/10 border-t-ink transition-opacity duration-300",
           state === "active" ? "opacity-100" : "opacity-0",
         )}
-        animate={{ rotate: 360 }}
-        transition={{ duration: 0.9, repeat: Infinity, ease: "linear" }}
       />
       <span
         className={cn(
@@ -96,10 +94,7 @@ export function AgentDemo({ playing }: DemoProps) {
           id="agent"
           active={scenario}
           onSelect={select}
-          options={demo.scenarios.map((item) => ({
-            key: item.source,
-            label: item.source,
-          }))}
+          options={demo.scenarios.map((item) => ({ key: item.source, label: item.source }))}
         />
       </motion.div>
       <motion.div

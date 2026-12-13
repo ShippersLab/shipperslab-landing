@@ -29,7 +29,7 @@ export function Footer() {
 
   return (
     <footer className="overflow-hidden border-t border-border">
-      <div className="mx-auto w-full max-w-narrow px-4 sm:px-6">
+      <div className="mx-auto w-full max-w-content px-4 sm:px-6">
         <div className="grid gap-12 py-12 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div className="flex flex-col gap-4">
             <LocalizedLink href="/" aria-label={site.name} className="w-fit">

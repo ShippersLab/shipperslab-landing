@@ -21,7 +21,7 @@ export function Cta() {
   const whatsappUrl = buildWhatsAppUrl(site.whatsappNumber, messages.hero.whatsappMessage);
 
   return (
-    <section className="mx-auto w-full max-w-narrow px-4 pb-24 sm:px-6 sm:pb-32">
+    <section className="mx-auto w-full max-w-content px-4 pb-24 sm:px-6 sm:pb-32">
       <div className="selection-paper relative isolate flex min-h-120 items-start justify-center overflow-hidden rounded-3xl px-6 pt-20 sm:min-h-128 sm:pt-24 lg:aspect-video lg:min-h-0 lg:pt-24">
         <motion.div
           aria-hidden

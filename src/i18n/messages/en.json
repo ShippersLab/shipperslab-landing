@@ -486,7 +486,7 @@
           "restock": "Restock",
           "cash": "Today's sales",
           "title": "Dashboard",
-          "live": "Today · live"
+          "subtitle": "Your business"
         },
         "bots": {
           "name": "AI agent",
@@ -561,7 +561,11 @@
           "live": "In production",
           "build": "Deploy ready",
           "visits": "Visits",
-          "range": "Last 30 days"
+          "range": "Last 30 days",
+          "callTitle": "Call",
+          "client": "You",
+          "speaking": "Speaking",
+          "designTitle": "Book your court"
         }
       }
     },

@@ -22,7 +22,7 @@ export function BlogIndex({ posts }: BlogIndexProps) {
   const page = messages.blog;
 
   return (
-    <div className="mx-auto w-full max-w-narrow px-4 sm:px-6">
+    <div className="mx-auto w-full max-w-content px-4 sm:px-6">
       <header className="py-16 text-center sm:py-24">
         <h1 className="font-display text-4xl tracking-display text-balance text-ink sm:text-6xl">
           {page.title}

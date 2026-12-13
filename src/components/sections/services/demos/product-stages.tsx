@@ -3,7 +3,7 @@
 import { motion, useReducedMotion } from "motion/react";
 import { useEffect, useState } from "react";
 
-import { EASE_OUT, SPRING } from "@/components/sections/services/demos/motion-presets";
+import { SPRING } from "@/components/sections/services/demos/motion-presets";
 import { CheckIcon } from "@/components/ui/icons";
 import { useI18n } from "@/i18n/provider";
 import { cn } from "@/lib/utils";
@@ -51,32 +51,6 @@ function useCounter(limit: number, interval: number, startDelay = 0) {
   }, [reduce, limit, interval, startDelay]);
 
   return count;
-}
-
-export function IdeaStage() {
-  const { messages } = useI18n();
-  const idea = messages.home.services.demo.products.idea;
-  const typed = useCounter(idea.length, 34, 300);
-
-  return (
-    <div className="flex h-full items-center justify-center">
-      <motion.div
-        initial={{ opacity: 0, y: 10 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5, ease: EASE_OUT }}
-        className="w-full max-w-xs rounded-md border border-accent/20 bg-accent/8 p-6"
-      >
-        <p className="min-h-24 text-xl leading-snug font-medium tracking-tight text-ink">
-          {idea.slice(0, typed)}
-          <motion.span
-            className="ml-0.5 inline-block h-4.5 w-px translate-y-0.5 bg-ink"
-            animate={{ opacity: [1, 0, 1] }}
-            transition={{ duration: 0.9, repeat: Infinity }}
-          />
-        </p>
-      </motion.div>
-    </div>
-  );
 }
 
 export function CodeStage() {

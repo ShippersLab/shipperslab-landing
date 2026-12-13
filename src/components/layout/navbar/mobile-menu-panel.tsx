@@ -23,7 +23,7 @@ export function MobileMenuPanel({ links, onNavigate, whatsappUrl }: MobileMenuPa
   const { locale, messages } = useI18n();
 
   return (
-    <div className="mx-auto flex h-full w-full max-w-narrow flex-col justify-between px-4 pt-28 pb-8 sm:px-6">
+    <div className="mx-auto flex h-full w-full max-w-content flex-col justify-between px-4 pt-28 pb-8 sm:px-6">
       <nav className="flex flex-col gap-2">
         {links.map((link) =>
           link.kind === "anchor" ? (

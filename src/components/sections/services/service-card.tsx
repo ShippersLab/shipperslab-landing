@@ -31,7 +31,7 @@ export function ServiceCard({ id, index, label, title, description, benefits }: 
       )}
     >
       <div className={cn("w-full", reverse && "md:order-2")}>
-        <ServiceVisual id={id} from={reverse ? "right" : "left"} />
+        <ServiceVisual id={id} />
       </div>
       <div className="flex max-w-md flex-col items-start">
         <motion.span
@@ -39,7 +39,7 @@ export function ServiceCard({ id, index, label, title, description, benefits }: 
           whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
           viewport={{ once: true, margin: "0px 0px -12% 0px" }}
           transition={{ duration: 0.7, ease: EASE_OUT }}
-          className="inline-flex origin-left rounded-full bg-accent px-3.5 py-1.5 text-sm font-medium text-paper"
+          className="inline-flex origin-left rounded-full border border-paper/50 bg-accent/85 px-3.5 py-1.5 text-sm font-medium text-paper ring-1 ring-accent/30 backdrop-blur-md"
         >
           {label}
         </motion.span>

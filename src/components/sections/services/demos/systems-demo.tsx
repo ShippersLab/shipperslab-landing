@@ -161,7 +161,7 @@ const VIEWS = [OrdersView, StockView, CashView] as const;
 
 export function SystemsDemo({ playing }: DemoProps) {
   const { messages } = useI18n();
-  const { tabs, title, live } = messages.home.services.demo.systems;
+  const { tabs, title, subtitle } = messages.home.services.demo.systems;
   const [pinned, setPinned] = useState<number | null>(null);
   const { step } = useDemoLoop(TAB_DURATIONS, playing && pinned === null);
   const active = pinned ?? step;
@@ -170,7 +170,12 @@ export function SystemsDemo({ playing }: DemoProps) {
   return (
     <div className="flex flex-col gap-5">
       <motion.div variants={STAGGER_IN} initial="hidden" animate="shown" custom={0}>
-        <DemoHeader icon={<DashboardIcon size={18} />} title={title} status={live} />
+        <DemoHeader
+          icon={<DashboardIcon size={18} />}
+          title={title}
+          status={subtitle}
+          live={false}
+        />
       </motion.div>
       <motion.div variants={STAGGER_IN} initial="hidden" animate="shown" custom={1}>
         <Segmented

@@ -10,6 +10,7 @@ type DemoHeaderProps = {
   title: string;
   status: string;
   avatar?: "round" | "square";
+  live?: boolean;
 };
 
 export function LiveDot() {
@@ -25,7 +26,13 @@ export function LiveDot() {
   );
 }
 
-export function DemoHeader({ icon, title, status, avatar = "square" }: DemoHeaderProps) {
+export function DemoHeader({
+  icon,
+  title,
+  status,
+  avatar = "square",
+  live = true,
+}: DemoHeaderProps) {
   return (
     <div className="flex items-center gap-3">
       <span
@@ -40,7 +47,7 @@ export function DemoHeader({ icon, title, status, avatar = "square" }: DemoHeade
       <span className="flex flex-col gap-0.5">
         <span className="text-sm font-medium text-ink">{title}</span>
         <span className="flex items-center gap-2 text-xs text-muted">
-          <LiveDot />
+          {live ? <LiveDot /> : null}
           <AnimatePresence mode="wait" initial={false}>
             <motion.span
               key={status}

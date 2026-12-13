@@ -23,7 +23,7 @@ const DEMOS = {
 
 export type ServiceId = keyof typeof DEMOS;
 
-export function ServiceVisual({ id, from }: { id: ServiceId; from: "left" | "right" }) {
+export function ServiceVisual({ id }: { id: ServiceId }) {
   const ref = useRef<HTMLDivElement>(null);
   const playing = useInView(ref, { amount: 0.5 });
   const seen = useInView(ref, { amount: 0.4, once: true });
@@ -32,8 +32,8 @@ export function ServiceVisual({ id, from }: { id: ServiceId; from: "left" | "rig
 
   return (
     <motion.div
-      initial={reduce ? false : { opacity: 0, x: from === "left" ? -40 : 40, filter: "blur(10px)" }}
-      whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
+      initial={reduce ? false : { opacity: 0, filter: "blur(10px)" }}
+      whileInView={{ opacity: 1, filter: "blur(0px)" }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 1, ease: EASE_OUT }}
       className="relative aspect-3/4 w-full overflow-hidden rounded-lg sm:aspect-square"

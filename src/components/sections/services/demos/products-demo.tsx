@@ -10,13 +10,14 @@ import {
   STAGGER_IN,
   type DemoProps,
 } from "@/components/sections/services/demos/motion-presets";
-import { CodeStage, IdeaStage } from "@/components/sections/services/demos/product-stages";
+import { CodeStage } from "@/components/sections/services/demos/product-stages";
+import { MeetStage } from "@/components/sections/services/demos/meet-stage";
 import { FigmaStage } from "@/components/sections/services/demos/figma-stage";
 import { useDemoLoop } from "@/components/sections/services/use-demo-loop";
 import { useI18n } from "@/i18n/provider";
 import { cn } from "@/lib/utils";
 
-const STAGE_DURATIONS = [3800, 5800, 3400, 4600] as const;
+const STAGE_DURATIONS = [4400, 7000, 3400, 4600] as const;
 const VISITS = 12480;
 const CHART_LINE =
   "M0 92 C 24 90, 36 84, 60 86 S 96 72, 120 74 S 156 58, 180 60 S 216 40, 240 38 S 276 14, 300 8";
@@ -100,7 +101,7 @@ function LaunchStage() {
   );
 }
 
-const STAGES = [IdeaStage, FigmaStage, CodeStage, LaunchStage] as const;
+const STAGES = [MeetStage, FigmaStage, CodeStage, LaunchStage] as const;
 
 export function ProductsDemo({ playing }: DemoProps) {
   const { messages } = useI18n();
@@ -156,7 +157,7 @@ export function ProductsDemo({ playing }: DemoProps) {
         initial="hidden"
         animate="shown"
         custom={1}
-        className="h-60"
+        className="h-64"
       >
         <AnimatePresence mode="wait" initial={false}>
           <motion.div

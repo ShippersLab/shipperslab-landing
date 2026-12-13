@@ -486,7 +486,7 @@
           "restock": "Reponer",
           "cash": "Ventas de hoy",
           "title": "Panel",
-          "live": "Hoy · en vivo"
+          "subtitle": "Tu negocio"
         },
         "bots": {
           "name": "Agente de IA",
@@ -561,7 +561,11 @@
           "live": "En producción",
           "build": "Deploy listo",
           "visits": "Visitas",
-          "range": "Últimos 30 días"
+          "range": "Últimos 30 días",
+          "callTitle": "Llamada",
+          "client": "Vos",
+          "speaking": "Hablando",
+          "designTitle": "Reservá tu cancha"
         }
       }
     },
