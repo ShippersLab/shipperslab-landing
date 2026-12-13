@@ -22,6 +22,7 @@ const buttonVariantsOuter = cva(
         lg: "rounded-lg",
         pill: "rounded-full",
         square: "rounded-md",
+        round: "rounded-full",
         compact: "rounded-md",
       },
     },
@@ -47,6 +48,7 @@ const innerVariants = cva(
         lg: "text-sm rounded-md px-4 py-2",
         pill: "text-base rounded-full px-5 py-2.5",
         square: "justify-between gap-6 rounded-md py-1 pr-1 pl-4 text-sm sm:text-base",
+        round: "justify-between gap-5 rounded-full py-1 pr-1 pl-5 text-sm sm:text-base",
         compact: "rounded-sm px-3 py-1.5 text-sm",
       },
     },
@@ -57,8 +59,12 @@ const innerVariants = cva(
   },
 );
 
-const iconBoxVariants = cva("flex size-8 shrink-0 items-center justify-center rounded-sm", {
+const iconBoxVariants = cva("flex size-8 shrink-0 items-center justify-center", {
   variants: {
+    shape: {
+      square: "rounded-sm",
+      round: "rounded-full",
+    },
     variant: {
       primary: "bg-paper text-ink",
       secondary: "bg-ink text-paper",
@@ -67,12 +73,13 @@ const iconBoxVariants = cva("flex size-8 shrink-0 items-center justify-center ro
   },
   defaultVariants: {
     variant: "primary",
+    shape: "square",
   },
 });
 
 interface TextureButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: "primary" | "secondary" | "paper";
-  size?: "default" | "sm" | "lg" | "pill" | "square" | "compact";
+  size?: "default" | "sm" | "lg" | "pill" | "square" | "round" | "compact";
   icon?: React.ReactNode;
   asChild?: boolean;
 }
@@ -80,12 +87,14 @@ interface TextureButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 function IconBox({
   variant,
   icon,
+  round,
 }: {
   variant: "primary" | "secondary" | "paper";
   icon?: React.ReactNode;
+  round: boolean;
 }) {
   return (
-    <span aria-hidden className={iconBoxVariants({ variant })}>
+    <span aria-hidden className={iconBoxVariants({ variant, shape: round ? "round" : "square" })}>
       {icon ?? <ArrowUpRightIcon size={16} />}
     </span>
   );
@@ -96,7 +105,8 @@ const TextureButton = React.forwardRef<HTMLButtonElement, TextureButtonProps>(
     { children, variant = "primary", size = "default", icon, asChild = false, className, ...props },
     ref,
   ) => {
-    const isSquare = size === "square";
+    const isRound = size === "round";
+    const isSquare = size === "square" || isRound;
 
     if (asChild) {
       const child = React.Children.only(children) as React.ReactElement<{
@@ -108,7 +118,7 @@ const TextureButton = React.forwardRef<HTMLButtonElement, TextureButtonProps>(
             undefined,
             <>
               {child.props.children}
-              <IconBox variant={variant} icon={icon} />
+              <IconBox variant={variant} icon={icon} round={isRound} />
             </>,
           )
         : children;
@@ -136,7 +146,7 @@ const TextureButton = React.forwardRef<HTMLButtonElement, TextureButtonProps>(
       >
         <span className={innerVariants({ variant, size })}>
           {children}
-          {isSquare ? <IconBox variant={variant} icon={icon} /> : null}
+          {isSquare ? <IconBox variant={variant} icon={icon} round={isRound} /> : null}
         </span>
       </button>
     );

@@ -1,7 +1,7 @@
 export {
-  buildBlogIndexStructuredData,
-  buildBlogPostStructuredData,
-} from "@/lib/seo/structured-data/blog";
+  buildArticlesIndexStructuredData,
+  buildArticleStructuredData,
+} from "@/lib/seo/structured-data/articles";
 export {
   buildCasosStructuredData,
   buildEstacionarCaseStructuredData,

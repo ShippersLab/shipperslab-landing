@@ -9,7 +9,9 @@ type SectionHeadingProps = {
   title: string;
   description?: string;
   action?: ReactNode;
+  as?: "h1" | "h2";
   className?: string;
+  contentClassName?: string;
   descriptionClassName?: string;
   titleClassName?: string;
   titleDelay?: number;
@@ -20,7 +22,9 @@ export function SectionHeading({
   title,
   description,
   action,
+  as: Heading = "h2",
   className,
+  contentClassName,
   descriptionClassName,
   titleClassName,
   titleDelay = 0,
@@ -33,8 +37,8 @@ export function SectionHeading({
         className,
       )}
     >
-      <div className="max-w-2xl">
-        <h2
+      <div className={cn("max-w-2xl", contentClassName)}>
+        <Heading
           className={cn(
             "font-display text-[clamp(2.25rem,4.5vw,3.5rem)] leading-[1.05] tracking-display text-balance text-ink",
             titleClassName,
@@ -50,7 +54,7 @@ export function SectionHeading({
             inViewMargin="0px 0px -10% 0px"
             className="inline"
           />
-        </h2>
+        </Heading>
         {description ? (
           <WordReveal
             text={description}

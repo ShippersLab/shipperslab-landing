@@ -8,6 +8,23 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
+const retiredBlogSlugs = [
+  "como-migrar-de-woocommerce-a-tiendanube",
+  "como-pagarle-al-personal-de-eventos",
+  "como-organizar-una-empresa-de-eventos",
+];
+
+function blogRedirects(prefix: string) {
+  return [
+    ...retiredBlogSlugs.map((slug) => ({
+      source: `${prefix}/blog/${slug}`,
+      destination: `${prefix}/articulos`,
+    })),
+    { source: `${prefix}/blog`, destination: `${prefix}/articulos` },
+    { source: `${prefix}/blog/:slug`, destination: `${prefix}/articulos/:slug` },
+  ].map((redirect) => ({ ...redirect, permanent: true }));
+}
+
 const nextConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
@@ -20,6 +37,9 @@ const nextConfig: NextConfig = {
   experimental: {
     optimizePackageImports: ["@hugeicons/core-free-icons"],
     agentUpgrade: "security",
+  },
+  async redirects() {
+    return [...blogRedirects(""), ...blogRedirects("/en")];
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

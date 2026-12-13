@@ -45,6 +45,7 @@
   --shadow-2xl: none;
 
   --container-content: 75rem;
+  --container-article: 46rem;
   --spacing-section: 112px;
 }
 
@@ -298,13 +299,13 @@ body [data-rmiz-modal-overlay="hidden"] {
   --tw-prose-td-borders: var(--border);
   max-width: none;
   font-size: 1rem;
-  line-height: 1.7;
+  line-height: 1.6;
 
   & h2 {
     font-family: var(--font-heading);
     font-weight: 400;
     letter-spacing: var(--tracking-heading);
-    font-size: 1.625rem;
+    font-size: 1.5rem;
     line-height: 1.15;
     margin-top: 3rem;
     margin-bottom: 1rem;
@@ -320,11 +321,9 @@ body [data-rmiz-modal-overlay="hidden"] {
     line-height: 1.2;
   }
 
-  & a {
-    font-weight: 500;
-    text-decoration-line: underline;
-    text-decoration-color: var(--accent);
-    text-underline-offset: 4px;
+  & a:not(:where(.not-prose a)) {
+    font-weight: 600;
+    text-decoration-line: none;
   }
 
   & a:focus-visible {

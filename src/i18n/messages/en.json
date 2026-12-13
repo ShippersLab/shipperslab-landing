@@ -76,21 +76,30 @@
         "id": "systems",
         "title": "Custom management systems",
         "description": "Leave the spreadsheet and run inventory, orders and bookings in one place. That is how we built {EventOps}, shaped around how each business works.",
-        "includes": ["Inventory and orders", "A dashboard with your numbers"],
+        "includes": [
+          "Inventory and orders",
+          "A dashboard with your numbers"
+        ],
         "audience": "Businesses with stock and orders"
       },
       {
         "id": "presence",
         "title": "Websites, booking and catalogs",
         "description": "Help customers find you, book and order without friction. We build your website, a catalog with WhatsApp ordering or online booking like {Tuturnero}, de ShippersLab.",
-        "includes": ["Online booking", "Catalog with WhatsApp orders"],
+        "includes": [
+          "Online booking",
+          "Catalog with WhatsApp orders"
+        ],
         "audience": "Shops and small businesses"
       },
       {
         "id": "bots",
         "title": "Bots and AI agents",
         "description": "Answer around the clock without living on your phone. A WhatsApp bot takes orders, books appointments and flags what needs a person.",
-        "includes": ["Automatic orders and bookings", "Handoff to a person"],
+        "includes": [
+          "Automatic orders and bookings",
+          "Handoff to a person"
+        ],
         "audience": "Businesses with lots of questions"
       },
       {
@@ -145,7 +154,10 @@
       "heroAlt": "Screenshot of the EventOps home page",
       "title": "EventOps",
       "summary": "Calendar, staff and finances for your events company.",
-      "tags": ["Event management", "B2B"],
+      "tags": [
+        "Event management",
+        "B2B"
+      ],
       "metaTitle": "EventOps: event company management system",
       "metaDescription": "EventOps brings the calendar, clients, staff and finances of an event company into a single system. A ShippersLab own product, in production.",
       "visitLabel": "Try EventOps",
@@ -191,8 +203,8 @@
         {
           "title": "The problem.",
           "body": [
-            "An events company juggles dates, crews, clients and payments at once. With everything spread across spreadsheets and messages, two events overlap, staff is missing and nobody knows how much came in and how much is still owed.",
-            "If you still run it on spreadsheets, read [how to organize an events company](/blog/como-organizar-una-empresa-de-eventos)."
+            "With operations spread across spreadsheets and messages, mistakes show up at the worst moment: two events on the same date, a setup with no crew or an installment nobody collected. Every detail gets copied by hand and nobody sees the whole month.",
+            "If you still run it on spreadsheets, start with [how to choose between Excel and a system](/articulos/excel-o-sistema-de-gestion)."
           ]
         },
         {
@@ -218,7 +230,9 @@
         },
         {
           "title": "Where it stands.",
-          "body": ["EventOps is in production and events companies use it."]
+          "body": [
+            "EventOps is in production and events companies use it."
+          ]
         }
       ],
       "productTitle": "Get your events company in order.",
@@ -231,7 +245,10 @@
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
       "summary": "Online booking for courts and professionals, from ShippersLab.",
-      "tags": ["Online booking", "Courts"],
+      "tags": [
+        "Online booking",
+        "Courts"
+      ],
       "metaTitle": "Tuturnero, de ShippersLab: online booking",
       "metaDescription": "Tuturnero, de ShippersLab is online booking for court complexes and independent professionals in Argentina. Clients book at tuturnero.app with no account.",
       "visitLabel": "Try Tuturnero",
@@ -338,7 +355,10 @@
       "title": "Estacionar",
       "category": "Branding · Parking marketplace",
       "summary": "The identity of a marketplace to rent and find parking spaces.",
-      "tags": ["Marketplace", "Branding"],
+      "tags": [
+        "Marketplace",
+        "Branding"
+      ],
       "metaTitle": "Estacionar: the parking space marketplace",
       "metaDescription": "Estacionar connects people with an unused garage to drivers looking for parking. A ShippersLab own product: brand, app and landing page. Not published yet.",
       "eyebrow": "Own product",
@@ -399,22 +419,22 @@
     "ctaButton": "Tell us your problem",
     "ctaMore": "See more projects"
   },
-  "blog": {
-    "navLabel": "Blog",
-    "metaTitle": "Blog: software and web for small businesses",
-    "metaDescription": "Practical guides for small businesses and shops about websites, management systems, integrations and automation. No jargon.",
-    "title": "Software and website blog for small businesses.",
-    "description": "Practical guides for small businesses and shops on websites, systems, integrations and automation.",
-    "readMore": "Read article",
-    "publishedOn": "Published on",
-    "answerLabel": "Short answer",
+  "articles": {
+    "navLabel": "Articles",
+    "metaTitle": "Articles",
+    "metaDescription": "Guides for small business owners in Argentina: when to leave Excel, how to request a software quote and whether you need a website.",
+    "title": "Guides to make better calls in your business.",
+    "description": "Tests, tables and checklists on systems, quotes and websites for shops and small businesses.",
+    "moreTitle": "More articles",
+    "breadcrumbLabel": "Breadcrumb",
     "draft": "Draft",
     "empty": "No articles published yet.",
-    "ctaTitle": "Have a similar problem? Let's talk.",
-    "ctaDescription": "Tell us what eats your time or what you want to organize. We set up a free 30-minute call and reply with scope and price in writing.",
-    "ctaButton": "Tell us your problem",
     "home": "Home",
-    "readingTime": "{minutes} min read"
+    "categories": {
+      "systems": "Systems",
+      "pricing": "Quotes",
+      "web": "Websites"
+    }
   },
   "home": {
     "hero": {
@@ -478,11 +498,23 @@
       ],
       "demo": {
         "systems": {
-          "tabs": ["Orders", "Stock", "Cash"],
-          "orders": ["Table 4 · 2 coffees", "Pickup · 1 cake", "Delivery · 3 croissants"],
+          "tabs": [
+            "Orders",
+            "Stock",
+            "Cash"
+          ],
+          "orders": [
+            "Table 4 · 2 coffees",
+            "Pickup · 1 cake",
+            "Delivery · 3 croissants"
+          ],
           "pending": "New",
           "done": "Ready",
-          "stock": ["Coffee beans", "Milk", "Flour"],
+          "stock": [
+            "Coffee beans",
+            "Milk",
+            "Flour"
+          ],
           "restock": "Restock",
           "cash": "Today's sales",
           "title": "Dashboard",
@@ -507,13 +539,20 @@
             {
               "source": "Email",
               "trigger": "Supplier invoice received",
-              "steps": ["Read the PDF", "Logged it in the sheet", "Scheduled the payment"],
+              "steps": [
+                "Read the PDF",
+                "Logged it in the sheet",
+                "Scheduled the payment"
+              ],
               "result": "Payment scheduled for Friday"
             },
             {
               "source": "Stock",
               "trigger": "3 boxes of milk left",
-              "steps": ["Drafted the supplier order", "Asked for your approval"],
+              "steps": [
+                "Drafted the supplier order",
+                "Asked for your approval"
+              ],
               "result": "Waiting for your OK"
             }
           ]
@@ -521,7 +560,10 @@
         "presence": {
           "url": "roastery.com",
           "brand": "Roastery",
-          "nav": ["Shop", "Visit"],
+          "nav": [
+            "Shop",
+            "Visit"
+          ],
           "hero": "Specialty coffee, roasted every week.",
           "heroBody": "Nationwide shipping in 48 h.",
           "heroCta": "Shop now",
@@ -552,10 +594,19 @@
           "footer": "© Roastery"
         },
         "products": {
-          "steps": ["Idea", "Design", "Build", "Launch"],
+          "steps": [
+            "Idea",
+            "Design",
+            "Build",
+            "Launch"
+          ],
           "idea": "Let customers book and pay from their phone.",
           "appName": "Bookings",
-          "items": ["Court 1 · 18:00", "Court 2 · 19:30", "Court 3 · 21:00"],
+          "items": [
+            "Court 1 · 18:00",
+            "Court 2 · 19:30",
+            "Court 3 · 21:00"
+          ],
           "book": "Book",
           "url": "yourproduct.app",
           "live": "In production",

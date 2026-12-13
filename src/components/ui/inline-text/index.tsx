@@ -4,17 +4,17 @@ import type { ReactNode } from "react";
 
 import { LocalizedLink } from "@/i18n/link";
 import { useI18n } from "@/i18n/provider";
-import { omitUnpublishedBlogLinks } from "@/lib/blog";
+import { omitUnpublishedArticleLinks } from "@/lib/articles";
 
 const INLINE_LINK = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/(?!\/)[^)\s]+)\)/;
 
 export const INLINE_LINK_CLASS =
-  "font-medium text-ink underline decoration-accent underline-offset-4 transition-[text-decoration-thickness] duration-200 ease-out hover:decoration-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
+  "font-semibold text-ink transition-colors duration-200 ease-out hover:text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
 export function InlineText({ text, className }: { text: string; className?: string }) {
   const { messages } = useI18n();
   const nodes: ReactNode[] = [];
-  let rest = omitUnpublishedBlogLinks(text);
+  let rest = omitUnpublishedArticleLinks(text);
 
   while (rest.length > 0) {
     const match = rest.match(INLINE_LINK);

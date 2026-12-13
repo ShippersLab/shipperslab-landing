@@ -1,0 +1,127 @@
+{
+  "title": "Do you need a website?",
+  "metaDescription": "A table to decide whether a website helps your shop or small business, what to do for free first and how to tell if your current one brings enquiries.",
+  "excerpt": "A table to decide, and the free steps worth doing first.",
+  "coverAlt": "A browser window in the center, joined by dotted lines to points around it",
+  "intro": [
+    "Many businesses in Argentina sell well through Instagram, WhatsApp and word of mouth. A website won't sell on its own, but in some cases it saves you hours of chat and gets you found by people who don't know you yet.",
+    "Below is how to decide, and what you can do this week without spending money."
+  ],
+  "sections": [
+    {
+      "title": "Decide with this table",
+      "paragraphs": ["Count how many rows describe you in each column."],
+      "table": {
+        "caption": "When a website helps and when it can wait",
+        "labelColumn": "Topic",
+        "columns": ["It helps", "It can wait"],
+        "rows": [
+          {
+            "label": "How people find you",
+            "cells": [
+              "They search Google for your name or for what you sell.",
+              "Everyone comes through a referral."
+            ]
+          },
+          {
+            "label": "Questions",
+            "cells": [
+              "You answer prices, hours, shipping or payment methods all day.",
+              "You can't keep up with the orders you already have."
+            ]
+          },
+          {
+            "label": "What you offer",
+            "cells": [
+              "It is easier to understand with photos and descriptions.",
+              "You are still testing what to sell and it changes weekly."
+            ]
+          },
+          {
+            "label": "Trust",
+            "cells": [
+              "Customers look you up before writing or paying.",
+              "Your buyers already know you."
+            ]
+          },
+          {
+            "label": "Upkeep",
+            "cells": [
+              "You can keep prices and contact details current.",
+              "Nobody will update it. Old prices drive customers away."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "What to do before paying for a website",
+      "paragraphs": ["All of this is free and becomes your material later."],
+      "ordered": true,
+      "items": [
+        "Create or claim your Google Business Profile. Add hours, phone, area and your own photos.",
+        "Write down the ten questions you get most and answer them in one document.",
+        "Build the WhatsApp Business catalog with your best sellers.",
+        "Ask happy customers for a review and reply to every one you get.",
+        "For two weeks, ask each new customer how they found you."
+      ],
+      "closing": "If that settles the enquiries, you can wait. If you are still explaining the same things, your website copy is already written."
+    },
+    {
+      "title": "What it needs to be useful",
+      "paragraphs": ["For a shop or small business, a little done well is enough."],
+      "items": [
+        "What you do, for whom and where, as soon as it opens.",
+        "Prices, ranges or a starting price.",
+        "Real photos of the place, the team or the work.",
+        "A WhatsApp button in plain sight on a phone.",
+        "Hours and address matching the ones on Google."
+      ],
+      "closing": "Register the domain in your own name. In Argentina, .com.ar domains are handled by NIC Argentina, so the address stays yours if you change providers.",
+      "link": {
+        "label": "See how we build websites and catalogs",
+        "href": "/#servicios"
+      }
+    },
+    {
+      "title": "How to tell if your current one works",
+      "paragraphs": ["Check these four things. If one fails, start there."],
+      "items": [
+        "Search Console. It is free and shows how often you appeared on Google, how many people clicked and what they searched.",
+        "Enquiries. Add a WhatsApp link with a prefilled message saying where they came from, and count them.",
+        "Speed. PageSpeed Insights tells you for free whether it loads slowly and why.",
+        "Phone. Open it on your own and look for a way to get in touch. If you have to zoom or hunt, fix it."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Quick checklist",
+    "intro": "Before deciding, answer:",
+    "items": [
+      "Do people search Google for my business or for what I sell?",
+      "Do I answer the same questions several times a day?",
+      "Is what I sell easier to understand with photos and descriptions?",
+      "Do my customers need to trust me before paying?",
+      "Do I depend on a single social network to be found?",
+      "Will I be able to keep the information current?"
+    ],
+    "closing": "If you said yes to several of the first five and also to the last one, it is a good time."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Is Instagram enough?",
+        "answer": "To start, often yes. Keep in mind the account depends on the platform and Google won't always show it when someone searches for what you sell."
+      },
+      {
+        "question": "Do I need a shopping cart?",
+        "answer": "If you sell few products or each sale needs a conversation, a catalog with orders over WhatsApp is usually enough."
+      },
+      {
+        "question": "How long until it shows up on Google?",
+        "answer": "There is no fixed time. Adding it to Search Console, submitting the sitemap and linking it from your Google profile helps."
+      }
+    ]
+  }
+}

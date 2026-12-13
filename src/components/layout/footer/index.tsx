@@ -53,8 +53,8 @@ export function Footer() {
             <LocalizedLink href="/casos" className={LINK_CLASS}>
               {messages.nav.casos}
             </LocalizedLink>
-            <LocalizedLink href="/blog" className={LINK_CLASS}>
-              {messages.blog.navLabel}
+            <LocalizedLink href="/articulos" className={LINK_CLASS}>
+              {messages.articles.navLabel}
             </LocalizedLink>
           </div>
 

@@ -76,21 +76,30 @@
         "id": "systems",
         "title": "Sistemas de gestión a medida",
         "description": "Dejá el Excel y manejá stock, pedidos y turnos en un solo lugar. Hicimos {EventOps} así, a medida de cómo trabaja cada negocio.",
-        "includes": ["Stock y pedidos", "Panel con tus números"],
+        "includes": [
+          "Stock y pedidos",
+          "Panel con tus números"
+        ],
         "audience": "Pymes con stock y pedidos"
       },
       {
         "id": "presence",
         "title": "Webs, turneros y catálogos",
         "description": "Que tus clientes te encuentren, reserven y te pidan sin vueltas. Armamos tu web, tu catálogo con pedidos por WhatsApp o tu turnero, como {Tuturnero}, de ShippersLab.",
-        "includes": ["Turnos online", "Catálogo con pedidos por WhatsApp"],
+        "includes": [
+          "Turnos online",
+          "Catálogo con pedidos por WhatsApp"
+        ],
         "audience": "Comercios y emprendedores"
       },
       {
         "id": "bots",
         "title": "Bots y agentes de IA",
         "description": "Atendé a toda hora sin estar pegado al celular. Un bot en WhatsApp toma pedidos, agenda turnos y te avisa cuando hace falta una persona.",
-        "includes": ["Pedidos y turnos automáticos", "Aviso cuando entra una persona"],
+        "includes": [
+          "Pedidos y turnos automáticos",
+          "Aviso cuando entra una persona"
+        ],
         "audience": "Negocios con muchas consultas"
       },
       {
@@ -145,7 +154,10 @@
       "heroAlt": "Captura de la página de inicio de EventOps",
       "title": "EventOps",
       "summary": "Calendario, personal y finanzas de tu empresa de eventos.",
-      "tags": ["Gestión de eventos", "B2B"],
+      "tags": [
+        "Gestión de eventos",
+        "B2B"
+      ],
       "metaTitle": "EventOps: sistema de gestión para eventos",
       "metaDescription": "EventOps reúne calendario, clientes, personal y finanzas de una empresa de eventos en un solo sistema. Producto propio de ShippersLab, en producción.",
       "visitLabel": "Probar EventOps",
@@ -191,8 +203,8 @@
         {
           "title": "El problema.",
           "body": [
-            "Una empresa de eventos maneja fechas, equipos, clientes y pagos al mismo tiempo. Con todo repartido en planillas y mensajes, se pisan dos eventos, falta personal y nadie sabe cuánto entró y cuánto falta cobrar.",
-            "Si todavía lo resolvés con planillas, leé [cómo organizar una empresa de eventos](/blog/como-organizar-una-empresa-de-eventos)."
+            "Con la operación repartida en planillas y mensajes, los errores llegan en el peor momento: dos eventos en la misma fecha, un montaje sin gente o una cuota que nadie cobró. Cada dato se copia a mano de un lado a otro y nadie tiene la foto completa del mes.",
+            "Si hoy lo resolvés con planillas, empezá por [cómo decidir entre Excel y un sistema](/articulos/excel-o-sistema-de-gestion)."
           ]
         },
         {
@@ -218,7 +230,9 @@
         },
         {
           "title": "Dónde está hoy.",
-          "body": ["EventOps está en producción y lo usan empresas de eventos."]
+          "body": [
+            "EventOps está en producción y lo usan empresas de eventos."
+          ]
         }
       ],
       "productTitle": "Ordená tu empresa de eventos.",
@@ -231,7 +245,10 @@
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
       "summary": "Turnero online para canchas y profesionales, de ShippersLab.",
-      "tags": ["Turnero online", "Canchas"],
+      "tags": [
+        "Turnero online",
+        "Canchas"
+      ],
       "metaTitle": "Tuturnero, de ShippersLab: turnero online",
       "metaDescription": "Tuturnero, de ShippersLab, es el turnero online para complejos con canchas y profesionales independientes en Argentina. El cliente reserva en tuturnero.app.",
       "visitLabel": "Probar Tuturnero",
@@ -338,7 +355,10 @@
       "title": "Estacionar",
       "category": "Branding · Marketplace de estacionamiento",
       "summary": "La identidad de un marketplace para alquilar y encontrar cocheras.",
-      "tags": ["Marketplace", "Branding"],
+      "tags": [
+        "Marketplace",
+        "Branding"
+      ],
       "metaTitle": "Estacionar: el marketplace de cocheras",
       "metaDescription": "Estacionar conecta a quienes tienen una cochera sin usar con quienes buscan dónde estacionar. Producto propio de ShippersLab. Aún sin publicar.",
       "eyebrow": "Producto propio",
@@ -399,22 +419,22 @@
     "ctaButton": "Contanos tu problema",
     "ctaMore": "Ver más casos"
   },
-  "blog": {
-    "navLabel": "Blog",
-    "metaTitle": "Blog: software y webs para pymes",
-    "metaDescription": "Guías prácticas para pymes y comercios sobre páginas web, sistemas de gestión, integraciones y automatización. Sin tecnicismos.",
-    "title": "Blog de software y webs para pymes.",
-    "description": "Guías prácticas para pymes y comercios sobre webs, sistemas, integraciones y automatización.",
-    "readMore": "Leer artículo",
-    "publishedOn": "Publicado el",
-    "answerLabel": "Respuesta corta",
+  "articles": {
+    "navLabel": "Artículos",
+    "metaTitle": "Artículos",
+    "metaDescription": "Guías para dueños de pymes y comercios en Argentina: cuándo dejar Excel, cómo pedir un presupuesto de software y si te conviene una web.",
+    "title": "Guías para decidir mejor en tu negocio.",
+    "description": "Pruebas, tablas y checklists sobre sistemas, presupuestos y webs para pymes y comercios.",
+    "moreTitle": "Más artículos",
+    "breadcrumbLabel": "Ruta de navegación",
     "draft": "Borrador",
     "empty": "Todavía no hay artículos publicados.",
-    "ctaTitle": "Si tenés un problema parecido, charlemos.",
-    "ctaDescription": "Contanos qué te lleva tiempo o qué querés ordenar. Coordinamos 30 minutos gratis y te respondemos con alcance y precio por escrito.",
-    "ctaButton": "Contanos tu problema",
     "home": "Inicio",
-    "readingTime": "{minutes} min de lectura"
+    "categories": {
+      "systems": "Sistemas",
+      "pricing": "Presupuestos",
+      "web": "Webs"
+    }
   },
   "home": {
     "hero": {
@@ -478,11 +498,23 @@
       ],
       "demo": {
         "systems": {
-          "tabs": ["Pedidos", "Stock", "Caja"],
-          "orders": ["Mesa 4 · 2 cafés", "Retiro · 1 torta", "Envío · 3 medialunas"],
+          "tabs": [
+            "Pedidos",
+            "Stock",
+            "Caja"
+          ],
+          "orders": [
+            "Mesa 4 · 2 cafés",
+            "Retiro · 1 torta",
+            "Envío · 3 medialunas"
+          ],
           "pending": "Nuevo",
           "done": "Listo",
-          "stock": ["Café en grano", "Leche", "Harina"],
+          "stock": [
+            "Café en grano",
+            "Leche",
+            "Harina"
+          ],
           "restock": "Reponer",
           "cash": "Ventas de hoy",
           "title": "Panel",
@@ -507,13 +539,20 @@
             {
               "source": "Email",
               "trigger": "Llegó la factura del proveedor",
-              "steps": ["Leyó el PDF", "La cargó en la planilla", "Agendó el pago"],
+              "steps": [
+                "Leyó el PDF",
+                "La cargó en la planilla",
+                "Agendó el pago"
+              ],
               "result": "Pago agendado para el viernes"
             },
             {
               "source": "Stock",
               "trigger": "Quedan 3 cajas de leche",
-              "steps": ["Armó el pedido al proveedor", "Te pidió aprobación"],
+              "steps": [
+                "Armó el pedido al proveedor",
+                "Te pidió aprobación"
+              ],
               "result": "Esperando tu OK"
             }
           ]
@@ -521,7 +560,10 @@
         "presence": {
           "url": "tostadero.com",
           "brand": "Tostadero",
-          "nav": ["Tienda", "Visitanos"],
+          "nav": [
+            "Tienda",
+            "Visitanos"
+          ],
           "hero": "Café de especialidad, tostado cada semana.",
           "heroBody": "Envíos a todo el país en 48 h.",
           "heroCta": "Comprar",
@@ -552,10 +594,19 @@
           "footer": "© Tostadero"
         },
         "products": {
-          "steps": ["Idea", "Diseño", "Desarrollo", "Lanzamiento"],
+          "steps": [
+            "Idea",
+            "Diseño",
+            "Desarrollo",
+            "Lanzamiento"
+          ],
           "idea": "Que los clientes reserven y paguen desde el celular.",
           "appName": "Reservas",
-          "items": ["Cancha 1 · 18:00", "Cancha 2 · 19:30", "Cancha 3 · 21:00"],
+          "items": [
+            "Cancha 1 · 18:00",
+            "Cancha 2 · 19:30",
+            "Cancha 3 · 21:00"
+          ],
           "book": "Reservar",
           "url": "tuproducto.app",
           "live": "En producción",

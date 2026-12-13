@@ -1,7 +1,7 @@
 import { buildWhatsAppUrl } from "@/lib/contact/message";
 import es from "@/i18n/messages/es.json";
-import { getBlogPostContent } from "@/content/blog/content";
-import { getPublishedBlogPosts } from "@/lib/blog";
+import { getArticleContent } from "@/content/articles/content";
+import { getPublishedArticles } from "@/lib/articles";
 import { organizationSummary } from "@/lib/seo/shared/organization";
 import { plainText, singleLine } from "@/lib/seo/shared/text";
 import { site, team } from "@/lib/site";
@@ -44,11 +44,6 @@ export function buildLlmsTxt() {
   return [
     `# ${site.name}`,
     `> ${SUMMARY}`,
-    link(
-      "llms-full.txt",
-      `${site.url}/llms-full.txt`,
-      "texto completo en español de las páginas públicas y de los artículos publicados",
-    ),
     `Versión en inglés: ${site.url}/en (mismas páginas bajo ${site.url}/en/...)`,
     organizationSummary,
     `Para quién:\n\n${bullets(AUDIENCES)}`,
@@ -63,12 +58,12 @@ export function buildLlmsTxt() {
       link("EventOps", site.eventopsUrl),
     ].join("\n")}`,
     `## Servicios\n\n${services.join("\n")}`,
-    `## Blog\n\n${getPublishedBlogPosts()
+    `## Artículos\n\n${getPublishedArticles()
       .map((post) =>
         link(
-          getBlogPostContent(post.slug, "es").title,
-          `${site.url}/blog/${post.slug}`,
-          `${getBlogPostContent(post.slug, "es").excerpt} (${post.datePublished})`,
+          getArticleContent(post.slug, "es").title,
+          `${site.url}/articulos/${post.slug}`,
+          `${getArticleContent(post.slug, "es").excerpt} (${post.datePublished})`,
         ),
       )
       .join("\n")}`,

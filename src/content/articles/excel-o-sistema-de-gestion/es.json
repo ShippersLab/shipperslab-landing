@@ -1,0 +1,128 @@
+{
+  "title": "¿Excel o un sistema?",
+  "metaDescription": "Una prueba de cinco días para medir cuánto te cuesta la planilla, una tabla para decidir y los pasos para pasar a un sistema sin frenar los pedidos.",
+  "excerpt": "Una prueba de una semana y una tabla para decidir sin gastar de más.",
+  "coverAlt": "Celdas desordenadas de un lado que terminan en una grilla alineada del otro",
+  "intro": [
+    "Excel resuelve muy bien las cuentas y las listas. Empieza a costar cuando cinco personas trabajan sobre el mismo stock, o cuando cada pedido obliga a actualizar tres archivos a mano.",
+    "Para decidir alcanza con anotar lo que ya pasa en tu negocio. Esta guía te muestra cómo."
+  ],
+  "sections": [
+    {
+      "title": "La prueba de una semana",
+      "paragraphs": [
+        "Durante cinco días hábiles, pedile al equipo que anote una línea cada vez que pasa alguna de estas cosas. Sirve una hoja de papel al lado de la computadora."
+      ],
+      "items": [
+        "Copié un dato. De WhatsApp a la planilla, de la planilla a la factura o de una hoja a otra. Anotá cuántos minutos llevó.",
+        "No coincidía. El stock, un precio, el saldo de un cliente o una fecha de entrega.",
+        "Tuve que preguntar. Alguien no sabía dónde estaba el dato o cuál archivo era el bueno.",
+        "Hubo que rehacer. Un pedido mal cargado, una entrega repetida o un cobro duplicado."
+      ]
+    },
+    {
+      "title": "Hacé la cuenta con tus números",
+      "paragraphs": ["El viernes juntá las hojas y calculá:"],
+      "ordered": true,
+      "items": [
+        "Sumá los minutos de la semana y dividilos por 60. Son las horas que se van por semana.",
+        "Multiplicalas por 4 para tener una aproximación del mes.",
+        "Multiplicá ese número por lo que te cuesta una hora de trabajo. Eso pagás hoy por sostener la planilla."
+      ],
+      "closing": "Sumá aparte lo que costó cada error: mercadería que volvió, descuentos para compensar, ventas que se cayeron. Con ese total ya podés juzgar si un presupuesto es caro o barato para tu negocio."
+    },
+    {
+      "title": "Qué hacer según lo que anotaste",
+      "paragraphs": [
+        "Cambiar de herramienta es una de cuatro opciones, y a veces la más barata alcanza."
+      ],
+      "table": {
+        "caption": "Cuatro caminos según lo que pasa con la planilla",
+        "labelColumn": "Camino",
+        "columns": ["Cuándo", "Primer paso"],
+        "rows": [
+          {
+            "label": "Seguir igual",
+            "cells": [
+              "Cargan una o dos personas, hay pocos movimientos y los errores son raros.",
+              "Repetí la prueba cuando crezca el volumen."
+            ]
+          },
+          {
+            "label": "Ordenar la planilla",
+            "cells": [
+              "Los errores salen de columnas libres, hojas duplicadas o archivos llamados «final 2».",
+              "Un solo archivo compartido, listas desplegables, fórmulas protegidas y un responsable."
+            ]
+          },
+          {
+            "label": "Programa ya hecho",
+            "cells": [
+              "Trabajás como la mayoría de tu rubro: facturación, turnos o tienda online.",
+              "Probalo con un caso real antes de pagar el año."
+            ]
+          },
+          {
+            "label": "Sistema a medida",
+            "cells": [
+              "Tenés reglas propias, permisos distintos por persona o ya probaste un programa y volviste a Excel.",
+              "Escribí el alcance y pedí precio por la parte que más duele."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Cómo pasar sin frenar los pedidos",
+      "paragraphs": ["Si la cuenta dio a favor de cambiar, hacelo de a una parte."],
+      "ordered": true,
+      "items": [
+        "Elegí una sola parte. Pedidos o stock, la que juntó más anotaciones.",
+        "Limpiá esos datos. Un código por producto, un registro por cliente y un saldo contado en una fecha.",
+        "Cargá una tanda chica. Veinte productos o los pedidos de una semana alcanzan para ver qué falta.",
+        "Trabajá en paralelo. Los casos reales van al sistema y la planilla queda de referencia por un plazo acordado.",
+        "Cerrá la planilla. Cuando los números coinciden, esa hoja pasa a solo lectura."
+      ],
+      "closing": "Guardá la copia vieja: te sirve para consultar el historial."
+    },
+    {
+      "title": "Un caso que conocemos de cerca",
+      "paragraphs": [
+        "Una productora de eventos nos pidió presupuesto para un calendario, una lista de clientes y el flujo de caja. Tenía todo en un Excel. De ese trabajo salió EventOps, nuestro sistema para empresas de eventos: cada evento se carga una vez y de ahí salen el calendario, el presupuesto, los pagos y los gastos."
+      ],
+      "link": {
+        "label": "Ver el caso de EventOps",
+        "href": "/casos/eventops"
+      }
+    }
+  ],
+  "checklist": {
+    "title": "Antes de pedir precio",
+    "intro": "Si podés marcar estos cinco puntos, la primera charla rinde mucho más:",
+    "items": [
+      "Puedo contar un pedido desde que entra hasta que se cobra.",
+      "Sé qué parte duele más.",
+      "Tengo las planillas a mano, aunque estén desordenadas.",
+      "Sé quién carga, quién aprueba y quién no debería ver los costos.",
+      "Sé con qué se tiene que conectar: facturación, pagos o WhatsApp."
+    ],
+    "closing": "Con eso ya se puede empezar a escribir el alcance."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Sirve pasar a Google Sheets?",
+        "answer": "Como paso intermedio, muchas veces sí: varias personas editan a la vez y queda el historial de cambios. Los controles para que nadie pise una fórmula o cargue dos veces al mismo cliente los tenés que armar vos."
+      },
+      {
+        "question": "¿Qué datos de la planilla se aprovechan?",
+        "answer": "Productos y códigos, clientes sin duplicar, el stock que puedas contar y los pedidos abiertos. El historial viejo conviene traerlo solo si está completo y se entiende."
+      },
+      {
+        "question": "¿Hay que cambiar todo junto?",
+        "answer": "No. Se puede empezar por una parte y dejar el resto en Excel mientras tanto."
+      }
+    ]
+  }
+}

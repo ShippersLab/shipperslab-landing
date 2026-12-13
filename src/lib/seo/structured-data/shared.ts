@@ -10,7 +10,7 @@ export function websiteId(lang: Locale) {
 }
 
 export function homeLabel(lang: Locale) {
-  return getMessages(lang).blog.home;
+  return getMessages(lang).articles.home;
 }
 
 export function casosLabel(lang: Locale) {
