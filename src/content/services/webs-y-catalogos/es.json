@@ -1,0 +1,77 @@
+{
+  "navLabel": "Webs, tiendas y turnos online",
+  "metaTitle": "Páginas web, tiendas online y catálogos para comercios",
+  "metaDescription": "Landing pages, tiendas online, catálogos y turnos pensados para el celular y para aparecer en Google. Alcance y precio por escrito. Primera charla gratis.",
+  "title": "Páginas web, tiendas online y catálogos para tu negocio",
+  "lead": "Que te encuentren en Google, entiendan qué hacés en segundos y te escriban, reserven o compren.",
+  "sections": [
+    {
+      "title": "Qué resolvemos",
+      "paragraphs": [
+        "Mucha gente te busca antes de escribirte. Si no encuentra nada claro, sigue con otro. Armamos la presencia digital que tu negocio necesita, sin páginas de relleno."
+      ],
+      "items": [
+        "Landing page. Qué hacés, para quién, en qué zona y cómo contactarte.",
+        "Tienda online. Catálogo, carrito, pagos y envíos.",
+        "Catálogo con pedido por WhatsApp. El pedido te llega armado y cerrás en el chat.",
+        "Turnos online. Tus clientes reservan solos, a cualquier hora."
+      ]
+    },
+    {
+      "title": "Cómo mejora tu empresa",
+      "paragraphs": [
+        "Menos mensajes preguntando lo mismo, más consultas de gente que ya sabe lo que ofrecés y una dirección propia que no depende del algoritmo de una red social."
+      ]
+    },
+    {
+      "title": "Pensada para Google y para la IA",
+      "paragraphs": [
+        "Cada sitio sale con carga rápida, títulos y descripciones por página, datos estructurados, mapa del sitio y el texto visible para buscadores y asistentes de IA. Es la base para que te muestren cuando alguien busca lo que vendés."
+      ]
+    },
+    {
+      "title": "Lo que ya resolvimos",
+      "paragraphs": [
+        "Creamos [Tuturnero](/casos/tuturnero), un turnero online con página propia, link y QR, donde el cliente reserva sin crear cuenta. Y diseñamos de punta a punta [Estacionar](/casos/estacionar), un proyecto propio con marca, web app y landing, todavía sin publicar."
+      ]
+    },
+    {
+      "title": "Cómo trabajamos",
+      "items": [
+        "Charla gratis de 30 minutos sobre tu negocio y tus clientes.",
+        "Alcance y precio por escrito.",
+        "Diseño y textos primero, para que opines antes de construir.",
+        "Publicación, medición y ajustes."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "Lo que queremos resolver con vos",
+      "paragraphs": [
+        "Queremos que un buen comercio de barrio se vea tan bien online como en persona. Para decidir si ya es momento, leé [¿Tu negocio necesita una página web?](/articulos/como-saber-si-tu-negocio-necesita-pagina-web)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿El dominio queda a mi nombre?",
+        "answer": "Sí. Lo registramos a tu nombre para que la dirección siga siendo tuya."
+      },
+      {
+        "question": "¿Cuánto tarda en aparecer en Google?",
+        "answer": "No hay un plazo fijo. La damos de alta en Search Console y enviamos el mapa del sitio para acelerar el proceso."
+      },
+      {
+        "question": "¿Puedo cambiar precios y fotos?",
+        "answer": "Sí. Si vas a actualizar seguido, sumamos un panel para que lo hagas vos."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Qué encuentra hoy alguien que busca tu negocio?",
+    "body": "Mostranos y te decimos qué le falta.",
+    "label": "Quiero mi web"
+  }
+}

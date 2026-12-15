@@ -1,0 +1,77 @@
+{
+  "navLabel": "Websites, online stores and booking",
+  "metaTitle": "Websites, online stores and catalogs for local businesses",
+  "metaDescription": "Landing pages, online stores, catalogs and booking built for mobile and for Google. Scope and price in writing. First call is free.",
+  "title": "Websites, online stores and catalogs for your business",
+  "lead": "Get found on Google, explain what you do in seconds and let people write, book or buy.",
+  "sections": [
+    {
+      "title": "What we solve",
+      "paragraphs": [
+        "Many people look you up before they write. If they find nothing clear, they move on. We build the online presence your business needs, with no filler pages."
+      ],
+      "items": [
+        "Landing page. What you do, for whom, where and how to reach you.",
+        "Online store. Catalog, cart, payments and shipping.",
+        "Catalog with WhatsApp orders. The order arrives complete and you close it in the chat.",
+        "Online booking. Customers book on their own, at any hour."
+      ]
+    },
+    {
+      "title": "How it improves your company",
+      "paragraphs": [
+        "Fewer messages asking the same thing, more inquiries from people who already know what you offer and an address of your own that does not depend on a social network algorithm."
+      ]
+    },
+    {
+      "title": "Built for Google and AI",
+      "paragraphs": [
+        "Every site ships with fast loading, per-page titles and descriptions, structured data, a sitemap and text that search engines and AI assistants can read. That is the base for showing up when someone searches for what you sell."
+      ]
+    },
+    {
+      "title": "What we have already built",
+      "paragraphs": [
+        "We created [Tuturnero](/casos/tuturnero), an online booking product with its own page, link and QR code, where customers book without an account. We also designed [Estacionar](/casos/estacionar) end to end, our own project with brand, web app and landing page, not launched yet."
+      ]
+    },
+    {
+      "title": "How we work",
+      "items": [
+        "Free 30-minute call about your business and your customers.",
+        "Scope and price in writing.",
+        "Design and copy first, so you can weigh in before we build.",
+        "Launch, measure and adjust."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "What we want to solve with you",
+      "paragraphs": [
+        "We want a good neighborhood business to look as good online as in person. To decide whether it is time, read [Does your business need a website?](/articulos/como-saber-si-tu-negocio-necesita-pagina-web)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Is the domain in my name?",
+        "answer": "Yes. We register it in your name so the address stays yours."
+      },
+      {
+        "question": "How long until it shows up on Google?",
+        "answer": "There is no fixed timeline. We add it to Search Console and submit the sitemap to speed things up."
+      },
+      {
+        "question": "Can I change prices and photos?",
+        "answer": "Yes. If you update often, we add a panel so you can do it yourself."
+      }
+    ]
+  },
+  "cta": {
+    "title": "What does someone find today when they look for your business?",
+    "body": "Show us and we will tell you what is missing.",
+    "label": "I want my website"
+  }
+}

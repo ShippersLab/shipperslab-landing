@@ -1,0 +1,71 @@
+{
+  "navLabel": "Products from scratch",
+  "metaTitle": "Digital product and MVP development from scratch",
+  "metaDescription": "From idea to a product in use: validation, design, development and launch with one team. Scope and price in writing. First call is free.",
+  "title": "Digital product development from scratch",
+  "lead": "We take your idea, test it with real people and turn it into a product that gets used.",
+  "sections": [
+    {
+      "title": "What we solve",
+      "paragraphs": [
+        "Ideas are plentiful. The hard part is shipping something that people open and come back to. We handle that whole path."
+      ],
+      "items": [
+        "Validation. We define who it is for, what it solves and what to test first.",
+        "Design. Brand, screens and copy made for the people who will use it.",
+        "Development. Web app, database, payments and infrastructure.",
+        "Launch. Release, measure and ship the next versions."
+      ]
+    },
+    {
+      "title": "How it improves your company",
+      "paragraphs": [
+        "You try a new line of business without building an in-house team, you invest in stages and you let real usage decide what to build next."
+      ]
+    },
+    {
+      "title": "What we have already built",
+      "paragraphs": [
+        "We do it first with our own products. [Tuturnero](/casos/tuturnero) is in production and its customers use it every day. We designed and built [Estacionar](/casos/estacionar) end to end, brand included, and it is not launched yet."
+      ]
+    },
+    {
+      "title": "How we work",
+      "items": [
+        "Free 30-minute call about the idea and who needs it.",
+        "Scope for a small first version, with price and date in writing.",
+        "Progress every week, with something you can already try.",
+        "Launch and improve based on what people do."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "What we want to solve with you",
+      "paragraphs": [
+        "We want more ideas from here to get out into the world. Yours may be a note on your phone today and in the hands of its first users in a few weeks. If your product needs to answer or automate, see [AI agents](/bots-con-ia)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Do I need everything defined?",
+        "answer": "No. The problem and who has it are enough. We build the rest together."
+      },
+      {
+        "question": "What is a first version or MVP?",
+        "answer": "The smallest version that already solves the main problem and lets you learn from real users."
+      },
+      {
+        "question": "Who owns the product?",
+        "answer": "We put it in writing in the proposal, before we start."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Is there an idea you keep coming back to?",
+    "body": "Tell us what it is and how you would test it.",
+    "label": "Bring your idea"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "navLabel": "Sistemas de gestión a medida",
+  "metaTitle": "Sistema de gestión a medida para pymes y comercios",
+  "metaDescription": "Stock, ventas, pedidos, caja y turnos en un solo sistema, armado para cómo trabaja tu negocio. Alcance y precio por escrito. Primera charla gratis.",
+  "title": "Sistemas de gestión a medida para pymes y comercios",
+  "lead": "Tu negocio entero en un solo lugar: lo que entra, lo que sale, lo que se debe y lo que hay que reponer. Armado para cómo trabajás vos.",
+  "sections": [
+    {
+      "title": "Qué resolvemos",
+      "paragraphs": [
+        "La planilla funciona hasta que el negocio crece. Después aparecen las copias, los datos que no coinciden y una sola persona que entiende cómo está armado todo. Un sistema de gestión ordena esa operación y la deja a la vista."
+      ],
+      "items": [
+        "Stock y depósito. Cada venta descuenta sola y sabés qué reponer antes de quedarte sin mercadería.",
+        "Pedidos y ventas. Cada pedido se carga una vez y todo el equipo ve en qué estado está.",
+        "Caja y cobranzas. Cuánto entró, quién debe y qué vence esta semana.",
+        "Turnos y agenda. Cada persona con su agenda y cada cliente con su historial.",
+        "Reportes. Los números del mes sin armar nada a mano."
+      ]
+    },
+    {
+      "title": "Cómo mejora tu empresa",
+      "paragraphs": [
+        "El tiempo que hoy se va en copiar, revisar y preguntar vuelve al equipo. Decidís con datos del día, sumás gente sin que el proceso dependa de la memoria de nadie y cada persona ve solo lo que le corresponde."
+      ]
+    },
+    {
+      "title": "Lo que ya resolvimos",
+      "paragraphs": [
+        "Construimos y operamos productos propios que se usan todos los días, como [Tuturnero](/casos/tuturnero), nuestro turnero online. El equipo trabajó en backend, infraestructura, AWS y frontend en empresas como Mercado Libre, Coderhouse, PUMA y NFTYDoor. Esa forma de construir es la que llevamos a tu negocio."
+      ]
+    },
+    {
+      "title": "Cómo trabajamos",
+      "items": [
+        "Charla gratis de 30 minutos. Nos contás cómo se mueve tu negocio y dónde se traba.",
+        "Alcance y precio por escrito. Qué entra, qué queda para después y cuándo está.",
+        "Avances cada semana. Ves el sistema funcionando y corregís antes de seguir.",
+        "Puesta en marcha. Cargamos tus datos y acompañamos al equipo en el arranque."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "Lo que queremos resolver con vos",
+      "paragraphs": [
+        "Queremos que ninguna pyme argentina pierda ventas por no saber qué tiene. Que abrir una sucursal sea cargar un local nuevo y listo. Que el dueño pueda irse una semana y el negocio siga a la vista desde el celular. Si todavía no sabés si te conviene, empezá por la guía [¿Excel o un sistema?](/articulos/excel-o-sistema-de-gestion)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Cuánto cuesta un sistema a medida?",
+        "answer": "Depende de cuántas partes del negocio cubre, cuántas personas lo usan y con qué se conecta. Después de la primera charla te pasamos el precio por escrito."
+      },
+      {
+        "question": "¿Cuánto tarda?",
+        "answer": "Lo partimos en etapas. La primera resuelve lo que más duele y se usa mientras construimos el resto."
+      },
+      {
+        "question": "¿Puedo traer mis planillas?",
+        "answer": "Sí. Pasamos productos, clientes y saldos al sistema nuevo y queda previsto en la propuesta."
+      },
+      {
+        "question": "¿Mi equipo lo va a poder usar?",
+        "answer": "Lo diseñamos alrededor de cómo trabaja tu equipo y lo prueban mientras se construye."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Tu operación ya no entra en una planilla?",
+    "body": "Contanos cómo trabajan hoy. En 30 minutos te decimos por dónde empezar.",
+    "label": "Contanos tu caso"
+  }
+}

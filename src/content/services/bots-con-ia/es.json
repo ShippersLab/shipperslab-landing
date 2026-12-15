@@ -1,0 +1,71 @@
+{
+  "navLabel": "Agentes de IA y automatizaciones",
+  "metaTitle": "Bots con IA y automatizaciones para negocios",
+  "metaDescription": "Agentes de IA que atienden, toman pedidos, agendan turnos y avisan a tu equipo. Automatizaciones conectadas a tus herramientas. Primera charla gratis.",
+  "title": "Bots con IA, agentes y automatizaciones para tu negocio",
+  "lead": "Tu negocio responde a cualquier hora, carga lo que tiene que cargar y te llama solo cuando hace falta una persona.",
+  "sections": [
+    {
+      "title": "Qué resolvemos",
+      "paragraphs": [
+        "Cada día se repiten las mismas preguntas, los mismos datos se copian de un lado a otro y hay consultas que llegan cuando nadie puede contestar. Ahí un agente de IA rinde de verdad."
+      ],
+      "items": [
+        "Atención. Responde precios, horarios, stock y estado de pedidos con la información de tu negocio.",
+        "Pedidos y turnos. Toma la solicitud completa y la deja cargada en tu sistema.",
+        "Tareas internas. Emite comprobantes, actualiza planillas y manda recordatorios.",
+        "Seguimiento. Retoma consultas que quedaron abiertas y avisa a quien corresponde."
+      ]
+    },
+    {
+      "title": "Cómo mejora tu empresa",
+      "paragraphs": [
+        "Contestás en segundos aunque sea domingo, el equipo deja de hacer de mensajero y ninguna consulta se pierde en un chat. La atención escala sin sumar horas."
+      ]
+    },
+    {
+      "title": "Cómo lo construimos",
+      "paragraphs": [
+        "Usamos IA donde suma y reglas simples donde alcanzan, porque son más baratas y predecibles. El bot trabaja con tus datos, tiene límites claros sobre lo que puede prometer y siempre puede pasar la conversación a una persona. El equipo tiene experiencia en backend, infraestructura, AWS e IA en empresas como Mercado Libre, Coderhouse, PUMA y NFTYDoor."
+      ]
+    },
+    {
+      "title": "Cómo trabajamos",
+      "items": [
+        "Charla gratis de 30 minutos. Miramos qué se repite y qué cuesta más.",
+        "Alcance y precio por escrito, con los costos mensuales de mensajería y de modelos de IA a la vista.",
+        "Primera versión con casos reales, revisada con vos cada semana.",
+        "Puesta en marcha y ajustes con las conversaciones de verdad."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "Lo que queremos resolver con vos",
+      "paragraphs": [
+        "Queremos que un negocio de tres personas atienda como uno de treinta. Que el pedido de las once de la noche entre solo y esté listo para preparar a las ocho. Para que el bot escriba en tus herramientas, mirá también [integraciones](/integraciones)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Funciona en WhatsApp?",
+        "answer": "Sí. Usamos la API oficial de WhatsApp Business. Sus costos por mensaje quedan detallados en la propuesta."
+      },
+      {
+        "question": "¿Y si el bot no sabe responder?",
+        "answer": "Lo decimos de antemano: deriva a una persona de tu equipo con el contexto de la conversación."
+      },
+      {
+        "question": "¿Tengo que cambiar de herramientas?",
+        "answer": "Casi nunca. El agente se conecta con lo que ya usás."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Qué contestás veinte veces por día?",
+    "body": "Contanos cuáles son y vemos cuánto de eso puede resolverse solo.",
+    "label": "Quiero automatizarlo"
+  }
+}

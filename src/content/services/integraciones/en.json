@@ -1,0 +1,72 @@
+{
+  "navLabel": "Integrations",
+  "metaTitle": "Integrations: connect WhatsApp, spreadsheets, payments and invoicing",
+  "metaDescription": "We connect the tools you already use: WhatsApp, spreadsheets, payments, invoicing and online stores. Enter data once. First call is free.",
+  "title": "Integrations so your tools work together",
+  "lead": "Enter something once and it shows up where it belongs, without replacing the software your team already knows.",
+  "sections": [
+    {
+      "title": "What we solve",
+      "paragraphs": [
+        "Each tool does its job well, but between them there is a person copying. That manual step costs hours and creates mistakes."
+      ],
+      "items": [
+        "WhatsApp with your system or spreadsheet.",
+        "Payments, such as Mercado Pago, with collections and customer accounts.",
+        "Electronic invoicing with Argentina's tax agency straight from the sale.",
+        "Online store with stock and prices.",
+        "Forms and inquiries from your website with your CRM or email."
+      ]
+    },
+    {
+      "title": "How it improves your company",
+      "paragraphs": [
+        "Stock that matches everywhere, invoices without retyping and reports built on complete data. Your team stops being the bridge between programs."
+      ]
+    },
+    {
+      "title": "How we build it",
+      "paragraphs": [
+        "We connect through official APIs, log every operation and, if a service fails, the data waits and retries. You find out before your customer does. The team has worked on backend, infrastructure and AWS at companies such as Mercado Libre, Coderhouse, PUMA and NFTYDoor."
+      ]
+    },
+    {
+      "title": "How we work",
+      "items": [
+        "Free 30-minute call: what you use and what you copy by hand.",
+        "We check what each tool allows and send scope and price in writing.",
+        "We test with real data before switching anything on.",
+        "Go live and follow up."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "What we want to solve with you",
+      "paragraphs": [
+        "We want nobody in your business to retype what is already written. When tools are not enough, the next step is a [custom management system](/sistemas-de-gestion)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Do I have to switch systems?",
+        "answer": "No. The point is to connect what already works."
+      },
+      {
+        "question": "Can any software be integrated?",
+        "answer": "It depends on whether it lets data in or out. We check before quoting and tell you if it is worth it."
+      },
+      {
+        "question": "What if something stops working?",
+        "answer": "The integration alerts and retries. Maintenance is optional and covers changes in each service."
+      }
+    ]
+  },
+  "cta": {
+    "title": "What are you copying by hand?",
+    "body": "Tell us between which programs and we will see how to join them.",
+    "label": "I want it connected"
+  }
+}
