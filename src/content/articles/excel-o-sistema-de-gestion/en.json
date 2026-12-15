@@ -1,11 +1,11 @@
 {
-  "title": "Excel or a system?",
-  "metaDescription": "A five-day test to measure what your spreadsheet costs you, a table to decide and the steps to move to a system without stopping orders.",
-  "excerpt": "A one-week test and a table to decide without overspending.",
+  "title": "Excel or a management system? How to decide",
+  "metaDescription": "When to move from Excel to a management system: a one-week test, a table to decide and how to switch without stopping orders.",
+  "excerpt": "A one-week test to log how much time the spreadsheet takes, a table with four paths and how to move to a system without stopping orders.",
   "coverAlt": "Scattered cells on one side flowing into an aligned grid on the other",
   "intro": [
     "Excel is very good at sums and lists. It gets expensive when five people work on the same stock, or when every order means updating three files by hand.",
-    "To decide, you only need to write down what already happens in your business. This guide shows you how."
+    "To decide, you only need to write down what already happens in your business. This guide shows you how, and when a [custom management system](/sistemas-de-gestion) is worth it."
   ],
   "sections": [
     {
@@ -22,7 +22,9 @@
     },
     {
       "title": "Run the numbers",
-      "paragraphs": ["On Friday, collect the sheets and work it out:"],
+      "paragraphs": [
+        "On Friday, collect the sheets and work it out:"
+      ],
       "ordered": true,
       "items": [
         "Add up the week's minutes and divide by 60. Those are the hours lost each week.",
@@ -39,7 +41,10 @@
       "table": {
         "caption": "Four paths depending on what happens with the spreadsheet",
         "labelColumn": "Path",
-        "columns": ["When", "First step"],
+        "columns": [
+          "When",
+          "First step"
+        ],
         "rows": [
           {
             "label": "Keep it",
@@ -74,7 +79,9 @@
     },
     {
       "title": "How to switch without stopping orders",
-      "paragraphs": ["If the numbers say switch, do it one part at a time."],
+      "paragraphs": [
+        "If the numbers say switch, do it one part at a time."
+      ],
       "ordered": true,
       "items": [
         "Pick a single part. Orders or stock, whichever collected more notes.",
@@ -86,14 +93,23 @@
       "closing": "Keep the old copy so you can look up history."
     },
     {
-      "title": "A case we know closely",
+      "title": "What your business gains with a management system",
       "paragraphs": [
-        "An events company asked us to quote a calendar, a customer list and a cash flow. Everything lived in one Excel file. That work became EventOps, our system for events companies: each event is entered once and the calendar, quote, payments and expenses come from it."
+        "You notice the change day to day:"
       ],
-      "link": {
-        "label": "See the EventOps case",
-        "href": "/casos/eventops"
-      }
+      "items": [
+        "One source. Stock, prices and customer balances are the same for everyone.",
+        "Less repeated work. What you enter in a sale updates cash and warehouse.",
+        "Clear permissions. Each person sees and edits what they should.",
+        "Current numbers. You know how the month is going without waiting to close it."
+      ]
+    },
+    {
+      "title": "How we help",
+      "paragraphs": [
+        "We build [custom management systems](/sistemas-de-gestion) for small and mid-size businesses. We start with the part that costs you most and you use it while we build the rest. If all you need is to join programs that already work, an [integration](/integraciones) is enough.",
+        "To see what it could cost in your case, read the guide to [custom system pricing](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
     }
   ],
   "checklist": {
@@ -122,6 +138,14 @@
       {
         "question": "Do we have to switch everything at once?",
         "answer": "No. You can start with one part and leave the rest in Excel in the meantime."
+      },
+      {
+        "question": "When is it worth moving from Excel to a system?",
+        "answer": "When several people edit the same data, mistakes repeat or the process depends on someone remembering. The one-week test shows it with your own numbers."
+      },
+      {
+        "question": "Does a management system make sense for a small business?",
+        "answer": "Yes, if it is built to size: one part of the business, a few screens and room to grow."
       }
     ]
   }

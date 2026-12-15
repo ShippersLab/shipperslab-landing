@@ -1,20 +1,25 @@
 {
-  "title": "Do you need a website?",
-  "metaDescription": "A table to decide whether a website helps your shop or small business, what to do for free first and how to tell if your current one brings enquiries.",
-  "excerpt": "A table to decide, and the free steps worth doing first.",
+  "title": "Does your business need a website?",
+  "metaDescription": "How to tell if your shop or small business needs a website: a table to decide, what to do for free first and how to measure enquiries.",
+  "excerpt": "A table to decide whether a website helps your shop, five free steps to take before paying for one and four checks for the site you already have.",
   "coverAlt": "A browser window in the center, joined by dotted lines to points around it",
   "intro": [
     "Many businesses in Argentina sell well through Instagram, WhatsApp and word of mouth. A website won't sell on its own, but in some cases it saves you hours of chat and gets you found by people who don't know you yet.",
-    "Below is how to decide, and what you can do this week without spending money."
+    "Below is how to decide, and what you can do this week without spending money. If you already know, see how we build [websites, online stores and catalogs](/webs-y-catalogos)."
   ],
   "sections": [
     {
       "title": "Decide with this table",
-      "paragraphs": ["Count how many rows describe you in each column."],
+      "paragraphs": [
+        "Count how many rows describe you in each column."
+      ],
       "table": {
         "caption": "When a website helps and when it can wait",
         "labelColumn": "Topic",
-        "columns": ["It helps", "It can wait"],
+        "columns": [
+          "It helps",
+          "It can wait"
+        ],
         "rows": [
           {
             "label": "How people find you",
@@ -56,7 +61,9 @@
     },
     {
       "title": "What to do before paying for a website",
-      "paragraphs": ["All of this is free and becomes your material later."],
+      "paragraphs": [
+        "All of this is free and becomes your material later."
+      ],
       "ordered": true,
       "items": [
         "Create or claim your Google Business Profile. Add hours, phone, area and your own photos.",
@@ -69,7 +76,9 @@
     },
     {
       "title": "What it needs to be useful",
-      "paragraphs": ["For a shop or small business, a little done well is enough."],
+      "paragraphs": [
+        "For a shop or small business, a little done well is enough."
+      ],
       "items": [
         "What you do, for whom and where, as soon as it opens.",
         "Prices, ranges or a starting price.",
@@ -77,20 +86,24 @@
         "A WhatsApp button in plain sight on a phone.",
         "Hours and address matching the ones on Google."
       ],
-      "closing": "Register the domain in your own name. In Argentina, .com.ar domains are handled by NIC Argentina, so the address stays yours if you change providers.",
-      "link": {
-        "label": "See how we build websites and catalogs",
-        "href": "/#servicios"
-      }
+      "closing": "Register the domain in your own name. In Argentina, .com.ar domains are handled by NIC Argentina, so the address stays yours if you change providers."
     },
     {
       "title": "How to tell if your current one works",
-      "paragraphs": ["Check these four things. If one fails, start there."],
+      "paragraphs": [
+        "Check these four things. If one fails, start there."
+      ],
       "items": [
         "Search Console. It is free and shows how often you appeared on Google, how many people clicked and what they searched.",
         "Enquiries. Add a WhatsApp link with a prefilled message saying where they came from, and count them.",
         "Speed. PageSpeed Insights tells you for free whether it loads slowly and why.",
         "Phone. Open it on your own and look for a way to get in touch. If you have to zoom or hunt, fix it."
+      ]
+    },
+    {
+      "title": "How we help",
+      "paragraphs": [
+        "We build fast [landing pages, online stores, catalogs and booking](/webs-y-catalogos), designed for mobile and ready for Google and AI assistants. If you also want inquiries answered on their own, we add an [AI agent](/bots-con-ia)."
       ]
     }
   ],
@@ -121,6 +134,14 @@
       {
         "question": "How long until it shows up on Google?",
         "answer": "There is no fixed time. Adding it to Search Console, submitting the sitemap and linking it from your Google profile helps."
+      },
+      {
+        "question": "What kind of website suits me?",
+        "answer": "If you sell a service, a clear landing page. If you sell products, a catalog or online store. If you work by appointment, online booking."
+      },
+      {
+        "question": "Does a website help AI assistants recommend me?",
+        "answer": "It helps: it gives them a clear place of your own to read what you do and where. It does not guarantee a recommendation."
       }
     ]
   }

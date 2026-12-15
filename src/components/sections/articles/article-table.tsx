@@ -10,7 +10,12 @@ type ArticleTableProps = {
 export function ArticleTable({ table }: ArticleTableProps) {
   return (
     <div className="scroll-hint-scope relative my-8">
-      <div className="scroll-hint-source overflow-x-auto">
+      <div
+        role="region"
+        aria-label={table.caption}
+        tabIndex={0}
+        className="scroll-hint-source overflow-x-auto focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+      >
         <table className="w-full min-w-xl table-fixed">
           <caption className="sr-only">{table.caption}</caption>
           <thead>

@@ -4,6 +4,7 @@ import { BlurReveal } from "@/components/ui/animation/blur-reveal";
 import { Reveal } from "@/components/ui/animation/reveal";
 import { TextureButton } from "@/components/ui/button/texture-button";
 import { FaqAccordion } from "@/components/ui/faq-accordion";
+import { RichText } from "@/components/ui/rich-text";
 import type { ArticleContent } from "@/content/articles/types";
 import { LocalizedLink } from "@/i18n/link";
 import { slugifyHeading } from "@/lib/articles";
@@ -13,7 +14,7 @@ export function ArticleBody({ article }: { article: ArticleContent }) {
     <div className="prose-article prose mt-10">
       {article.intro.map((paragraph) => (
         <Reveal as="p" key={paragraph}>
-          {paragraph}
+          <RichText text={paragraph} />
         </Reveal>
       ))}
 
@@ -24,7 +25,7 @@ export function ArticleBody({ article }: { article: ArticleContent }) {
           </BlurReveal>
           {section.paragraphs.map((paragraph) => (
             <Reveal as="p" key={paragraph}>
-              {paragraph}
+              <RichText text={paragraph} />
             </Reveal>
           ))}
           {section.items ? <ArticleList items={section.items} ordered={section.ordered} /> : null}
@@ -33,7 +34,11 @@ export function ArticleBody({ article }: { article: ArticleContent }) {
               <ArticleTable table={section.table} />
             </BlurReveal>
           ) : null}
-          {section.closing ? <Reveal as="p">{section.closing}</Reveal> : null}
+          {section.closing ? (
+            <Reveal as="p">
+              <RichText text={section.closing} />
+            </Reveal>
+          ) : null}
           {section.link ? (
             <Reveal className="not-prose mt-6 flex">
               <TextureButton asChild variant="secondary" size="round" className="w-fit">

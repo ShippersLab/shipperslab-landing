@@ -1,11 +1,11 @@
 {
-  "title": "¿Excel o un sistema?",
-  "metaDescription": "Una prueba de cinco días para medir cuánto te cuesta la planilla, una tabla para decidir y los pasos para pasar a un sistema sin frenar los pedidos.",
-  "excerpt": "Una prueba de una semana y una tabla para decidir sin gastar de más.",
+  "title": "¿Excel o sistema de gestión? Cómo decidir",
+  "metaDescription": "Cuándo dejar Excel y pasar a un sistema de gestión: una prueba de una semana, una tabla para decidir y cómo cambiar sin frenar los pedidos.",
+  "excerpt": "Una prueba de una semana para anotar cuánto tiempo se va en la planilla y una tabla con cuatro caminos para decidir.",
   "coverAlt": "Celdas desordenadas de un lado que terminan en una grilla alineada del otro",
   "intro": [
     "Excel resuelve muy bien las cuentas y las listas. Empieza a costar cuando cinco personas trabajan sobre el mismo stock, o cuando cada pedido obliga a actualizar tres archivos a mano.",
-    "Para decidir alcanza con anotar lo que ya pasa en tu negocio. Esta guía te muestra cómo."
+    "Para decidir alcanza con anotar lo que ya pasa en tu negocio. Esta guía te muestra cómo, y cuándo conviene un [sistema de gestión a medida](/sistemas-de-gestion)."
   ],
   "sections": [
     {
@@ -22,7 +22,9 @@
     },
     {
       "title": "Hacé la cuenta con tus números",
-      "paragraphs": ["El viernes juntá las hojas y calculá:"],
+      "paragraphs": [
+        "El viernes juntá las hojas y calculá:"
+      ],
       "ordered": true,
       "items": [
         "Sumá los minutos de la semana y dividilos por 60. Son las horas que se van por semana.",
@@ -39,7 +41,10 @@
       "table": {
         "caption": "Cuatro caminos según lo que pasa con la planilla",
         "labelColumn": "Camino",
-        "columns": ["Cuándo", "Primer paso"],
+        "columns": [
+          "Cuándo",
+          "Primer paso"
+        ],
         "rows": [
           {
             "label": "Seguir igual",
@@ -74,7 +79,9 @@
     },
     {
       "title": "Cómo pasar sin frenar los pedidos",
-      "paragraphs": ["Si la cuenta dio a favor de cambiar, hacelo de a una parte."],
+      "paragraphs": [
+        "Si la cuenta dio a favor de cambiar, hacelo de a una parte."
+      ],
       "ordered": true,
       "items": [
         "Elegí una sola parte. Pedidos o stock, la que juntó más anotaciones.",
@@ -86,14 +93,23 @@
       "closing": "Guardá la copia vieja: te sirve para consultar el historial."
     },
     {
-      "title": "Un caso que conocemos de cerca",
+      "title": "Qué gana tu negocio con un sistema de gestión",
       "paragraphs": [
-        "Una productora de eventos nos pidió presupuesto para un calendario, una lista de clientes y el flujo de caja. Tenía todo en un Excel. De ese trabajo salió EventOps, nuestro sistema para empresas de eventos: cada evento se carga una vez y de ahí salen el calendario, el presupuesto, los pagos y los gastos."
+        "El cambio se nota en el día a día:"
       ],
-      "link": {
-        "label": "Ver el caso de EventOps",
-        "href": "/casos/eventops"
-      }
+      "items": [
+        "Un solo dato. El stock, el precio y el saldo del cliente son los mismos para todos.",
+        "Menos tareas repetidas. Lo que se carga en una venta actualiza caja y depósito.",
+        "Permisos claros. Cada persona ve y cambia lo que le corresponde.",
+        "Números al día. Sabés cómo viene el mes sin esperar el cierre."
+      ]
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Construimos [sistemas de gestión a medida](/sistemas-de-gestion) para pymes y comercios. Arrancamos por la parte que más te cuesta y la usás mientras armamos el resto. Si lo que falta es unir programas que ya funcionan, alcanza con una [integración](/integraciones).",
+        "Para saber cuánto puede salir en tu caso, seguí con la guía de [precios de un sistema a medida](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
     }
   ],
   "checklist": {
@@ -122,6 +138,14 @@
       {
         "question": "¿Hay que cambiar todo junto?",
         "answer": "No. Se puede empezar por una parte y dejar el resto en Excel mientras tanto."
+      },
+      {
+        "question": "¿Cuándo conviene pasar de Excel a un sistema?",
+        "answer": "Cuando varias personas cargan sobre los mismos datos, los errores se repiten o el proceso depende de que alguien se acuerde. La prueba de una semana lo muestra con tus propios números."
+      },
+      {
+        "question": "¿Un sistema de gestión sirve para un negocio chico?",
+        "answer": "Sí, si se arma a su medida: una sola parte del negocio, pocas pantallas y lugar para crecer."
       }
     ]
   }

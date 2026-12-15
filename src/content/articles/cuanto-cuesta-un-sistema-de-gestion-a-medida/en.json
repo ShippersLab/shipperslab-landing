@@ -1,11 +1,11 @@
 {
-  "title": "What does a system cost?",
-  "metaDescription": "What raises or lowers the price of a custom management system, a one-page brief to request quotes and the questions to ask before accepting one.",
-  "excerpt": "What moves the price and how to compare quotes before signing.",
+  "title": "How much does a custom management system cost?",
+  "metaDescription": "What a custom management system costs: what raises or lowers the price, a brief to request quotes and what to ask before accepting one.",
+  "excerpt": "What raises or lowers the price, and how to write a one-page brief so every supplier quotes the same scope.",
   "coverAlt": "Columns of dots growing in stages along a ruler, with a last dashed column not yet built",
   "intro": [
     "Two quotes for \"a stock system\" may be describing very different things. One includes permissions, invoicing and your old data. The other is a screen to enter products.",
-    "With the brief in this guide, every provider quotes the same thing and you can compare them."
+    "With the brief in this guide, every provider quotes the same thing and you can compare them. It works for any [custom management system](/sistemas-de-gestion)."
   ],
   "sections": [
     {
@@ -14,7 +14,10 @@
       "table": {
         "caption": "Factors that lower or raise the price of a custom system",
         "labelColumn": "Factor",
-        "columns": ["Lowers it", "Raises it"],
+        "columns": [
+          "Lowers it",
+          "Raises it"
+        ],
         "rows": [
           {
             "label": "Parts of the business",
@@ -39,11 +42,17 @@
           },
           {
             "label": "Data",
-            "cells": ["Starting from scratch.", "Years of spreadsheets with duplicates."]
+            "cells": [
+              "Starting from scratch.",
+              "Years of spreadsheets with duplicates."
+            ]
           },
           {
             "label": "Reports",
-            "cells": ["Lists you can export.", "Closings and margins with your own rules."]
+            "cells": [
+              "Lists you can export.",
+              "Closings and margins with your own rules."
+            ]
           }
         ]
       },
@@ -67,7 +76,9 @@
     },
     {
       "title": "What the quote has to say",
-      "paragraphs": ["If any of these is missing, ask for it before comparing."],
+      "paragraphs": [
+        "If any of these is missing, ask for it before comparing."
+      ],
       "items": [
         "What is included and what is left out.",
         "Price and payment terms.",
@@ -92,7 +103,8 @@
       "title": "How we do it at ShippersLab",
       "paragraphs": [
         "We don't publish a rate. We listen to how you work, write down what is in, what is out and what it costs, and agree on it before starting. You talk to the people building it and see progress every week.",
-        "If you already have a server, domain or the WhatsApp API, we use them. If not, we manage them and charge the cost plus handling. Maintenance and training are optional. If the bug is in the system we built, we fix it."
+        "If you already have a server, domain or the WhatsApp API, we use them. If not, we manage them and charge the cost plus handling. Maintenance and training are optional. If the bug is in the system we built, we fix it.",
+        "See what our [management systems](/sistemas-de-gestion), [integrations](/integraciones) and [AI agents](/bots-con-ia) services include."
       ],
       "link": {
         "label": "I'm not sure I need a system yet",
@@ -126,6 +138,14 @@
       {
         "question": "What happens to the data I show you?",
         "answer": "It is confidential. We use it to build the system and, if you hire maintenance, to maintain it."
+      },
+      {
+        "question": "What is a custom management system?",
+        "answer": "Software built around how your business works, bringing together what now lives in spreadsheets, chats and separate programs."
+      },
+      {
+        "question": "Can it be paid in stages?",
+        "answer": "Yes. A first stage is defined with its price, and the next ones are decided once you are using it."
       }
     ]
   }

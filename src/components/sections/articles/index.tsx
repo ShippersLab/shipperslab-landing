@@ -29,7 +29,7 @@ export function ArticlesIndex({ articles }: ArticlesIndexProps) {
         ) : (
           <StaggerReveal as="ul" className="grid gap-x-6 gap-y-16 md:grid-cols-2">
             {articles.map((article, index) => (
-              <ArticleCard key={article.meta.slug} preload={index === 0} {...article} />
+              <ArticleCard key={article.meta.slug} preload={index < 2} {...article} />
             ))}
           </StaggerReveal>
         )}

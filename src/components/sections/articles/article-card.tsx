@@ -37,7 +37,7 @@ export function ArticleCard({ meta, title, excerpt, coverAlt, preload }: Article
         <h2 className="mt-5 font-display text-2xl leading-tight tracking-display text-ink transition-colors duration-200 ease-out group-hover:text-muted">
           {title}
         </h2>
-        <p className="mt-2 line-clamp-2 text-base text-muted">{excerpt}</p>
+        <p className="mt-2 text-base text-muted">{excerpt}</p>
       </LocalizedLink>
     </li>
   );

@@ -9,7 +9,7 @@ import { useI18n } from "@/i18n/provider";
 import { type ArticleMeta, formatArticleDate, getArticleAuthor } from "@/lib/articles";
 
 const LINK_CLASS =
-  "rounded-sm transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
+  "rounded-sm pointer-coarse:-my-3 pointer-coarse:py-3 transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
 type ArticleHeaderProps = {
   meta: ArticleMeta;

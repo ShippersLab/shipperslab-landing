@@ -1,11 +1,11 @@
 {
-  "title": "¿Cuánto cuesta un sistema?",
-  "metaDescription": "Qué sube o baja el precio de un sistema de gestión a medida, una ficha de una página para pedir presupuesto y las preguntas para hacer antes de aceptar.",
-  "excerpt": "Qué cambia el precio y cómo comparar presupuestos antes de firmar.",
+  "title": "¿Cuánto cuesta un sistema de gestión a medida?",
+  "metaDescription": "Cuánto cuesta un sistema de gestión a medida: qué sube o baja el precio, una ficha para pedir presupuesto y qué preguntar antes de aceptar.",
+  "excerpt": "Qué sube o baja el precio, cómo armar una ficha de una página para pedir presupuestos comparables y qué incluir en cada uno.",
   "coverAlt": "Columnas de puntos que crecen por etapas sobre una regla, con una última columna punteada todavía sin construir",
   "intro": [
     "Dos presupuestos para «un sistema de stock» pueden estar hablando de cosas muy distintas. Uno incluye permisos, facturación y tus datos viejos. El otro, una pantalla para cargar productos.",
-    "Con la ficha de esta guía los dos proveedores cotizan lo mismo y vos podés compararlos."
+    "Con la ficha de esta guía los proveedores cotizan lo mismo y vos podés compararlos. Sirve para cualquier [sistema de gestión a medida](/sistemas-de-gestion)."
   ],
   "sections": [
     {
@@ -14,7 +14,10 @@
       "table": {
         "caption": "Factores que bajan o suben el precio de un sistema a medida",
         "labelColumn": "Factor",
-        "columns": ["Lo baja", "Lo sube"],
+        "columns": [
+          "Lo baja",
+          "Lo sube"
+        ],
         "rows": [
           {
             "label": "Partes del negocio",
@@ -39,11 +42,17 @@
           },
           {
             "label": "Datos",
-            "cells": ["Se empieza desde cero.", "Años de planillas con duplicados."]
+            "cells": [
+              "Se empieza desde cero.",
+              "Años de planillas con duplicados."
+            ]
           },
           {
             "label": "Reportes",
-            "cells": ["Listados que se pueden exportar.", "Cierres y márgenes con reglas propias."]
+            "cells": [
+              "Listados que se pueden exportar.",
+              "Cierres y márgenes con reglas propias."
+            ]
           }
         ]
       },
@@ -67,7 +76,9 @@
     },
     {
       "title": "Qué tiene que decir el presupuesto",
-      "paragraphs": ["Si falta alguno de estos puntos, pedilo antes de comparar."],
+      "paragraphs": [
+        "Si falta alguno de estos puntos, pedilo antes de comparar."
+      ],
       "items": [
         "Qué entra y qué queda afuera.",
         "Precio y forma de pago.",
@@ -92,7 +103,8 @@
       "title": "Cómo lo hacemos en ShippersLab",
       "paragraphs": [
         "No publicamos una tarifa. Escuchamos cómo trabajás, escribimos qué entra, qué queda afuera y cuánto sale, y lo acordamos antes de arrancar. Hablás con las personas que construyen y cada semana ves avances.",
-        "Si ya tenés servidor, dominio o la API de WhatsApp, los usamos. Si no, los gestionamos y te cobramos el costo más la gestión. El mantenimiento y la capacitación son opcionales. Si el error es del sistema que construimos, lo corregimos nosotros."
+        "Si ya tenés servidor, dominio o la API de WhatsApp, los usamos. Si no, los gestionamos y te cobramos el costo más la gestión. El mantenimiento y la capacitación son opcionales. Si el error es del sistema que construimos, lo corregimos nosotros.",
+        "Podés ver qué incluye nuestro servicio de [sistemas de gestión](/sistemas-de-gestion), de [integraciones](/integraciones) y de [agentes de IA](/bots-con-ia)."
       ],
       "link": {
         "label": "Todavía no sé si necesito un sistema",
@@ -126,6 +138,14 @@
       {
         "question": "¿Qué pasa con los datos que les muestro?",
         "answer": "Son confidenciales. Los usamos para construir el sistema y, si contratás mantenimiento, para mantenerlo."
+      },
+      {
+        "question": "¿Qué es un sistema de gestión a medida?",
+        "answer": "Un programa construido alrededor de cómo trabaja tu negocio, que junta en un lugar lo que hoy está repartido en planillas, chats y programas sueltos."
+      },
+      {
+        "question": "¿Se puede pagar por etapas?",
+        "answer": "Sí. Se define una primera etapa con su precio y las siguientes se deciden cuando ya la estás usando."
       }
     ]
   }

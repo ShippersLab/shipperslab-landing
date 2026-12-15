@@ -74,7 +74,7 @@ export function slugifyHeading(text: string) {
 
 const ARTICLE_HREF = /^\/articulos\/([^/]+)$/;
 
-export function isPublishedArticleHref(href: string) {
+function isPublishedArticleHref(href: string) {
   const slug = ARTICLE_HREF.exec(href)?.[1];
   if (!slug || !isArticleSlug(slug)) return true;
   return getArticle(slug)?.published === true;

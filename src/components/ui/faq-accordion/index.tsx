@@ -1,9 +1,10 @@
 "use client";
 
-import { AnimatePresence, motion, useReducedMotion } from "motion/react";
+import { motion, useReducedMotion } from "motion/react";
 import { useId, useState } from "react";
 
 import { PlusIcon } from "@/components/ui/icons";
+import { REDUCED_MOTION_VISIBLE } from "@/lib/animation/motion";
 import { cn } from "@/lib/utils";
 
 const EASE = [0.23, 1, 0.32, 1] as const;
@@ -42,15 +43,8 @@ export function FaqAccordion({
         return (
           <motion.li
             key={item.question}
-            initial={
-              reduce
-                ? false
-                : {
-                    opacity: 0,
-                    transform: "translateY(12px)",
-                    filter: "blur(4px)",
-                  }
-            }
+            initial={{ opacity: 0, transform: "translateY(12px)", filter: "blur(4px)" }}
+            className={REDUCED_MOTION_VISIBLE}
             whileInView={{
               opacity: 1,
               transform: "translateY(0px)",
@@ -88,22 +82,18 @@ export function FaqAccordion({
                 />
               </button>
             </h3>
-            <AnimatePresence initial={false}>
-              {open ? (
-                <motion.div
-                  id={panelId}
-                  role="region"
-                  aria-labelledby={buttonId}
-                  initial={reduce ? false : { height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={reduce ? { opacity: 0 } : { height: 0, opacity: 0 }}
-                  transition={{ duration: reduce ? 0 : 0.4, ease: EASE }}
-                  className="overflow-hidden"
-                >
-                  <p className="max-w-2xl pb-6 text-base text-muted">{item.answer}</p>
-                </motion.div>
-              ) : null}
-            </AnimatePresence>
+            <motion.div
+              id={panelId}
+              role="region"
+              aria-labelledby={buttonId}
+              inert={!open}
+              initial={false}
+              animate={open ? { height: "auto", opacity: 1 } : { height: 0, opacity: 0 }}
+              transition={{ duration: reduce ? 0 : 0.4, ease: EASE }}
+              className="overflow-hidden"
+            >
+              <p className="max-w-2xl pb-6 text-base text-muted">{item.answer}</p>
+            </motion.div>
           </motion.li>
         );
       })}

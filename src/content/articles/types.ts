@@ -2,24 +2,25 @@ export type ArticleEntry = {
   slug: string;
   category: "systems" | "pricing" | "web";
   datePublished: string;
+  dateModified: string;
   authorId: string;
   published: boolean;
   cover: string;
 };
 
-export type ArticleTable = {
+type ArticleTable = {
   caption: string;
   labelColumn: string;
   columns: readonly string[];
   rows: readonly { label: string; cells: readonly string[] }[];
 };
 
-export type ArticleLink = {
+type ArticleLink = {
   label: string;
   href: string;
 };
 
-export type ArticleSection = {
+type ArticleSection = {
   title: string;
   paragraphs: readonly string[];
   ordered?: boolean;

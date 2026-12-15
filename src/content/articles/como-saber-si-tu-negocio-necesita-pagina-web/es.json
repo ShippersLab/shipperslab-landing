@@ -1,20 +1,25 @@
 {
-  "title": "¿Tu negocio necesita web?",
-  "metaDescription": "Una tabla para decidir si una web le suma a tu comercio o pyme, qué hacer gratis antes de pagarla y cómo saber si la que tenés trae consultas.",
-  "excerpt": "Una tabla para decidirlo y los pasos gratis que conviene hacer antes.",
+  "title": "¿Tu negocio necesita una página web?",
+  "metaDescription": "Cómo saber si tu comercio o pyme necesita una página web: una tabla para decidir, qué hacer gratis antes y cómo medir si trae consultas.",
+  "excerpt": "Una tabla para decidir si una web le suma a tu comercio, cinco pasos gratis antes de pagarla y cuatro chequeos para la que ya tenés.",
   "coverAlt": "Una ventana de navegador en el centro, unida por líneas punteadas a puntos que la rodean",
   "intro": [
     "Muchos negocios en Argentina venden bien con Instagram, WhatsApp y recomendaciones. Una web no vende sola, pero en ciertos casos te ahorra horas de chat y hace que te encuentre gente que todavía no te conoce.",
-    "Abajo tenés cómo decidirlo y qué podés hacer esta semana sin gastar."
+    "Abajo tenés cómo decidirlo y qué podés hacer esta semana sin gastar. Si ya lo tenés claro, mirá cómo armamos [páginas web, tiendas y catálogos](/webs-y-catalogos)."
   ],
   "sections": [
     {
       "title": "Decidilo con esta tabla",
-      "paragraphs": ["Contá en cuántas filas te reconocés en cada columna."],
+      "paragraphs": [
+        "Contá en cuántas filas te reconocés en cada columna."
+      ],
       "table": {
         "caption": "Cuándo una web suma y cuándo puede esperar",
         "labelColumn": "Tema",
-        "columns": ["Te suma", "Puede esperar"],
+        "columns": [
+          "Te suma",
+          "Puede esperar"
+        ],
         "rows": [
           {
             "label": "Cómo te encuentran",
@@ -56,7 +61,9 @@
     },
     {
       "title": "Qué hacer antes de pagar una web",
-      "paragraphs": ["Todo esto es gratis y después te sirve como material."],
+      "paragraphs": [
+        "Todo esto es gratis y después te sirve como material."
+      ],
       "ordered": true,
       "items": [
         "Creá o reclamá tu Perfil de Empresa en Google. Cargá horarios, teléfono, zona y fotos propias.",
@@ -69,7 +76,9 @@
     },
     {
       "title": "Qué tiene que tener para que sirva",
-      "paragraphs": ["Para un comercio o una pyme alcanza con poco, bien resuelto."],
+      "paragraphs": [
+        "Para un comercio o una pyme alcanza con poco, bien resuelto."
+      ],
       "items": [
         "Qué hacés, para quién y en qué zona, apenas se abre.",
         "Precios, rangos o un «desde».",
@@ -77,20 +86,24 @@
         "Un botón de WhatsApp a la vista en el celular.",
         "Horarios y dirección iguales a los de Google."
       ],
-      "closing": "Registrá el dominio a tu nombre. Los .com.ar se tramitan en NIC Argentina, y así la dirección sigue siendo tuya aunque cambies de proveedor.",
-      "link": {
-        "label": "Ver cómo armamos webs y catálogos",
-        "href": "/#servicios"
-      }
+      "closing": "Registrá el dominio a tu nombre. Los .com.ar se tramitan en NIC Argentina, y así la dirección sigue siendo tuya aunque cambies de proveedor."
     },
     {
       "title": "Cómo saber si la que ya tenés funciona",
-      "paragraphs": ["Revisá estas cuatro cosas. Si alguna falla, empezá por ahí."],
+      "paragraphs": [
+        "Revisá estas cuatro cosas. Si alguna falla, empezá por ahí."
+      ],
       "items": [
         "Search Console. Es gratis y muestra cuántas veces apareciste en Google, cuántas personas entraron y qué habían buscado.",
         "Consultas. Poné en la web un link de WhatsApp con un mensaje ya escrito que diga de dónde vienen, y contalas.",
         "Velocidad. PageSpeed Insights te dice gratis si tarda en cargar y por qué.",
         "Celular. Abrila desde tu teléfono y buscá cómo contactarte. Si tenés que hacer zoom o buscar, hay que corregirlo."
+      ]
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Armamos [landing pages, tiendas online, catálogos y turnos](/webs-y-catalogos) rápidos, pensados para el celular y preparados para Google y los asistentes de IA. Si además querés que las consultas se contesten solas, sumamos un [agente de IA](/bots-con-ia)."
       ]
     }
   ],
@@ -121,6 +134,14 @@
       {
         "question": "¿Cuánto tarda en aparecer en Google?",
         "answer": "No hay un plazo fijo. Ayuda darla de alta en Search Console, enviar el mapa del sitio y enlazarla desde tu perfil de Google."
+      },
+      {
+        "question": "¿Qué tipo de página web me conviene?",
+        "answer": "Si vendés un servicio, una landing clara. Si vendés productos, un catálogo o una tienda online. Si trabajás con agenda, turnos online."
+      },
+      {
+        "question": "¿Una web ayuda a que me recomiende un asistente de IA?",
+        "answer": "Suma: le da un lugar propio y claro de donde leer qué hacés y dónde. No garantiza que te recomiende."
       }
     ]
   }
