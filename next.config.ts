@@ -8,17 +8,20 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
-const retiredBlogSlugs = [
-  "como-migrar-de-woocommerce-a-tiendanube",
-  "como-pagarle-al-personal-de-eventos",
-  "como-organizar-una-empresa-de-eventos",
-];
+const retiredPages = {
+  "/blog/como-migrar-de-woocommerce-a-tiendanube": "/integraciones",
+  "/blog/como-pagarle-al-personal-de-eventos": "/articulos",
+  "/blog/como-organizar-una-empresa-de-eventos": "/articulos",
+  "/integraciones/tiendanube": "/integraciones",
+  "/sistemas-de-gestion/pedidos": "/sistemas-de-gestion",
+  "/como-trabajamos": "/nosotros",
+};
 
-function blogRedirects(prefix: string) {
+function retiredPageRedirects(prefix: string) {
   return [
-    ...retiredBlogSlugs.map((slug) => ({
-      source: `${prefix}/blog/${slug}`,
-      destination: `${prefix}/articulos`,
+    ...Object.entries(retiredPages).map(([source, destination]) => ({
+      source: `${prefix}${source}`,
+      destination: `${prefix}${destination}`,
     })),
     { source: `${prefix}/blog`, destination: `${prefix}/articulos` },
     { source: `${prefix}/blog/:slug`, destination: `${prefix}/articulos/:slug` },
@@ -39,7 +42,11 @@ const nextConfig: NextConfig = {
     agentUpgrade: "security",
   },
   async redirects() {
-    return [...blogRedirects(""), ...blogRedirects("/en")];
+    return [
+      ...retiredPageRedirects(""),
+      ...retiredPageRedirects("/en"),
+      { source: "/llms-full.txt", destination: "/llms.txt", permanent: true },
+    ];
   },
   async headers() {
     return [{ source: "/:path*", headers: securityHeaders }];

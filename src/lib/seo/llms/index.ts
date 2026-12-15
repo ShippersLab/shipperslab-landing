@@ -1,17 +1,18 @@
 import { buildWhatsAppUrl } from "@/lib/contact/message";
 import es from "@/i18n/messages/es.json";
 import { getArticleContent } from "@/content/articles/content";
+import { services as servicePages } from "@/content/services";
+import { getServiceContent } from "@/content/services/content";
 import { getPublishedArticles } from "@/lib/articles";
 import { organizationSummary } from "@/lib/seo/shared/organization";
-import { plainText, singleLine } from "@/lib/seo/shared/text";
 import { site, team } from "@/lib/site";
 
 const SUMMARY =
-  "ShippersLab es un estudio de software de Santa Fe, Argentina. Un equipo chico de ingenieros y diseñadores que construye sistemas de gestión a medida, integraciones, bots de WhatsApp con IA y webs para pymes y comercios. Alcance y precio por escrito antes de arrancar.";
+  "ShippersLab es un estudio de software de Santa Fe, Argentina. Ingenieros y diseñadores que construyen sistemas de gestión a medida, integraciones, bots con IA y webs para pymes y comercios. Alcance y precio por escrito antes de arrancar.";
 
 const AUDIENCES = [
   "Pymes que hoy se manejan con Excel, WhatsApp, papel o sistemas viejos.",
-  "Empresas de servicios que coordinan operaciones, como las empresas de eventos para las que nació EventOps.",
+  "Empresas de servicios que coordinan operaciones, equipos y cobros.",
   "Comercios y emprendedores que necesitan que los encuentren, reserven o pidan online.",
 ];
 
@@ -37,9 +38,10 @@ export function buildLlmsTxt() {
     const links = member.links.map((link) => `[${link.network}](${link.url})`).join(", ");
     return `- ${member.name}, ${es.team.members[member.id].role}. ${es.team.members[member.id].bio} ${links}`;
   });
-  const services = es.services.items.map((service) =>
-    link(singleLine(service.title), `${site.url}/#servicios`, plainText(service.description)),
-  );
+  const services = servicePages.map((service) => {
+    const content = getServiceContent(service.id, "es");
+    return link(content.navLabel, `${site.url}${service.path}`, content.metaDescription);
+  });
 
   return [
     `# ${site.name}`,
@@ -87,6 +89,11 @@ export function buildLlmsTxt() {
         "Casos y experiencia",
         `${site.url}/casos`,
         "proyectos propios: Tuturnero, de ShippersLab, en producción; EventOps en producción; y Estacionar, aún sin publicar",
+      ),
+      link(
+        "Nosotros",
+        `${site.url}/nosotros`,
+        "quiénes somos, qué buscamos, cómo trabajamos y los cofundadores",
       ),
       link("X", site.social.x),
       link("Instagram", site.social.instagram),

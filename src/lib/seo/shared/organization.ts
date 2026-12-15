@@ -21,13 +21,16 @@ export const organizationIdentity = {
     "Integraciones",
     "Bots con IA",
     "Agentes de IA",
+    "Automatizaciones",
     "Desarrollo web",
+    "Tiendas online",
+    "Desarrollo de productos digitales y MVP",
   ],
   sameAs: [site.social.instagram, site.social.x, site.social.linkedin, site.social.github],
 } as const;
 
 export const organizationSummary = [
-  "Qué hacemos: sistemas de gestión a medida, integraciones con las herramientas que ya usás, bots de WhatsApp y agentes de IA, y webs, turneros y catálogos.",
+  "Qué hacemos: sistemas de gestión a medida, agentes de IA y automatizaciones, integraciones, webs, tiendas online, turnos y catálogos, y productos digitales desde cero.",
   "Para quién: pymes, comercios y emprendedores de Santa Fe y de toda Argentina.",
   `Cómo trabajamos: charla gratis de 30 minutos, alcance y precio por escrito, avances cada semana.`,
   `Cómo contactarnos: ${site.emails.contact}, WhatsApp o una llamada en ${site.calUrl}.`,
@@ -39,7 +42,10 @@ const knowsAboutEn = [
   "Integrations",
   "AI bots",
   "AI agents",
+  "Automation",
   "Web development",
+  "Online stores",
+  "Digital product and MVP development",
 ];
 
 export function getOrganizationCopy(lang: Locale) {

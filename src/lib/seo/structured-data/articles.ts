@@ -92,7 +92,7 @@ export function buildArticleStructuredData(slug: ArticleSlug, lang: Locale): Gra
     inLanguage: languageTags[lang],
     image: meta ? [ogImage, `${site.url}${meta.cover}`] : ogImage,
     datePublished: meta?.datePublished,
-    dateModified: meta?.datePublished,
+    dateModified: meta?.dateModified,
     author,
     publisher,
     isPartOf: { "@id": articlesId(lang) },
