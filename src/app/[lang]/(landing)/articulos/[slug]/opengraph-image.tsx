@@ -32,15 +32,10 @@ export default async function ArticleOpenGraphImage({
 
   const title = getArticleContent(slug, lang).title;
 
-  const { fonts, logoSrc, backgroundSrc } = await loadArticleOgAssets();
+  const { fonts, logoSrc } = await loadArticleOgAssets();
 
   return new ImageResponse(
-    <ArticleOgCard
-      title={title}
-      label={getMessages(lang).articles.navLabel}
-      logoSrc={logoSrc}
-      backgroundSrc={backgroundSrc}
-    />,
+    <ArticleOgCard title={title} label={getMessages(lang).articles.navLabel} logoSrc={logoSrc} />,
     { ...size, fonts },
   );
 }
