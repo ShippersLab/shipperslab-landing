@@ -2,31 +2,21 @@
   "common": {
     "opensNewTab": "opens in a new tab",
     "zoomImage": "Zoom image",
-    "closeImage": "Close image"
-  },
-  "site": {
-    "name": "ShippersLab"
+    "closeImage": "Close image",
+    "loading": "Loading",
+    "playVideo": "Play",
+    "pauseVideo": "Pause",
+    "unmuteVideo": "Turn sound on",
+    "muteVideo": "Mute"
   },
   "seo": {
     "home": {
-      "title": "ShippersLab | Custom software for small businesses",
-      "description": "Management systems, integrations, WhatsApp bots and websites for small businesses and shops. Free 30-minute call.",
-      "keywords": [
-        "custom software",
-        "custom software for small business",
-        "custom management system",
-        "inventory system",
-        "appointment booking system",
-        "AI bots for business",
-        "AI agents",
-        "integrations",
-        "web development for shops",
-        "catalog with WhatsApp ordering",
-        "software development"
-      ]
+      "title": "ShippersLab · Custom software for your business",
+      "description": "Custom management systems, AI agents, automation, websites and products for small and mid-size businesses. Free 30-minute call."
     },
     "notFound": {
-      "title": "Page not found"
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist or has moved. Go back to the ShippersLab home page or browse our work and articles."
     }
   },
   "nav": {
@@ -35,22 +25,17 @@
     "call": "Book a call",
     "skip": "Skip to content",
     "casos": "Work",
+    "nosotros": "About",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
-    "menuLabel": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "main": "Main"
   },
   "hero": {
     "title": "Custom software for your business.",
-    "description": "Management systems, websites, AI bots and integrations for small businesses and shops.",
-    "primaryCta": "Message us on WhatsApp",
-    "secondaryCta": "See our work",
-    "whatsappMessage": "Hi, I want to tell you about my business",
-    "imageAlt": "Illustration of a monumental Buenos Aires boulevard with the Obelisk under construction, surrounded by scaffolding and cranes, drawn in orange on a white background"
+    "whatsappMessage": "Hi, I want to tell you about my business"
   },
   "team": {
-    "title": "Who we are",
-    "description": "We are a team of engineers and designers from Argentina, with experience at large companies.",
     "members": {
       "juani": {
         "role": "Co-founder · Engineering and product",
@@ -60,66 +45,11 @@
         "role": "Co-founder · Engineering and design",
         "bio": "He designs the screens and builds the system behind them. A software and AI engineer whose portfolio includes online stores, management dashboards and AI agents."
       }
-    },
-    "employersLine": "Plus a team of engineers who have worked at companies like:",
-    "profileLink": "View profile",
-    "profileLabel": "View {name}'s profile",
-    "coverAlt": "Cover photo of {name}"
-  },
-  "services": {
-    "title": "What we do.",
-    "description": "Systems, websites, bots and integrations so your business sells and answers without friction.",
-    "eventopsPreviewAlt": "Screenshot of the EventOps homepage",
-    "tuturneroPreviewAlt": "Screenshot of the Tuturnero homepage",
-    "items": [
-      {
-        "id": "systems",
-        "title": "Custom management systems",
-        "description": "Leave the spreadsheet and run inventory, orders and bookings in one place. That is how we built {EventOps}, shaped around how each business works.",
-        "includes": [
-          "Inventory and orders",
-          "A dashboard with your numbers"
-        ],
-        "audience": "Businesses with stock and orders"
-      },
-      {
-        "id": "presence",
-        "title": "Websites, booking and catalogs",
-        "description": "Help customers find you, book and order without friction. We build your website, a catalog with WhatsApp ordering or online booking like {Tuturnero}, de ShippersLab.",
-        "includes": [
-          "Online booking",
-          "Catalog with WhatsApp orders"
-        ],
-        "audience": "Shops and small businesses"
-      },
-      {
-        "id": "bots",
-        "title": "Bots and AI agents",
-        "description": "Answer around the clock without living on your phone. A WhatsApp bot takes orders, books appointments and flags what needs a person.",
-        "includes": [
-          "Automatic orders and bookings",
-          "Handoff to a person"
-        ],
-        "audience": "Businesses with lots of questions"
-      },
-      {
-        "id": "integrations",
-        "title": "Integrations with what you already use",
-        "description": "Enter something once and it shows up where it should, with no tool switching. We connect WhatsApp, spreadsheets and invoicing.",
-        "includes": [
-          "WhatsApp and sheets connected",
-          "Invoicing without double entry",
-          "Tiendanube development"
-        ],
-        "audience": "Teams juggling several tools"
-      }
-    ],
-    "casesCta": "See projects",
-    "moreCta": "Learn more"
+    }
   },
   "cta": {
     "title": "Take the leap.",
-    "description": "Leave the spreadsheets and the messy WhatsApp behind. We build the system your business needs.",
+    "description": "You talk straight to the engineers who build your project. We start with a free 30-minute call.",
     "button": "Let's talk"
   },
   "contact": {
@@ -128,7 +58,8 @@
     }
   },
   "footer": {
-    "tagline": "Systems, websites, bots and integrations for small businesses and shops. A small team from Argentina.",
+    "tagline": "We design and build management systems, integrations, bots and websites for small businesses and shops. Engineers and designers from Argentina.",
+    "call": "Book a call",
     "legal": "Made in Argentina.",
     "servicesTitle": "Services",
     "exploreTitle": "Explore",
@@ -137,43 +68,35 @@
   },
   "notFound": {
     "title": "404",
-    "description": "This page doesn't exist. Maybe it shipped and you missed it.",
+    "description": "This page doesn't exist or has moved. Head back to the home page to keep going.",
     "cta": "Back to home"
   },
   "casos": {
-    "metaTitle": "Software case studies: Tuturnero, EventOps and Estacionar",
-    "metaDescription": "ShippersLab case studies: Tuturnero, de ShippersLab, online booking for courts and independent professionals; EventOps, our management system in production for event companies; and Estacionar, the branding of a parking marketplace.",
-    "title": "Latest projects.",
-    "description": "A selection of what we have built and have in production.",
+    "metaTitle": "Software case studies: products we built",
+    "metaDescription": "Our own products: Tuturnero, an online booking page; EventOps, management for event companies; and Estacionar, not published yet.",
+    "title": "What we work on.",
+    "description": "Our own products and companies we help grow with software, AI and design.",
     "soon": {
       "title": "Your case goes here.",
       "description": "We're adding the projects we build with our clients. The next one could be yours."
     },
     "eventops": {
-      "category": "Management systems · Event companies",
       "heroAlt": "Screenshot of the EventOps home page",
       "title": "EventOps",
-      "summary": "Calendar, staff and finances for your events company.",
-      "tags": [
-        "Event management",
-        "B2B"
-      ],
-      "metaTitle": "EventOps: event company management system",
-      "metaDescription": "EventOps brings the calendar, clients, staff and finances of an event company into a single system. A ShippersLab own product, in production.",
+      "metaTitle": "EventOps",
+      "metaDescription": "EventOps brings the calendar, clients, staff and finances of your event company into one system. A ShippersLab own product, in production.",
       "visitLabel": "Try EventOps",
       "galleryTitle": "Gallery",
       "galleryAlts": [
-        "EventOps home page",
-        "EventOps calendar",
-        "EventOps events list",
-        "EventOps clients list",
-        "EventOps staff list",
-        "EventOps finances dashboard"
+        "EventOps home page with the system's monthly calendar",
+        "EventOps calendar showing a wedding's stages: site visit, setup, event day and teardown",
+        "EventOps staff view: who works each stage, their pay and payment status, with a double-booking warning",
+        "EventOps finances: deposit and installments, paid and pending, next to the event quote",
+        "Quote, pro forma invoice and receipt PDFs generated by EventOps with the company's logo",
+        "EventOps security: daily backups, per-page permissions and a change history"
       ],
-      "eyebrow": "Own product",
-      "lead": "The calendar, clients, staff and finances of your events company in one place. It is a ShippersLab own product, in production and used every day by events companies.",
+      "lead": "The management system for event companies: calendar, clients, staff and finances in one place.",
       "backLabel": "All projects",
-      "factsLabel": "Project details",
       "facts": [
         {
           "label": "Project",
@@ -194,77 +117,72 @@
       ],
       "sections": [
         {
-          "title": "Why we built it.",
+          "title": "Why we built it",
           "body": [
-            "Events companies coordinate dates, staff and payments with spreadsheets and messages. We saw that does not scale and built a system around the way they work.",
-            "We offer it as our own product, so any events company can get organized without commissioning custom software."
+            "An events company runs on coordination: dates, setups, staff, deposits and installments. Most handle it with spreadsheets and WhatsApp groups, and that holds up until peak season.",
+            "We built it for owners and operations leads who need to know what is happening this week, who works each date and how much is still owed, without asking anyone."
           ]
         },
         {
-          "title": "The problem.",
+          "title": "The problem",
           "body": [
             "With operations spread across spreadsheets and messages, mistakes show up at the worst moment: two events on the same date, a setup with no crew or an installment nobody collected. Every detail gets copied by hand and nobody sees the whole month.",
             "If you still run it on spreadsheets, start with [how to choose between Excel and a system](/articulos/excel-o-sistema-de-gestion)."
           ]
         },
         {
-          "title": "What we built.",
+          "title": "What we built",
           "body": [
-            "EventOps puts the whole operation in one system. Each event has its client, its team and its money, and the calendar shows at a glance what to do and when.",
-            "The whole team always sees the same information, with nothing to copy from one spreadsheet to another."
+            "A system where each event holds its client, its dates, its crew and its money. You enter the event once, with the site visit, setup, sound check and teardown, and the calendar shows at a glance what needs doing and when.",
+            "Quotes go out as a PDF with your logo, staff gets assigned while you see who is free, and payments are recorded in pesos or dollars, with deposit, installments and expenses. To start without an account, there is a [free quote template](https://eventops.digital/plantilla-presupuesto-eventos) and a guide to [staff payment and assignment](https://eventops.digital/gestion-de-personal)."
           ]
         },
         {
-          "title": "How we built it.",
+          "title": "How we built it",
           "body": [
-            "We designed and developed it ourselves, from the interface to the full system. Each company signs in with its own users, invited by email, and sees only its own data.",
-            "We talk to the people using it often and every improvement comes from what they need day to day."
+            "Product, design and engineering in one team, from the first screen to the full system. We built it multi-tenant: each company signs in with its own users, invited by email, and sees only its own data.",
+            "We talk to the people using it often. Every improvement comes from what they need day to day, and it ships without waiting for a big release."
           ]
         },
         {
-          "title": "How it works.",
+          "title": "What your company gets",
           "body": [
-            "You create an event once, with its client and dates: site visit, setup, sound check and teardown. Then you build the quote, which goes out as a PDF with your logo, and assign staff while seeing who is free. There is a [free quote template](https://eventops.digital/plantilla-presupuesto-eventos) and a guide to [staff payment and assignment](https://eventops.digital/gestion-de-personal).",
-            "To get paid, you record the deposit and installments in pesos or dollars, along with expenses. The monthly summary shows what came in and what is still owed, and everything exports to CSV."
+            "The whole team looks at the same information. Double-booked dates and hand-copied spreadsheets go away, and the monthly summary shows what came in and what is still owed.",
+            "If you need the numbers somewhere else, everything exports to CSV."
           ]
         },
         {
-          "title": "Where it stands.",
+          "title": "Where it stands",
           "body": [
-            "EventOps is in production and events companies use it."
+            "EventOps is in production and events companies use it. We keep improving it with them, week by week."
           ]
         }
       ],
       "productTitle": "Get your events company in order.",
       "productDescription": "Calendar, clients, staff and finances in one system. Try it on your next event.",
-      "productCta": "Try EventOps"
+      "productCta": "Try EventOps",
+      "videoLabel": "EventOps in use: calendar, events, staff and finances"
     },
     "tuturnero": {
-      "category": "Online booking · Courts and professionals",
       "heroAlt": "Screenshot of the Tuturnero home page",
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
-      "summary": "Online booking for courts and professionals, from ShippersLab.",
-      "tags": [
-        "Online booking",
-        "Courts"
-      ],
-      "metaTitle": "Tuturnero, de ShippersLab: online booking",
-      "metaDescription": "Tuturnero, de ShippersLab is online booking for court complexes and independent professionals in Argentina. Clients book at tuturnero.app with no account.",
+      "metaTitle": "Tuturnero",
+      "metaDescription": "Tuturnero is our online booking page for courts and professionals in Argentina. Clients book with a link or a QR code, with no account and no commission.",
       "visitLabel": "Try Tuturnero",
       "galleryTitle": "Gallery",
       "galleryAlts": [
-        "Tuturnero home page",
-        "Three steps to create a Tuturnero page",
-        "Opening hours in Tuturnero",
-        "Booking requests in Tuturnero",
-        "A court booking page in Tuturnero",
-        "Booking page features in Tuturnero"
+        "Tuturnero home page with a preview of a booking page",
+        "The three steps to set up a Tuturnero page: sign in with Google, set your hours and share your link",
+        "Booking an appointment over WhatsApp with Tuturnero",
+        "Setting opening hours for each day in Tuturnero",
+        "Today's pending and confirmed booking requests in Tuturnero",
+        "Booking page for a photo studio, one of Tuturnero's per-industry layouts",
+        "Tuturnero plans: free Inicial, Negocio, Pro and Cadena",
+        "ShippersLab's booking page on Tuturnero with the calendar and a day's open time slots"
       ],
-      "eyebrow": "Own product",
-      "lead": "Tuturnero, de ShippersLab, is an online booking system for sports complexes with courts and for independent professionals in Argentina. You set up the page, share the link, and clients book an open time without creating an account.",
+      "lead": "The booking page for sports courts and professionals. Clients book with a link or a QR code, with no account and no commission.",
       "backLabel": "All projects",
-      "factsLabel": "Project details",
       "facts": [
         {
           "label": "Project",
@@ -285,44 +203,37 @@
       ],
       "sections": [
         {
-          "title": "Why we built it.",
+          "title": "Why we built it",
           "body": [
-            "A sports complex and a professional who works by appointment usually book over messages. Booking a five-a-side or padel court, or a slot with a physical therapist, should not take a conversation.",
-            "We built it at ShippersLab so the business has a booking page without commissioning a one-off build. If you need a website or a booking flow made for your business, see [websites, booking and catalogs](/#servicios)."
+            "Sports complexes and professionals who work by appointment usually book over WhatsApp. Every booking is a conversation: what is free, what time, can you confirm.",
+            "We wanted booking a padel court or a physical therapy slot to take a minute, without waiting on someone to reply."
           ]
         },
         {
-          "title": "The problem.",
+          "title": "The problem",
           "body": [
-            "Every appointment is an exchange: the client asks what is free, someone checks the schedule, replies, confirms and writes it down. If two people ask for the same time, one of them loses the slot.",
-            "At a complex with several courts the clash shows up faster. When the schedule lives in a chat, two bookings can land on the same court. The business loses time. The client waits on a reply."
+            "When the schedule lives in a chat, the business loses hours replying and the client waits. If two people ask for the same time, one of them loses the slot.",
+            "At a complex with several courts it gets worse: two bookings can land on the same court at the same time."
           ]
         },
         {
-          "title": "What we built.",
+          "title": "What we built",
           "body": [
-            "Tuturnero gives each business a page with its brand, its hours and a short link with a QR code. The client picks an open time, leaves a name and books, without creating an account. As soon as they request it, that time is no longer available, and the business accepts or declines the request.",
-            "On a courts page, the same link can list five-a-side, seven-a-side and padel, with 60 or 90 minute slots. A court can be closed for a tournament, and the page shows only what is free. Google Calendar connects so bookings do not overlap. A remote appointment includes a Meet link once it is confirmed. The public page lives at [tuturnero.app](https://tuturnero.app)."
+            "A booking page with the business's brand, its hours and a short link with a QR code. The client picks an open time, leaves a name and books without creating an account. That time is blocked right away, and the business accepts or declines the request.",
+            "For courts, the same page lists five-a-side, seven-a-side and padel, with 60 or 90 minute slots, and a court can be closed for a tournament. See how it looks at [tuturnero.app](https://tuturnero.app)."
           ]
         },
         {
-          "title": "How we built it.",
+          "title": "How we built it",
           "body": [
-            "We designed and built it at ShippersLab, from the interface to the system. If you know how to use WhatsApp, you know how to use Tuturnero: you sign in with Google, set the days and hours, and the page is ready to share.",
-            "Each business sets its week, a different schedule per day, holidays and time off. The system blocks double bookings on its own. What we add comes from the people already using it."
+            "Product, design and engineering in house, with one rule: if you can use WhatsApp, you can use Tuturnero. You sign in with Google, set your days and hours, and the page is ready to share.",
+            "Under the hood, the system blocks double bookings on its own, handles a different schedule per day, holidays and time off, and connects to Google Calendar. For remote appointments, the confirmation includes a Meet link."
           ]
         },
         {
-          "title": "How it works.",
+          "title": "What the business gets",
           "body": [
-            "You create the account, upload a banner and a photo, and set the days and hours you are open. Then you share the link on Instagram, over WhatsApp or with the QR code at the counter.",
-            "If someone books by phone, you can add that appointment by hand. On a court page, the client picks the court and the duration before the time."
-          ]
-        },
-        {
-          "title": "Where it stands.",
-          "body": [
-            "Tuturnero is in production. Businesses already use it every day, and we keep improving it with them.",
+            "Less time answering messages and a schedule that fills itself. The link goes in the Instagram bio, on WhatsApp or on a QR code at the counter, and bookings that come in by phone go into the same schedule by hand.",
             "Bookings pay no commission."
           ]
         }
@@ -332,39 +243,12 @@
       "productCta": "Create my page"
     },
     "estacionar": {
-      "factsLabel": "Project facts",
-      "facts": [
-        {
-          "label": "Project",
-          "value": "Own product"
-        },
-        {
-          "label": "Status",
-          "value": "In development"
-        },
-        {
-          "label": "Service",
-          "value": "Brand, web app and landing page"
-        },
-        {
-          "label": "Type",
-          "value": "Marketplace"
-        }
-      ],
       "heroAlt": "Estacionar logo, a map pin spiral, on a yellow background",
       "title": "Estacionar",
-      "category": "Branding · Parking marketplace",
-      "summary": "The identity of a marketplace to rent and find parking spaces.",
-      "tags": [
-        "Marketplace",
-        "Branding"
-      ],
-      "metaTitle": "Estacionar: the parking space marketplace",
-      "metaDescription": "Estacionar connects people with an unused garage to drivers looking for parking. A ShippersLab own product: brand, app and landing page. Not published yet.",
-      "eyebrow": "Own product",
-      "lead": "A marketplace to rent out the garage you do not use or find parking in any city, even on vacation. Our idea, designed and built by us.",
+      "metaTitle": "Estacionar",
+      "metaDescription": "A parking marketplace we came up with and designed: brand, web app and landing page. A ShippersLab own product, not published yet.",
+      "lead": "A marketplace to rent out the garage you don't use or find parking in any city. The idea, the brand, the web app and the landing page are ours.",
       "backLabel": "All work",
-      "status": "In development. Not published yet.",
       "images": [
         {
           "alt": "Estacionar logo on a yellow background"
@@ -378,46 +262,142 @@
       ],
       "sections": [
         {
-          "title": "Why we built it.",
+          "title": "The idea",
           "body": [
-            "There are empty garages and people circling without finding a place to park. Both sides exist in the same city and almost never meet.",
-            "The idea was ours: something like Airbnb for parking. We took it on as our own product and took it seriously."
+            "Something like Airbnb for parking. Every city has garages and spaces that sit empty all day, and drivers circling the block looking for somewhere to leave the car.",
+            "Estacionar brings both sides into one place."
           ]
         },
         {
-          "title": "The problem.",
+          "title": "The problem",
           "body": [
-            "Anyone with an unused garage or space has no simple place to rent it out. Anyone driving does not know where there is room and loses time looking.",
-            "And on vacation in another city, figuring out where to leave the car becomes one more problem."
+            "Anyone with an unused garage has no simple place to offer it. Anyone driving does not know where there is room until they get there.",
+            "And on vacation, in a city you do not know, figuring out where to leave the car is one more thing to worry about."
           ]
         },
         {
-          "title": "What we built.",
+          "title": "What we built",
           "body": [
-            "A marketplace with three sides on one platform. Drivers search for parking by city and book the spot. Garage owners list a space they do not use and rent it out.",
-            "Commercial parking lots could join too: our plan was to talk to parking lots in different cities so they could load their profile and prices."
+            "A marketplace with two kinds of spaces: private garages and commercial parking lots. Drivers search by city and book their spot, including for a trip. Owners list the space they do not use and rent it out.",
+            "To grow supply, the plan was to talk to parking lots in different cities so they could load their profile and prices."
           ]
         },
         {
-          "title": "How we built it.",
+          "title": "The brand",
           "body": [
-            "We did it end to end ourselves: the brand, the social media, a web app and a landing page.",
-            "We thought of the colors in terms of traffic: road signs, roads and garages. That is why we chose yellow and black, a palette you can see from far away. The logo is a P for parking combined with a map pin."
+            "We built it on the language of traffic: road signs, roads and garages. Hence the yellow and black, a palette you can read from far away and that any driver already links to the street.",
+            "The logo combines a P for parking with a map pin, so the mark says what it is and where it is."
           ]
         },
         {
-          "title": "Where it stands.",
+          "title": "How we built it",
           "body": [
-            "Estacionar is not published yet. The brand is defined, the social media is set up, and the web app and the landing page are built.",
-            "We keep thinking of it as our own product."
+            "We took it end to end ourselves: the brand identity, the social media, a web app and a landing page. It is the same path we take with a client, from the idea to something you can show and use."
+          ]
+        },
+        {
+          "title": "Where it stands",
+          "body": [
+            "Estacionar is not published yet. The brand is defined, the social media is set up, and the web app and the landing page are built."
           ]
         }
       ]
     },
     "ctaTitle": "Let's build something together.",
     "ctaDescription": "We design and build products like this end to end. Tell us what you want to get organized and we reply with scope and price in writing.",
-    "ctaButton": "Tell us your problem",
-    "ctaMore": "See more projects"
+    "ctaButton": "Tell us your problem"
+  },
+  "nosotros": {
+    "metaTitle": "About us: who builds your software",
+    "metaDescription": "Engineers and designers from Argentina. We help businesses grow with management systems, automations, AI bots and digital products.",
+    "title": "We are ShippersLab.",
+    "description": "Engineers and designers from Argentina building the software that helps businesses grow.",
+    "who": {
+      "title": "Who we are",
+      "paragraphs": [
+        "We are a studio for businesses that want to grow without adding more hours. We design and build management systems, automations, AI bots and digital products from end to end.",
+        "The name comes from “shippear”, Argentine dev slang for shipping something, and “Lab”, the place where you try things out. What we start ends up in the hands of the people who use it."
+      ]
+    },
+    "vision": {
+      "title": "What we do for your business",
+      "description": "Fewer repetitive tasks and more time to sell, serve customers and plan what comes next.",
+      "items": [
+        {
+          "id": "growth",
+          "title": "We grow your business",
+          "description": "You sell, serve customers and get found better, with tools that grow with you."
+        },
+        {
+          "id": "time",
+          "title": "We save you time",
+          "description": "What takes hours across spreadsheets and messages today gets done in minutes."
+        },
+        {
+          "id": "automation",
+          "title": "We automate your processes",
+          "description": "Orders, invoices and alerts run on their own, connected to the tools you use."
+        },
+        {
+          "id": "ideas",
+          "title": "We build your ideas",
+          "description": "Bring what you have in mind: we design it, build it and get it up and running."
+        }
+      ]
+    },
+    "how": {
+      "title": "How we work",
+      "items": [
+        {
+          "title": "You talk to the builders",
+          "description": "No middlemen. The person who listens to you on the call is the one who writes the code."
+        },
+        {
+          "title": "Progress every week",
+          "description": "Every week you see working progress and can adjust course before we move on."
+        },
+        {
+          "title": "Scope in writing",
+          "description": "What is in, what is out and when, clear from day one."
+        }
+      ]
+    },
+    "founders": {
+      "title": "The co-founders",
+      "description": "You talk to them from the first message, with a team of engineers behind them.",
+      "coverAlt": "Cover photo of {name}",
+      "linkLabel": "{name} on {network}",
+      "members": {
+        "juani": {
+          "role": "Co-founder · Engineering and product",
+          "bio": "Industrial and software engineer. Reads a business from the inside, spots where time and money leak, and turns that into software that pays off from day one."
+        },
+        "franco": {
+          "role": "Co-founder · Engineering and design",
+          "bio": "Software and AI engineer with a designer's eye. Turns tangled processes into online stores, management dashboards and AI agents that are clear, fast and easy to use."
+        }
+      }
+    },
+    "gallery": {
+      "items": [
+        {
+          "image": "/mockups/coffee.webp",
+          "alt": "Coffee cup with the ShippersLab identity"
+        },
+        {
+          "image": "/mockups/totebag.webp",
+          "alt": "Tote bag with the ShippersLab identity"
+        },
+        {
+          "image": "/mockups/sticker.webp",
+          "alt": "Stickers with the ShippersLab identity"
+        },
+        {
+          "image": "/mockups/poster.webp",
+          "alt": "ShippersLab poster on a street wall"
+        }
+      ]
+    }
   },
   "articles": {
     "navLabel": "Articles",
@@ -425,6 +405,7 @@
     "metaDescription": "Guides for small business owners in Argentina: when to leave Excel, how to request a software quote and whether you need a website.",
     "title": "Guides to make better calls in your business.",
     "description": "Tests, tables and checklists on systems, quotes and websites for shops and small businesses.",
+    "servicesTitle": "Other services",
     "moreTitle": "More articles",
     "breadcrumbLabel": "Breadcrumb",
     "draft": "Draft",
@@ -438,18 +419,14 @@
   },
   "home": {
     "hero": {
-      "title": "ShippersLab",
       "lead": "Custom software for small businesses and shops.",
       "description": "We design and build management systems, AI agents, automations and products from scratch.",
       "employersLine": "A team of engineers who worked at",
-      "primaryCta": "Message us on WhatsApp",
-      "secondaryCta": "See our work",
-      "imageAlt": "A human hand and a robotic hand about to touch fingertips, drawn in orange line work on a white background",
-      "scrollHint": "What we do"
+      "imageAlt": "A human hand and a robotic hand about to touch fingertips, drawn in orange line work on a white background"
     },
     "services": {
       "title": "Our services.",
-      "description": "Custom software, AI agents that work for you and websites that sell. Each one solves something concrete for your business.",
+      "description": "We get into your project from day one. We think it through with you, show progress every week and build what your business needs.",
       "items": [
         {
           "id": "systems",
@@ -496,160 +473,111 @@
           ]
         }
       ],
-      "demo": {
+      "demos": {
         "systems": {
-          "tabs": [
-            "Orders",
-            "Stock",
-            "Cash"
-          ],
-          "orders": [
-            "Table 4 · 2 coffees",
-            "Pickup · 1 cake",
-            "Delivery · 3 croissants"
-          ],
-          "pending": "New",
-          "done": "Ready",
-          "stock": [
-            "Coffee beans",
-            "Milk",
-            "Flour"
-          ],
-          "restock": "Restock",
-          "cash": "Today's sales",
-          "title": "Dashboard",
-          "subtitle": "Your business"
-        },
-        "bots": {
-          "name": "AI agent",
-          "working": "Working",
-          "done": "Done",
-          "scenarios": [
+          "cash": "Cash today",
+          "stock": "Alfajores in stock",
+          "notes": [
             {
-              "source": "WhatsApp",
-              "trigger": "Hi, can you send me 2 kg of coffee for tomorrow?",
-              "steps": [
-                "Checked stock",
-                "Created order #1043",
-                "Issued the invoice",
-                "Replied to the customer"
-              ],
-              "result": "Order confirmed for tomorrow"
+              "title": "New sale",
+              "value": "+ $6,400"
             },
             {
-              "source": "Email",
-              "trigger": "Supplier invoice received",
-              "steps": [
-                "Read the PDF",
-                "Logged it in the sheet",
-                "Scheduled the payment"
-              ],
-              "result": "Payment scheduled for Friday"
+              "title": "Order paid",
+              "value": "Now"
             },
             {
-              "source": "Stock",
-              "trigger": "3 boxes of milk left",
-              "steps": [
-                "Drafted the supplier order",
-                "Asked for your approval"
-              ],
-              "result": "Waiting for your OK"
+              "title": "Invoice sent",
+              "value": "Now"
             }
           ]
         },
+        "bots": {
+          "agent": "AI agent",
+          "online": "Online",
+          "ask": "Can you set aside 2 boxes of alfajores for tomorrow?",
+          "reply": "Done, they are reserved. That is $6,400.",
+          "actions": [
+            "Order logged",
+            "Invoice issued",
+            "Team notified"
+          ]
+        },
         "presence": {
-          "url": "roastery.com",
-          "brand": "Roastery",
-          "nav": [
-            "Shop",
-            "Visit"
-          ],
-          "hero": "Specialty coffee, roasted every week.",
-          "heroBody": "Nationwide shipping in 48 h.",
-          "heroCta": "Shop now",
-          "productsTitle": "Best sellers",
+          "search": "sneaker shop",
+          "url": "yourshop.com",
+          "name": "Your shop",
+          "snippet": "Online catalogue, shipping and instant payment.",
+          "buy": "Buy",
+          "added": "Added",
+          "toast": "New order",
+          "total": "$42,000",
           "products": [
             {
-              "name": "House blend",
-              "price": "$12.50"
+              "name": "Street model",
+              "price": "$42,000"
             },
             {
-              "name": "Ethiopia",
-              "price": "$15.90"
-            },
-            {
-              "name": "Colombia",
-              "price": "$14.20"
-            },
-            {
-              "name": "Grinder",
-              "price": "$48.00"
+              "name": "Running model",
+              "price": "$56,000"
             }
-          ],
-          "add": "Add",
-          "added": "Added",
-          "visitTitle": "Visit us",
-          "visitBody": "Monday to Saturday, 8 am to 8 pm.",
-          "visitCta": "Book a table",
-          "footer": "© Roastery"
+          ]
         },
         "products": {
-          "steps": [
+          "stages": [
             "Idea",
             "Design",
-            "Build",
-            "Launch"
+            "Code",
+            "Business"
           ],
-          "idea": "Let customers book and pay from their phone.",
-          "appName": "Bookings",
-          "items": [
-            "Court 1 · 18:00",
-            "Court 2 · 19:30",
-            "Court 3 · 21:00"
+          "ideaTitle": "New idea",
+          "idea": "My customers should book on their own, from their phone.",
+          "button": "Book now",
+          "frame": "Home",
+          "layersTitle": "Layers",
+          "layers": [
+            "Image",
+            "Title",
+            "Button"
           ],
-          "book": "Book",
-          "url": "yourproduct.app",
-          "live": "In production",
-          "build": "Deploy ready",
-          "visits": "Visits",
-          "range": "Last 30 days",
-          "callTitle": "Call",
-          "client": "You",
-          "speaking": "Speaking",
-          "designTitle": "Book your court"
+          "headline": "Book online",
+          "designer": "Design",
+          "terminal": [
+            "$ npm run build",
+            "Built with no errors",
+            "Tests passing",
+            "$ npm run deploy",
+            "Live at yourbusiness.com"
+          ],
+          "visits": "Visits this month",
+          "growth": "+38%",
+          "bookings": "Bookings",
+          "customers": "New customers"
         }
       }
     },
     "projects": {
-      "title": "What we have built.",
-      "description": "Our own products in production and projects we designed end to end.",
+      "title": "What we work on.",
+      "description": "Our own products and companies we help grow with software, AI and design.",
       "allCta": "See all work",
       "items": [
         {
           "id": "eventops",
           "title": "EventOps",
-          "headline": "Operations for event companies.",
-          "description": "Calendar, staff and finances in one system. Event companies use it every day."
+          "description": "The system event companies use to run their calendar, staff and payments."
         },
         {
           "id": "tuturnero",
           "title": "Tuturnero",
-          "headline": "Online booking with no fees.",
-          "description": "A booking page with a link and QR code. Customers book without creating an account."
+          "description": "Commission-free online booking: a booking page with a link and QR code, also on WhatsApp."
         },
         {
           "id": "estacionar",
           "title": "Estacionar",
-          "headline": "A parking space marketplace.",
-          "description": "Brand, web app and landing page to rent parking spots by city. Not launched yet."
+          "description": "The identity for a parking marketplace: logo, palette and assets inspired by road signs."
         }
       ]
     },
-    "cta": {
-      "title": "Tell us what your business needs.",
-      "description": "The first call is free and takes 30 minutes. We tell you whether we can help and how.",
-      "primary": "Message us on WhatsApp",
-      "secondary": "Send us an email"
-    }
+    "cta": {}
   }
 }
