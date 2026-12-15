@@ -8,25 +8,10 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
-const retiredPages = {
-  "/blog/como-migrar-de-woocommerce-a-tiendanube": "/integraciones",
-  "/blog/como-pagarle-al-personal-de-eventos": "/articulos",
-  "/blog/como-organizar-una-empresa-de-eventos": "/articulos",
-  "/integraciones/tiendanube": "/integraciones",
-  "/sistemas-de-gestion/pedidos": "/sistemas-de-gestion",
-  "/como-trabajamos": "/nosotros",
-};
-
-function retiredPageRedirects(prefix: string) {
-  return [
-    ...Object.entries(retiredPages).map(([source, destination]) => ({
-      source: `${prefix}${source}`,
-      destination: `${prefix}${destination}`,
-    })),
-    { source: `${prefix}/blog`, destination: `${prefix}/articulos` },
-    { source: `${prefix}/blog/:slug`, destination: `${prefix}/articulos/:slug` },
-  ].map((redirect) => ({ ...redirect, permanent: true }));
-}
+const blogRedirects = ["", "/en"].flatMap((prefix) => [
+  { source: `${prefix}/blog`, destination: `${prefix}/articulos`, permanent: true },
+  { source: `${prefix}/blog/:slug`, destination: `${prefix}/articulos/:slug`, permanent: true },
+]);
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
@@ -43,8 +28,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      ...retiredPageRedirects(""),
-      ...retiredPageRedirects("/en"),
+      ...blogRedirects,
       { source: "/llms-full.txt", destination: "/llms.txt", permanent: true },
     ];
   },

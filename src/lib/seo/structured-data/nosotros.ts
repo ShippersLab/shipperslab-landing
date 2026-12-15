@@ -3,7 +3,12 @@ import type { AboutPage, BreadcrumbList, Graph } from "schema-dts";
 import { languageTags, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
 import { localizedUrl } from "@/i18n/paths";
-import { homeLabel, ORGANIZATION_ID, websiteId } from "@/lib/seo/structured-data/shared";
+import {
+  buildFounders,
+  homeLabel,
+  ORGANIZATION_ID,
+  websiteId,
+} from "@/lib/seo/structured-data/shared";
 
 export function buildNosotrosStructuredData(lang: Locale): Graph {
   const messages = getMessages(lang);
@@ -43,6 +48,6 @@ export function buildNosotrosStructuredData(lang: Locale): Graph {
 
   return {
     "@context": "https://schema.org",
-    "@graph": [aboutPage, breadcrumb],
+    "@graph": [aboutPage, breadcrumb, ...buildFounders(lang)],
   };
 }

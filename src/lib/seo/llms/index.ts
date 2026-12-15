@@ -69,6 +69,11 @@ export function buildLlmsTxt() {
         ),
       )
       .join("\n")}`,
+    `## Nosotros\n\n${link(
+      "Nosotros",
+      `${site.url}/nosotros`,
+      "quiénes somos, qué buscamos, cómo trabajamos y los cofundadores",
+    )}`,
     `## Contacto\n\n${[
       link("Email", `mailto:${site.emails.contact}`, site.emails.contact),
       ...(whatsappUrl ? [link("WhatsApp", whatsappUrl, "escribinos directo")] : []),
@@ -90,11 +95,7 @@ export function buildLlmsTxt() {
         `${site.url}/casos`,
         "proyectos propios: Tuturnero, de ShippersLab, en producción; EventOps en producción; y Estacionar, aún sin publicar",
       ),
-      link(
-        "Nosotros",
-        `${site.url}/nosotros`,
-        "quiénes somos, qué buscamos, cómo trabajamos y los cofundadores",
-      ),
+      link("Caso Estacionar", `${site.url}/casos/estacionar`, "proyecto propio aún sin publicar"),
       link("X", site.social.x),
       link("Instagram", site.social.instagram),
       link("LinkedIn", site.social.linkedin),
