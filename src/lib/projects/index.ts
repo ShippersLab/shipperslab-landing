@@ -3,5 +3,3 @@ export const projectRoutes = [
   { slug: "estacionar" },
   { slug: "tuturnero" },
 ] as const;
-
-export type ProjectSlug = (typeof projectRoutes)[number]["slug"];
