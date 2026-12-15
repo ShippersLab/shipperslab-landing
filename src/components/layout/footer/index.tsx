@@ -1,138 +1,111 @@
 "use client";
 
 import Image from "next/image";
-import { Fragment, type ReactNode } from "react";
 
 import { Wordmark } from "@/components/layout/footer/wordmark";
 import { LanguageToggle } from "@/components/layout/language-toggle";
-import { Container } from "@/components/ui/section/container";
-import { buildWhatsAppUrl } from "@/lib/contact/message";
+import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
+import { TextureButton } from "@/components/ui/button/texture-button";
 import { LocalizedLink } from "@/i18n/link";
+import { localizePath } from "@/i18n/paths";
 import { useI18n } from "@/i18n/provider";
-import { PEDIDOS_PATH, serviceRoutes, TIENDANUBE_PATH } from "@/lib/services";
+import { buildWhatsAppUrl } from "@/lib/contact/message";
 import { site } from "@/lib/site";
 
 const YEAR = new Date().getFullYear();
 
 const LINK_CLASS =
-  "rounded-sm text-sm text-muted transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
+  "rounded-sm text-sm text-muted pointer-coarse:py-3 transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
-const EXPLORE_LINKS = [
-  { key: "empecemos", href: "/empecemos" },
-  { key: "como-trabajamos", href: "/como-trabajamos" },
-  { key: "casos", href: "/casos" },
-  { key: "eventos", href: "/eventos" },
-  { key: "blog", href: "/blog" },
-] as const;
+const TITLE_CLASS = "text-sm font-medium text-ink";
 
 export function Footer() {
-  const { messages } = useI18n();
+  const { locale, messages } = useI18n();
   const { footer } = messages;
   const whatsappUrl = buildWhatsAppUrl(site.whatsappNumber, messages.contact.form.whatsappMessage);
+  const socials = [
+    { label: "Instagram", href: site.social.instagram },
+    { label: "X", href: site.social.x },
+    { label: "LinkedIn", href: site.social.linkedin },
+  ];
 
   return (
     <footer className="overflow-hidden border-t border-border">
-      <Container>
-        <div className="flex flex-col gap-10 py-12 sm:flex-row sm:justify-between">
+      <div className="mx-auto w-full max-w-content px-4 sm:px-6">
+        <StaggerReveal className="grid gap-12 py-12 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div className="flex flex-col gap-4">
-            <LocalizedLink href="/" aria-label={site.name} className="w-fit">
+            <LocalizedLink
+              href="/"
+              aria-label={site.name}
+              className="w-fit pointer-coarse:-m-3 pointer-coarse:p-3"
+            >
               <Image
-                src="/logo/black.svg"
-                alt="ShippersLab logo"
+                src="/logo/accent.svg"
+                alt=""
                 width={44}
                 height={24}
                 unoptimized
                 className="h-5 w-auto"
               />
             </LocalizedLink>
-            <p className="max-w-sm text-sm text-muted">{footer.tagline}</p>
+            <p className="max-w-xs text-sm text-muted">{footer.tagline}</p>
+            <TextureButton asChild variant="secondary" size="round" className="mt-2 h-auto w-fit">
+              <a href={site.calUrl} target="_blank" rel="noopener noreferrer">
+                {footer.call}
+                <span className="sr-only">({messages.common.opensNewTab})</span>
+              </a>
+            </TextureButton>
           </div>
 
-          <FooterColumn title={footer.servicesTitle}>
-            {serviceRoutes.map((route) => (
-              <Fragment key={route.slug}>
-                <li>
-                  <LocalizedLink href={`/${route.slug}`} className={LINK_CLASS}>
-                    {footer.links[route.slug]}
-                  </LocalizedLink>
-                </li>
-                {route.slug === "sistemas-de-gestion" ? (
-                  <li>
-                    <LocalizedLink href={PEDIDOS_PATH} className={LINK_CLASS}>
-                      {footer.links.pedidos}
-                    </LocalizedLink>
-                  </li>
-                ) : null}
-              </Fragment>
-            ))}
-            <li>
-              <LocalizedLink href={TIENDANUBE_PATH} className={LINK_CLASS}>
-                {footer.links.tiendanube}
-              </LocalizedLink>
-            </li>
-          </FooterColumn>
+          <nav
+            aria-label={footer.exploreTitle}
+            className="flex flex-col gap-3 pointer-coarse:gap-0"
+          >
+            <p className={TITLE_CLASS}>{footer.exploreTitle}</p>
+            <a href={localizePath("/#servicios", locale)} className={LINK_CLASS}>
+              {messages.nav.services}
+            </a>
+            <LocalizedLink href="/casos" className={LINK_CLASS}>
+              {messages.nav.casos}
+            </LocalizedLink>
+            <LocalizedLink href="/nosotros" className={LINK_CLASS}>
+              {messages.nav.nosotros}
+            </LocalizedLink>
+            <LocalizedLink href="/articulos" className={LINK_CLASS}>
+              {messages.articles.navLabel}
+            </LocalizedLink>
+          </nav>
 
-          <FooterColumn title={footer.exploreTitle}>
-            {EXPLORE_LINKS.map((link) => (
-              <li key={link.key}>
-                <LocalizedLink href={link.href} className={LINK_CLASS}>
-                  {footer.links[link.key]}
-                </LocalizedLink>
-              </li>
-            ))}
-          </FooterColumn>
-
-          <FooterColumn title={site.name}>
-            <li>
-              <a href={`mailto:${site.emails.contact}`} className={LINK_CLASS}>
-                {site.emails.contact}
-              </a>
-            </li>
+          <div className="flex flex-col gap-3 pointer-coarse:gap-0">
+            <p className={TITLE_CLASS}>{footer.contactTitle}</p>
             {whatsappUrl ? (
-              <li>
-                <a
-                  href={whatsappUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={LINK_CLASS}
-                >
-                  {messages.contact.links.whatsapp}
-                  <span className="sr-only">({messages.common.opensNewTab})</span>
-                </a>
-              </li>
+              <a
+                href={whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={LINK_CLASS}
+              >
+                {footer.message}
+                <span className="sr-only">({messages.common.opensNewTab})</span>
+              </a>
             ) : null}
-            <li>
+            <a href={`mailto:${site.emails.contact}`} className={LINK_CLASS}>
+              {site.emails.contact}
+            </a>
+            {socials.map((social) => (
               <a
-                href={site.social.instagram}
+                key={social.label}
+                href={social.href}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={LINK_CLASS}
               >
-                Instagram
+                {social.label}
+                <span className="sr-only">({messages.common.opensNewTab})</span>
               </a>
-            </li>
-            <li>
-              <a
-                href={site.social.x}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={LINK_CLASS}
-              >
-                X
-              </a>
-            </li>
-            <li>
-              <a
-                href={site.social.linkedin}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={LINK_CLASS}
-              >
-                LinkedIn
-              </a>
-            </li>
-          </FooterColumn>
-        </div>
+            ))}
+          </div>
+        </StaggerReveal>
 
         <div className="flex flex-col gap-4 border-t border-border py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
           <span>
@@ -142,16 +115,7 @@ export function Footer() {
         </div>
 
         <Wordmark />
-      </Container>
+      </div>
     </footer>
-  );
-}
-
-function FooterColumn({ title, children }: { title: string; children: ReactNode }) {
-  return (
-    <div className="flex flex-col gap-3">
-      <p className="text-sm text-ink">{title}</p>
-      <ul className="flex flex-col gap-2">{children}</ul>
-    </div>
   );
 }

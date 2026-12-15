@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 
 import { Cta } from "@/components/sections/cta";
-import { Faq } from "@/components/sections/faq";
 import { Hero } from "@/components/sections/hero";
+import { Projects } from "@/components/sections/projects";
 import { Services } from "@/components/sections/services";
-import { Team } from "@/components/sections/team";
 import { JsonLd } from "@/components/seo/json-ld";
 import { resolveLocale } from "@/i18n/params";
 import { buildHomeMetadata } from "@/lib/seo/metadata/page";
@@ -22,8 +21,7 @@ export default async function Home({ params }: PageProps<"/[lang]">) {
       <JsonLd data={buildHomeStructuredData(lang)} />
       <Hero />
       <Services />
-      <Team />
-      <Faq />
+      <Projects />
       <Cta />
     </>
   );

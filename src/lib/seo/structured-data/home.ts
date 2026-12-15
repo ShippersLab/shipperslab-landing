@@ -1,11 +1,11 @@
 import type { Graph, Person, ProfessionalService, WebSite } from "schema-dts";
 
+import { services } from "@/content/services";
+import { getServiceContent } from "@/content/services/content";
 import { languageTags, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
 import { localizedUrl } from "@/i18n/paths";
 import { getOrganizationCopy, organizationIdentity } from "@/lib/seo/shared/organization";
-import { plainText, singleLine } from "@/lib/seo/shared/text";
-import { buildFaqPage } from "@/lib/seo/structured-data/pages";
 import { ORGANIZATION_ID, websiteId } from "@/lib/seo/structured-data/shared";
 import { site, team } from "@/lib/site";
 
@@ -55,20 +55,23 @@ export function buildHomeStructuredData(lang: Locale): Graph {
     hasOfferCatalog: {
       "@type": "OfferCatalog",
       name: messages.footer.servicesTitle,
-      itemListElement: messages.services.items.map((service) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: singleLine(service.title),
-          description: plainText(service.description),
-          audience: {
-            "@type": "BusinessAudience",
-            audienceType: service.audience,
+      itemListElement: services.map((service) => {
+        const content = getServiceContent(service.id, lang);
+        const url = localizedUrl(service.path, lang);
+
+        return {
+          "@type": "Offer",
+          itemOffered: {
+            "@type": "Service",
+            "@id": `${url}#service`,
+            name: content.navLabel,
+            description: content.metaDescription,
+            url,
+            areaServed: "AR",
+            provider: { "@id": ORGANIZATION_ID },
           },
-          areaServed: "AR",
-          provider: { "@id": ORGANIZATION_ID },
-        },
-      })),
+        };
+      }),
     },
   };
 
@@ -83,10 +86,6 @@ export function buildHomeStructuredData(lang: Locale): Graph {
 
   return {
     "@context": "https://schema.org",
-    "@graph": [
-      organization,
-      website,
-      buildFaqPage(`${localizedUrl("/", lang)}/`, messages.faq.items, lang),
-    ],
+    "@graph": [organization, website],
   };
 }

@@ -1,0 +1,152 @@
+{
+  "title": "Excel or a management system? How to decide",
+  "metaDescription": "When to move from Excel to a management system: a one-week test, a table to decide and how to switch without stopping orders.",
+  "excerpt": "A one-week test to log how much time the spreadsheet takes, a table with four paths and how to move to a system without stopping orders.",
+  "coverAlt": "Scattered cells on one side flowing into an aligned grid on the other",
+  "intro": [
+    "Excel is very good at sums and lists. It gets expensive when five people work on the same stock, or when every order means updating three files by hand.",
+    "To decide, you only need to write down what already happens in your business. This guide shows you how, and when a [custom management system](/sistemas-de-gestion) is worth it."
+  ],
+  "sections": [
+    {
+      "title": "The one-week test",
+      "paragraphs": [
+        "For five working days, ask your team to write one line every time one of these happens. A sheet of paper next to the computer is enough."
+      ],
+      "items": [
+        "I copied data. From WhatsApp to the spreadsheet, from the spreadsheet to the invoice or from one tab to another. Note how many minutes it took.",
+        "It didn't match. Stock, a price, a customer balance or a delivery date.",
+        "I had to ask. Someone didn't know where the data was or which file was the right one.",
+        "We had to redo it. A wrong order, a repeated delivery or a payment charged twice."
+      ]
+    },
+    {
+      "title": "Run the numbers",
+      "paragraphs": [
+        "On Friday, collect the sheets and work it out:"
+      ],
+      "ordered": true,
+      "items": [
+        "Add up the week's minutes and divide by 60. Those are the hours lost each week.",
+        "Multiply by 4 for a rough monthly figure.",
+        "Multiply that by what an hour of work costs you. That is what you pay today to keep the spreadsheet going."
+      ],
+      "closing": "Add up separately what each mistake cost: returned goods, discounts to make up for it, lost sales. With that total you can tell whether a quote is expensive or cheap for your business."
+    },
+    {
+      "title": "What to do with what you wrote down",
+      "paragraphs": [
+        "Changing tools is one of four options, and sometimes the cheapest one is enough."
+      ],
+      "table": {
+        "caption": "Four paths depending on what happens with the spreadsheet",
+        "labelColumn": "Path",
+        "columns": [
+          "When",
+          "First step"
+        ],
+        "rows": [
+          {
+            "label": "Keep it",
+            "cells": [
+              "One or two people enter data, there is little movement and mistakes are rare.",
+              "Repeat the test when volume grows."
+            ]
+          },
+          {
+            "label": "Tidy the spreadsheet",
+            "cells": [
+              "Mistakes come from free-text columns, duplicated tabs or files called \"final 2\".",
+              "One shared file, dropdown lists, protected formulas and one person in charge."
+            ]
+          },
+          {
+            "label": "Off-the-shelf software",
+            "cells": [
+              "You work like most businesses in your line: invoicing, bookings or an online store.",
+              "Try it with a real case before paying for a year."
+            ]
+          },
+          {
+            "label": "Custom system",
+            "cells": [
+              "You have your own rules, different permissions per person, or you tried a product and went back to Excel.",
+              "Write down the scope and ask for a price on the part that hurts most."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "How to switch without stopping orders",
+      "paragraphs": [
+        "If the numbers say switch, do it one part at a time."
+      ],
+      "ordered": true,
+      "items": [
+        "Pick a single part. Orders or stock, whichever collected more notes.",
+        "Clean that data. One code per product, one record per customer and a stock count with a date.",
+        "Load a small batch. Twenty products or one week of orders will show you what is missing.",
+        "Run both. Real cases go into the system and the spreadsheet stays as a reference for an agreed period.",
+        "Close the spreadsheet. Once the numbers match, that sheet becomes read only."
+      ],
+      "closing": "Keep the old copy so you can look up history."
+    },
+    {
+      "title": "What your business gains with a management system",
+      "paragraphs": [
+        "You notice the change day to day:"
+      ],
+      "items": [
+        "One source. Stock, prices and customer balances are the same for everyone.",
+        "Less repeated work. What you enter in a sale updates cash and warehouse.",
+        "Clear permissions. Each person sees and edits what they should.",
+        "Current numbers. You know how the month is going without waiting to close it."
+      ]
+    },
+    {
+      "title": "How we help",
+      "paragraphs": [
+        "We build [custom management systems](/sistemas-de-gestion) for small and mid-size businesses. We start with the part that costs you most and you use it while we build the rest. If all you need is to join programs that already work, an [integration](/integraciones) is enough.",
+        "To see what it could cost in your case, read the guide to [custom system pricing](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before asking for a price",
+    "intro": "If you can tick these five, the first call goes much further:",
+    "items": [
+      "I can describe an order from the moment it arrives until it is paid.",
+      "I know which part hurts most.",
+      "I have the spreadsheets at hand, even if they are messy.",
+      "I know who enters data, who approves it and who shouldn't see costs.",
+      "I know what it has to connect to: invoicing, payments or WhatsApp."
+    ],
+    "closing": "That is enough to start writing the scope."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Is moving to Google Sheets worth it?",
+        "answer": "As a middle step it often is: several people edit at once and you get change history. You still have to build the checks that stop someone overwriting a formula or entering the same customer twice."
+      },
+      {
+        "question": "Which spreadsheet data can be reused?",
+        "answer": "Products and codes, deduplicated customers, the stock you can actually count and open orders. Bring old history only if it is complete and readable."
+      },
+      {
+        "question": "Do we have to switch everything at once?",
+        "answer": "No. You can start with one part and leave the rest in Excel in the meantime."
+      },
+      {
+        "question": "When is it worth moving from Excel to a system?",
+        "answer": "When several people edit the same data, mistakes repeat or the process depends on someone remembering. The one-week test shows it with your own numbers."
+      },
+      {
+        "question": "Does a management system make sense for a small business?",
+        "answer": "Yes, if it is built to size: one part of the business, a few screens and room to grow."
+      }
+    ]
+  }
+}

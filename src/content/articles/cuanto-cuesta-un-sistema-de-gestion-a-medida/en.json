@@ -1,0 +1,152 @@
+{
+  "title": "How much does a custom management system cost?",
+  "metaDescription": "What a custom management system costs: what raises or lowers the price, a brief to request quotes and what to ask before accepting one.",
+  "excerpt": "What raises or lowers the price, and how to write a one-page brief so every supplier quotes the same scope.",
+  "coverAlt": "Columns of dots growing in stages along a ruler, with a last dashed column not yet built",
+  "intro": [
+    "Two quotes for \"a stock system\" may be describing very different things. One includes permissions, invoicing and your old data. The other is a screen to enter products.",
+    "With the brief in this guide, every provider quotes the same thing and you can compare them. It works for any [custom management system](/sistemas-de-gestion)."
+  ],
+  "sections": [
+    {
+      "title": "What moves the price",
+      "paragraphs": [],
+      "table": {
+        "caption": "Factors that lower or raise the price of a custom system",
+        "labelColumn": "Factor",
+        "columns": [
+          "Lowers it",
+          "Raises it"
+        ],
+        "rows": [
+          {
+            "label": "Parts of the business",
+            "cells": [
+              "Just one: orders, stock or bookings.",
+              "Orders, stock, cash and reports together."
+            ]
+          },
+          {
+            "label": "People",
+            "cells": [
+              "Everyone sees and does the same.",
+              "Owner, admin, warehouse and branches with different permissions."
+            ]
+          },
+          {
+            "label": "Connections",
+            "cells": [
+              "None, or an export to a spreadsheet.",
+              "Invoicing, payments, WhatsApp or an online store."
+            ]
+          },
+          {
+            "label": "Data",
+            "cells": [
+              "Starting from scratch.",
+              "Years of spreadsheets with duplicates."
+            ]
+          },
+          {
+            "label": "Reports",
+            "cells": [
+              "Lists you can export.",
+              "Closings and margins with your own rules."
+            ]
+          }
+        ]
+      },
+      "closing": "To make the first stage smaller, write down what waits for later."
+    },
+    {
+      "title": "The one-page brief",
+      "paragraphs": [
+        "Copy these points into a document, fill them in with your own words and send the same version to everyone."
+      ],
+      "ordered": true,
+      "items": [
+        "The business. What you sell, how many people work there and how many locations you have.",
+        "A real case. One order or booking, step by step, from the moment it arrives until it is paid.",
+        "The problem. What gets lost, stuck or argued about today, and how often.",
+        "The users. What each one does and what they shouldn't see.",
+        "The connections. The tools and accounts you already use.",
+        "The data. Which spreadsheets exist and since when.",
+        "The first stage. What must be there and what can wait."
+      ]
+    },
+    {
+      "title": "What the quote has to say",
+      "paragraphs": [
+        "If any of these is missing, ask for it before comparing."
+      ],
+      "items": [
+        "What is included and what is left out.",
+        "Price and payment terms.",
+        "How often you will see progress, and how.",
+        "Recurring costs: server, domain, licences, APIs or AI models.",
+        "Whether maintenance and training are included or charged separately.",
+        "Who fixes bugs and for how long."
+      ]
+    },
+    {
+      "title": "Questions to ask before accepting",
+      "paragraphs": [],
+      "items": [
+        "Who will I talk to? Check whether it is the person building it or a go-between.",
+        "Is the data mine? Ask to export it in a format a spreadsheet can open.",
+        "Who owns the code? Get it in writing, whatever the answer is.",
+        "What happens if I stop paying? The system may keep running, turn read only or shut down.",
+        "How is a change quoted? Once you start using it you will want adjustments."
+      ]
+    },
+    {
+      "title": "How we do it at ShippersLab",
+      "paragraphs": [
+        "We don't publish a rate. We listen to how you work, write down what is in, what is out and what it costs, and agree on it before starting. You talk to the people building it and see progress every week.",
+        "If you already have a server, domain or the WhatsApp API, we use them. If not, we manage them and charge the cost plus handling. Maintenance and training are optional. If the bug is in the system we built, we fix it.",
+        "See what our [management systems](/sistemas-de-gestion), [integrations](/integraciones) and [AI agents](/bots-con-ia) services include."
+      ],
+      "link": {
+        "label": "I'm not sure I need a system yet",
+        "href": "/articulos/excel-o-sistema-de-gestion"
+      }
+    }
+  ],
+  "checklist": {
+    "title": "Comparison checklist",
+    "intro": "With the quotes in hand, check:",
+    "items": [
+      "Everyone answered the same brief.",
+      "Everyone says what is left out.",
+      "I added up one year of recurring costs.",
+      "I know what happens to my data if I change providers.",
+      "I know when I will see the first part working."
+    ],
+    "closing": "If one price is far below the rest, read its list of exclusions first."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Why don't you publish prices?",
+        "answer": "Because organizing stock and adding orders, cash and permissions are jobs of very different sizes. The number comes from the written scope."
+      },
+      {
+        "question": "Should I get off-the-shelf software instead?",
+        "answer": "If it covers your day and your team uses it without a spreadsheet on the side, yes. Custom work makes sense when your rules don't fit any product."
+      },
+      {
+        "question": "What happens to the data I show you?",
+        "answer": "It is confidential. We use it to build the system and, if you hire maintenance, to maintain it."
+      },
+      {
+        "question": "What is a custom management system?",
+        "answer": "Software built around how your business works, bringing together what now lives in spreadsheets, chats and separate programs."
+      },
+      {
+        "question": "Can it be paid in stages?",
+        "answer": "Yes. A first stage is defined with its price, and the next ones are decided once you are using it."
+      }
+    ]
+  }
+}

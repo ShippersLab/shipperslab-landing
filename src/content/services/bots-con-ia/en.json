@@ -1,0 +1,71 @@
+{
+  "navLabel": "AI agents and automation",
+  "metaTitle": "AI bots and automation for small businesses",
+  "metaDescription": "AI agents that answer customers, take orders, book appointments and alert your team. Automation connected to your tools. First call is free.",
+  "title": "AI bots, agents and automation for your business",
+  "lead": "Your business answers at any hour, records what it needs to and calls you in only when a person is required.",
+  "sections": [
+    {
+      "title": "What we solve",
+      "paragraphs": [
+        "The same questions come in every day, the same data gets copied from one place to another and messages arrive when nobody can reply. That is where an AI agent pays off."
+      ],
+      "items": [
+        "Customer service. It answers prices, hours, stock and order status with your business information.",
+        "Orders and bookings. It takes the full request and enters it into your system.",
+        "Internal tasks. It issues receipts, updates spreadsheets and sends reminders.",
+        "Follow-up. It picks up open conversations and notifies the right person."
+      ]
+    },
+    {
+      "title": "How it improves your company",
+      "paragraphs": [
+        "You reply in seconds even on a Sunday, your team stops relaying messages and no inquiry gets lost in a chat. Service grows without adding hours."
+      ]
+    },
+    {
+      "title": "How we build it",
+      "paragraphs": [
+        "We use AI where it helps and simple rules where they are enough, because they are cheaper and predictable. The bot works with your data, has clear limits on what it can promise and can always hand the conversation to a person. The team has experience in backend, infrastructure, AWS and AI at companies such as Mercado Libre, Coderhouse, PUMA and NFTYDoor."
+      ]
+    },
+    {
+      "title": "How we work",
+      "items": [
+        "Free 30-minute call. We look at what repeats and what costs the most.",
+        "Scope and price in writing, with monthly messaging and AI model costs in plain view.",
+        "A first version on real cases, reviewed with you every week.",
+        "Go live and tune it with real conversations."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "What we want to solve with you",
+      "paragraphs": [
+        "We want a three-person business to respond like a thirty-person one. We want the order placed at eleven at night to arrive on its own and be ready to prepare at eight. For the bot to write into your tools, see [integrations](/integraciones)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Does it work on WhatsApp?",
+        "answer": "Yes. We use the official WhatsApp Business API. Its per-message costs are listed in the proposal."
+      },
+      {
+        "question": "What if the bot cannot answer?",
+        "answer": "We plan for it: it hands over to someone on your team with the conversation context."
+      },
+      {
+        "question": "Do I have to change tools?",
+        "answer": "Almost never. The agent connects to what you already use."
+      }
+    ]
+  },
+  "cta": {
+    "title": "What do you answer twenty times a day?",
+    "body": "Tell us and we will see how much of it can solve itself.",
+    "label": "I want to automate it"
+  }
+}

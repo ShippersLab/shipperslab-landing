@@ -16,21 +16,21 @@ export function CaseProduct({ title, description, label, href }: CaseProductProp
   const { messages } = useI18n();
 
   return (
-    <section className="border-t border-border py-16 sm:py-20">
-      <Container>
-        <BlurReveal className="flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between lg:gap-16">
-          <div className="max-w-xl">
-            <h2 className="text-3xl sm:text-4xl">{title}</h2>
-            <p className="mt-4 text-base text-muted sm:text-lg">{description}</p>
-          </div>
-          <TextureButton asChild variant="primary" size="square" className="w-full sm:w-fit">
-            <a href={href} target="_blank" rel="noopener noreferrer">
-              {label}
-              <span className="sr-only"> ({messages.common.opensNewTab})</span>
-            </a>
-          </TextureButton>
-        </BlurReveal>
-      </Container>
-    </section>
+    <Container className="mt-24 sm:mt-32">
+      <BlurReveal className="flex flex-col gap-8 rounded-lg border border-border bg-surface p-6 sm:p-10 lg:flex-row lg:items-center lg:justify-between lg:gap-16">
+        <div className="max-w-xl">
+          <h2 className="font-display text-3xl leading-tight tracking-display text-ink sm:text-4xl">
+            {title}
+          </h2>
+          <p className="mt-4 text-base text-muted">{description}</p>
+        </div>
+        <TextureButton asChild variant="secondary" size="round" className="w-full sm:w-fit">
+          <a href={href} target="_blank" rel="noopener noreferrer">
+            {label}
+            <span className="sr-only"> ({messages.common.opensNewTab})</span>
+          </a>
+        </TextureButton>
+      </BlurReveal>
+    </Container>
   );
 }

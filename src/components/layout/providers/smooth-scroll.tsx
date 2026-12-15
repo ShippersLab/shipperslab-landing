@@ -6,6 +6,16 @@ import { useEffect, useRef } from "react";
 
 import { gsap, ScrollTrigger } from "@/lib/animation/gsap";
 
+function easeOutExpo(progress: number) {
+  return progress === 1 ? 1 : 1 - 2 ** (-10 * progress);
+}
+
+function moveFocus(target: HTMLElement) {
+  if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
+  target.classList.add("outline-none");
+  target.focus({ preventScroll: true });
+}
+
 export function SmoothScroll() {
   const pathname = usePathname();
   const lenisRef = useRef<Lenis | null>(null);
@@ -30,7 +40,25 @@ export function SmoothScroll() {
     gsap.ticker.add(tick);
     gsap.ticker.lagSmoothing(0);
 
+    function scrollToSamePageAnchor(event: MouseEvent) {
+      if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey) return;
+      const link = (event.target as Element | null)?.closest("a[href*='#']");
+      if (!(link instanceof HTMLAnchorElement)) return;
+      const url = new URL(link.href);
+      if (url.origin !== window.location.origin || url.pathname !== window.location.pathname)
+        return;
+      const target = url.hash ? document.querySelector(url.hash) : null;
+      if (!(target instanceof HTMLElement)) return;
+      event.preventDefault();
+      lenis.scrollTo(target, { duration: 1.4, easing: easeOutExpo });
+      moveFocus(target);
+      window.history.pushState(null, "", url.hash);
+    }
+
+    document.addEventListener("click", scrollToSamePageAnchor);
+
     return () => {
+      document.removeEventListener("click", scrollToSamePageAnchor);
       gsap.ticker.remove(tick);
       lenis.destroy();
       lenisRef.current = null;
@@ -51,6 +79,7 @@ export function SmoothScroll() {
       lenis.scrollTo(0, { immediate: true });
     }
 
+    if (!navigated && !target) return;
     const frame = requestAnimationFrame(() => ScrollTrigger.refresh());
     return () => cancelAnimationFrame(frame);
   }, [pathname]);

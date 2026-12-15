@@ -1,19 +1,6 @@
-import type { ReactNode } from "react";
-
 import { Container } from "@/components/ui/section/container";
 import { Skeleton } from "@/components/ui/skeleton/skeleton";
-
-function PageFrame({ children }: { children: ReactNode }) {
-  return (
-    <div
-      role="status"
-      aria-busy="true"
-      className="mx-auto w-full max-w-content border-x border-border"
-    >
-      {children}
-    </div>
-  );
-}
+import { SkeletonStatus } from "@/components/ui/skeleton/skeleton-status";
 
 function TextLines({ lines, className }: { lines: number; className?: string }) {
   return (
@@ -28,113 +15,70 @@ function TextLines({ lines, className }: { lines: number; className?: string }) 
   );
 }
 
-function HeroSkeleton({ wide }: { wide?: boolean }) {
+function CaseRowSkeleton() {
   return (
-    <div>
-      <Container className="w-full py-24 sm:py-32 lg:py-40">
-        <div className={wide ? "max-w-3xl" : "max-w-2xl"}>
-          <Skeleton className="h-8 w-32" />
-          <Skeleton className="mt-6 h-12 w-full sm:h-14" />
-          <Skeleton className="mt-3 h-12 w-2/3 sm:h-14" />
-          <TextLines lines={3} className="mt-6 max-w-xl" />
-        </div>
-      </Container>
-    </div>
-  );
-}
-
-function RowSkeleton({ lines }: { lines: number }) {
-  return (
-    <div className="mt-16 grid gap-6 border-t border-border pt-10 sm:mt-24 lg:grid-cols-[1fr_2fr] lg:gap-16">
+    <div className="mt-14 grid gap-4 border-t border-border pt-8 first:mt-0 sm:mt-20 sm:pt-10 lg:grid-cols-[1fr_2fr] lg:gap-16">
       <Skeleton className="h-8 w-48" />
-      <TextLines lines={lines} className="max-w-2xl" />
+      <TextLines lines={3} className="max-w-2xl" />
     </div>
   );
 }
 
-export function ServicePageSkeleton() {
+export function ArticlesIndexSkeleton() {
   return (
-    <PageFrame>
-      <HeroSkeleton />
-      <Container className="w-full py-16 sm:py-20">
-        <RowSkeleton lines={4} />
-        <RowSkeleton lines={3} />
-        <RowSkeleton lines={4} />
-      </Container>
-    </PageFrame>
-  );
-}
-
-export function BlogIndexSkeleton() {
-  return (
-    <PageFrame>
-      <Container className="py-20 sm:py-28">
-        <div className="mx-auto flex max-w-2xl flex-col items-center">
-          <Skeleton className="h-12 w-3/4 sm:h-14" />
-          <TextLines lines={2} className="mt-5 w-full" />
+    <SkeletonStatus>
+      <Container>
+        <div className="py-16 sm:py-24">
+          <Skeleton className="h-12 w-full max-w-lg sm:h-14" />
+          <TextLines lines={2} className="mt-6 max-w-xl" />
         </div>
-      </Container>
-      <Container className="w-full py-16 sm:py-20 md:py-28">
-        <div className="grid gap-12">
-          {[0, 1].map((item) => (
-            <div key={item} className="grid items-center gap-6 md:grid-cols-[2fr_3fr] md:gap-10">
-              <Skeleton className="aspect-video w-full" />
-              <div>
-                <Skeleton className="h-4 w-40" />
-                <Skeleton className="mt-3 h-8 w-4/5" />
-                <TextLines lines={3} className="mt-3" />
-              </div>
+        <div className="grid gap-x-6 gap-y-16 pb-24 sm:pb-32 md:grid-cols-2">
+          {[0, 1, 2, 3].map((item) => (
+            <div key={item}>
+              <Skeleton className="aspect-16/10 w-full" />
+              <Skeleton className="mt-5 h-6 w-4/5" />
+              <TextLines lines={2} className="mt-3" />
             </div>
           ))}
         </div>
       </Container>
-    </PageFrame>
+    </SkeletonStatus>
   );
 }
 
-export function BlogPostSkeleton() {
+export function ArticleSkeleton() {
   return (
-    <PageFrame>
-      <HeroSkeleton wide />
-      <Container className="w-full py-16 sm:py-20">
-        <div className="grid gap-12 lg:grid-cols-[1fr_2fr] lg:gap-16">
-          <div className="hidden lg:block">
-            <Skeleton className="h-4 w-24" />
-            <Skeleton className="mt-4 h-4 w-40" />
-            <Skeleton className="mt-3 h-4 w-36" />
-            <Skeleton className="mt-3 h-4 w-44" />
-          </div>
-          <div className="max-w-2xl">
-            <Skeleton className="h-32 w-full rounded-lg" />
-            <TextLines lines={4} className="mt-10" />
-            <Skeleton className="mt-14 h-8 w-2/3" />
-            <TextLines lines={4} className="mt-6" />
-          </div>
-        </div>
-      </Container>
-    </PageFrame>
+    <SkeletonStatus className="mx-auto w-full max-w-article px-4 sm:px-6">
+      <div className="py-12 sm:py-20">
+        <Skeleton className="h-4 w-40" />
+        <Skeleton className="mt-6 h-10 w-full" />
+        <Skeleton className="mt-3 h-10 w-2/3" />
+        <Skeleton className="mt-5 h-4 w-56" />
+        <Skeleton className="mt-10 aspect-16/10 w-full" />
+        <TextLines lines={5} className="mt-10" />
+      </div>
+    </SkeletonStatus>
   );
 }
 
 export function CaseDetailSkeleton() {
   return (
-    <PageFrame>
-      <Container className="w-full py-20 sm:py-28">
-        <Skeleton className="h-5 w-24" />
-        <Skeleton className="mt-10 h-4 w-40" />
-        <Skeleton className="mt-4 h-14 w-2/3 sm:h-16" />
-        <TextLines lines={2} className="mt-5 max-w-3xl" />
-        <div className="mt-12 grid grid-cols-2 gap-6 border-t border-border pt-8 lg:grid-cols-4">
-          {[0, 1, 2, 3].map((item) => (
-            <div key={item}>
-              <Skeleton className="h-4 w-16" />
-              <Skeleton className="mt-2 h-5 w-28" />
-            </div>
-          ))}
+    <SkeletonStatus>
+      <Container className="pt-12 sm:pt-20">
+        <Skeleton className="h-5 w-28" />
+        <div className="mt-8 flex flex-col gap-8 sm:flex-row sm:items-start sm:justify-between">
+          <div className="w-full max-w-2xl">
+            <Skeleton className="h-12 w-2/3 sm:h-14" />
+            <TextLines lines={2} className="mt-6 max-w-xl" />
+          </div>
+          <Skeleton className="h-10 w-full rounded-full sm:mt-2.5 sm:w-44" />
         </div>
-        <Skeleton className="mt-16 aspect-video w-full rounded-lg sm:mt-24" />
-        <RowSkeleton lines={3} />
+        <Skeleton className="mt-12 aspect-video w-full rounded-lg sm:mt-16" />
+        <div className="mt-24 sm:mt-32">
+          <CaseRowSkeleton />
+          <CaseRowSkeleton />
+        </div>
       </Container>
-    </PageFrame>
+    </SkeletonStatus>
   );
 }

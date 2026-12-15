@@ -12,8 +12,8 @@ type WordRevealProps = {
   delay?: number;
 };
 
-const WORD_STAGGER = 0.04;
-const MAX_STAGGER_TOTAL = 0.9;
+const WORD_STAGGER = 0.012;
+const MAX_STAGGER_TOTAL = 0.3;
 
 export function WordReveal({ text, as = "p", className, delay = 0 }: WordRevealProps) {
   const ref = useRef<HTMLElement>(null);
@@ -29,7 +29,7 @@ export function WordReveal({ text, as = "p", className, delay = 0 }: WordRevealP
         trigger: element,
         targets: element.querySelectorAll("[data-word]"),
         from: { y: 16 },
-        duration: 0.7,
+        duration: 0.5,
         delay,
         stagger,
       });

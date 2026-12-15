@@ -30,7 +30,7 @@ Services are framed by the client's moment, not by technology ("what does this s
 
 - **Sistemas de gestión a medida**: stock, orders, cash, appointments. EventOps is the real example.
 - **Integraciones**: connect WhatsApp, spreadsheets, invoicing and the systems they already use.
-- **Bots de WhatsApp y agentes de IA**: AI only where it pays off, not hype.
+- **Bots con IA**: AI only where it pays off, not hype.
 - **Presencia digital para comercios o emprendedores**: landings, appointment booking, catalogs.
 
 EventOps is not a service card. It is proof behind the Services section's "Ver casos" link and the example inside the first service.
@@ -39,7 +39,7 @@ What a neighboring agency can't truthfully copy: few projects running at a time 
 
 ## Operating Context
 
-- The landing page is a single Next.js App Router project (`shipperslab-landing`), currently one primary route (home) plus an events page.
+- The landing page is a single Next.js App Router project (`shipperslab-landing`), with public routes for home, /casos (plus case pages) and /blog (plus posts).
 - i18n is client-state based: one route serves both locales, a provider swaps `es`/`en` message dictionaries with no `/en` URL segment (see `src/i18n`).
 - The design system lives in `.agents/DESIGN.md` (colors, type, layout, motion) and is the single source of truth for visual decisions; `src/styles/globals.css` implements it.
 - Commits are conventional (`feature(topic): message`), enforced by commitlint via a git hook.
@@ -51,7 +51,6 @@ What a neighboring agency can't truthfully copy: few projects running at a time 
 - The pyme positioning is being validated in discovery talks during October to December 2026. The owner quotes and problem table in the internal positioning doc are hypotheses and must not be used as landing copy until they come up in real talks. The free 30-minute call is not confirmed; do not promise it in public copy.
 - Events are planned, not yet held. Talk about them as what the studio organizes, not as past successes with attendance numbers.
 - No formal company structure yet. Do not reference legal entities, offices or headcount beyond "a small team".
-- The /empecemos onboarding flow sends email through Resend (`src/lib/email`, `src/app/api/onboarding`), behind a honeypot, a minimum fill time, minimum lengths and a server-side email domain check (`src/lib/onboarding/spam.ts`, `src/lib/onboarding/email-domain.ts`).
 
 ## Brand Commitments
 

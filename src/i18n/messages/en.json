@@ -2,63 +2,40 @@
   "common": {
     "opensNewTab": "opens in a new tab",
     "zoomImage": "Zoom image",
-    "closeImage": "Close image"
-  },
-  "site": {
-    "name": "ShippersLab"
+    "closeImage": "Close image",
+    "loading": "Loading",
+    "playVideo": "Play",
+    "pauseVideo": "Pause",
+    "unmuteVideo": "Turn sound on",
+    "muteVideo": "Mute"
   },
   "seo": {
     "home": {
-      "title": "ShippersLab | Custom software for small businesses",
-      "description": "Management systems, integrations, WhatsApp bots and websites for small businesses and shops. Free 30-minute call.",
-      "keywords": [
-        "custom software",
-        "custom software for small business",
-        "custom management system",
-        "inventory system",
-        "appointment booking system",
-        "AI bots for business",
-        "AI agents",
-        "integrations",
-        "web development for shops",
-        "catalog with WhatsApp ordering",
-        "software development"
-      ]
-    },
-    "empecemos": {
-      "title": "Get a custom software quote for your business",
-      "description": "Tell us what eats your time or what you want to organize in your business. We reply with scope and price in writing, after a free 30-minute call."
-    },
-    "eventos": {
-      "title": "Events for builders",
-      "description": "Workshops, build nights, demo nights and hackathons for people who build, starting in Santa Fe. No dates yet: write to eventos@shipperslab.tech."
+      "title": "ShippersLab · Custom software for your business",
+      "description": "Custom management systems, AI agents, automation, websites and products for small and mid-size businesses. Free 30-minute call."
     },
     "notFound": {
-      "title": "Page not found"
+      "title": "Page not found",
+      "description": "The page you are looking for does not exist or has moved. Go back to the ShippersLab home page or browse our work and articles."
     }
   },
   "nav": {
     "services": "Services",
-    "events": "Events",
     "contact": "Let's talk",
+    "call": "Book a call",
     "skip": "Skip to content",
     "casos": "Work",
+    "nosotros": "About",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
-    "menuLabel": "Menu",
-    "language": "Language"
+    "language": "Language",
+    "main": "Main"
   },
   "hero": {
     "title": "Custom software for your business.",
-    "description": "Management systems, websites, AI bots and integrations for small businesses and shops.",
-    "primaryCta": "Message us on WhatsApp",
-    "secondaryCta": "See our work",
-    "whatsappMessage": "Hi, I want to tell you about my business",
-    "imageAlt": "Illustration of a monumental Buenos Aires boulevard with the Obelisk under construction, surrounded by scaffolding and cranes, drawn in orange on a white background"
+    "whatsappMessage": "Hi, I want to tell you about my business"
   },
   "team": {
-    "title": "Who we are",
-    "description": "We are a team of engineers and designers from Argentina, with experience at large companies.",
     "members": {
       "juani": {
         "role": "Co-founder · Engineering and product",
@@ -68,299 +45,58 @@
         "role": "Co-founder · Engineering and design",
         "bio": "He designs the screens and builds the system behind them. A software and AI engineer whose portfolio includes online stores, management dashboards and AI agents."
       }
-    },
-    "employersLine": "Plus a team of engineers who have worked at companies like:",
-    "profileLink": "View profile",
-    "profileLabel": "View {name}'s profile",
-    "coverAlt": "Cover photo of {name}"
-  },
-  "services": {
-    "title": "What we do.",
-    "description": "Systems, websites, bots and integrations so your business sells and answers without friction.",
-    "eventopsPreviewAlt": "Screenshot of the EventOps homepage",
-    "tuturneroPreviewAlt": "Screenshot of the Tuturnero homepage",
-    "items": [
-      {
-        "id": "systems",
-        "title": "Custom management systems",
-        "description": "Leave the spreadsheet and run inventory, orders and bookings in one place. That is how we built {EventOps}, shaped around how each business works.",
-        "includes": ["Inventory and orders", "A dashboard with your numbers"],
-        "audience": "Businesses with stock and orders"
-      },
-      {
-        "id": "presence",
-        "title": "Websites, booking and catalogs",
-        "description": "Help customers find you, book and order without friction. We build your website, a catalog with WhatsApp ordering or online booking like {Tuturnero}, de ShippersLab.",
-        "includes": ["Online booking", "Catalog with WhatsApp orders"],
-        "audience": "Shops and small businesses"
-      },
-      {
-        "id": "bots",
-        "title": "Bots and AI agents",
-        "description": "Answer around the clock without living on your phone. A WhatsApp bot takes orders, books appointments and flags what needs a person.",
-        "includes": ["Automatic orders and bookings", "Handoff to a person"],
-        "audience": "Businesses with lots of questions"
-      },
-      {
-        "id": "integrations",
-        "title": "Integrations with what you already use",
-        "description": "Enter something once and it shows up where it should, with no tool switching. We connect WhatsApp, spreadsheets and invoicing.",
-        "includes": [
-          "WhatsApp and sheets connected",
-          "Invoicing without double entry",
-          "[Tiendanube development](/integraciones/tiendanube)"
-        ],
-        "audience": "Teams juggling several tools"
-      }
-    ],
-    "casesCta": "See projects",
-    "moreCta": "Learn more"
-  },
-  "faq": {
-    "label": "FAQ",
-    "title": "What people ask before writing to us.",
-    "description": "What we get asked the most, in a few lines.",
-    "help": {
-      "title": "Still have a question?",
-      "description": "Write to us and someone from the team will reply.",
-      "cta": "Book a call"
-    },
-    "items": [
-      {
-        "question": "How much does it cost?",
-        "answer": "It depends on what needs solving. After the first call we send you a price in writing, before any work starts."
-      },
-      {
-        "question": "How long does it take?",
-        "answer": "It depends on the scope. The delivery date goes in the written proposal, and in the meantime you see progress every week."
-      },
-      {
-        "question": "What happens to the tools we already use?",
-        "answer": "We start from them. If your spreadsheets, invoicing or WhatsApp work for you, we connect them instead of replacing them."
-      },
-      {
-        "question": "Do we have to replace our whole system?",
-        "answer": "Not necessarily. Often it's enough to fix one part, like inventory, bookings or a single integration. We look at it on the first call."
-      },
-      {
-        "question": "I don't know what I need. Can we still talk?",
-        "answer": "Yes. Tell us what eats up your time or what keeps slipping, and we'll work out together where to start."
-      }
-    ]
+    }
   },
   "cta": {
     "title": "Take the leap.",
-    "description": "Leave the spreadsheets and the messy WhatsApp behind. We build the system your business needs.",
+    "description": "You talk straight to the engineers who build your project. We start with a free 30-minute call.",
     "button": "Let's talk"
   },
   "contact": {
-    "links": {
-      "whatsapp": "WhatsApp"
-    },
     "form": {
       "whatsappMessage": "Hi, I'd like to tell you about a problem in my business."
     }
   },
-  "onboarding": {
-    "title": "Let's start.",
-    "description": "Three steps, under a minute. We'll get back to you to set up a call.",
-    "stepsLabel": "Form steps",
-    "steps": ["You", "Contact", "Your problem"],
-    "fields": {
-      "name": "Name",
-      "namePlaceholder": "Your name",
-      "company": "Business or company (optional)",
-      "companyPlaceholder": "Your business name",
-      "email": "Email",
-      "emailPlaceholder": "you@business.com",
-      "whatsapp": "WhatsApp (optional)",
-      "whatsappPlaceholder": "+1 555 ...",
-      "needs": "What do you need?",
-      "stage": "How do you handle it today?",
-      "message": "Tell us what you want to solve",
-      "messagePlaceholder": "E.g. keep track of inventory and sales, organize bookings, or set up a catalog to sell on WhatsApp."
-    },
-    "needs": {
-      "systems": "Management system",
-      "integrations": "Connect what I already use",
-      "bots": "AI bot or agent",
-      "presence": "Website, booking or catalog",
-      "unsure": "Not sure yet"
-    },
-    "stages": {
-      "idea": "We do it by hand today",
-      "existing": "We have a system and want to improve it"
-    },
-    "actions": {
-      "back": "Back",
-      "next": "Next",
-      "submit": "Send",
-      "sending": "Sending...",
-      "call": "Book a call"
-    },
-    "errors": {
-      "nameRequired": "Tell us your name.",
-      "nameInvalid": "Enter your real name, at least 2 letters.",
-      "emailRequired": "We need an email to reply to you.",
-      "emailInvalid": "Check the email, it looks incomplete. E.g. you@company.com.",
-      "whatsappInvalid": "Check the number. Include the area code, e.g. +1 555 123 4567.",
-      "messageRequired": "Tell us in one line what you're after.",
-      "messageTooShort": "Tell us a bit more, at least 15 characters.",
-      "messageInvalid": "Tell us in your own words what you need to solve."
-    },
-    "error": "Couldn't send it. Try again or email us at hola@shipperslab.tech.",
-    "alternative": "Rather send an email? Write to",
-    "success": {
-      "title": "Done.",
-      "description": "Someone from the team will reach out to set up a call.",
-      "cta": "Back to home"
-    },
-    "confirmation": {
-      "subject": "We got your message | ShippersLab",
-      "greeting": "Hi {name},",
-      "body": "Thanks for reaching out to ShippersLab. We got what you told us about your business and someone from the team will get back to you to set up a call.",
-      "followUp": "If you want to add anything, just reply to this email and it goes to the same team.",
-      "signature": "The ShippersLab team"
-    },
-    "stepCompleted": "Completed",
-    "stepLabel": "{title}, step {step} of {total}",
-    "stepAnnouncement": "Step {step} of {total}: {title}"
-  },
   "footer": {
-    "tagline": "Systems, websites, bots and integrations for small businesses and shops. A small team from Argentina.",
+    "tagline": "We design and build management systems, integrations, bots and websites for small businesses and shops. Engineers and designers from Argentina.",
+    "call": "Book a call",
     "legal": "Made in Argentina.",
     "servicesTitle": "Services",
     "exploreTitle": "Explore",
-    "links": {
-      "sistemas-de-gestion": "Management systems",
-      "pedidos": "Order management system",
-      "webs-y-catalogos": "Websites and catalogs",
-      "bots-con-ia": "AI bots",
-      "integraciones": "Integrations",
-      "tiendanube": "Tiendanube development",
-      "casos": "Work",
-      "eventos": "Events",
-      "empecemos": "Get started",
-      "como-trabajamos": "How we work",
-      "blog": "Blog"
-    }
-  },
-  "events": {
-    "title": "Events for the whole community",
-    "description": "Networking, project demos, talks and hackathons, open to everyone. Starting in Santa Fe.",
-    "formats": [
-      {
-        "title": "Workshops",
-        "description": "Hands-on sessions where we build something step by step, led by local people who have done it."
-      },
-      {
-        "title": "Build nights",
-        "description": "One evening, shared tables, everyone on their own thing. Show up with something half-done and leave with it closer to shipping."
-      },
-      {
-        "title": "Demo nights",
-        "description": "Evenings to show what you are building, your side projects, and get feedback from people who build too."
-      },
-      {
-        "title": "Hackathons",
-        "description": "A weekend to form teams, build something from scratch and show it on Sunday."
-      },
-      {
-        "title": "Coffee and networking",
-        "description": "Time to chat with people who build things, no agenda and no tie."
-      }
-    ],
-    "formatsTitle": "What we'd like to run.",
-    "formatsDescription": "There are no dates yet. These are the event ideas we want to organize.",
-    "formatSoon": "Coming soon",
-    "sponsorTitle": "We're looking for partners",
-    "sponsorDescription": "We want to run these events with companies and people who want to get involved. You don't need to be a big brand. Here are a few ways to help, and if you think of another one, it counts too.",
-    "sponsorWays": [
-      {
-        "title": "Venues",
-        "description": "An office, a coworking space or any place to get together. If someone is traveling, a place to stay helps too."
-      },
-      {
-        "title": "Sponsors",
-        "description": "Credits, tools or prizes for the projects and the people taking part."
-      },
-      {
-        "title": "Help organizing",
-        "description": "Promotion, logistics or time to help each event go well."
-      },
-      {
-        "title": "Food and coffee",
-        "description": "Coffee, food, merch or anything you'd like to offer at the event."
-      }
-    ],
-    "cta": "Send a message",
-    "gallery": {
-      "title": "How it'll look.",
-      "description": "A first look at the identity we'll bring to the events.",
-      "items": [
-        {
-          "image": "/mockups/coffee.webp",
-          "imageAlt": "Coffee cup with the ShippersLab identity",
-          "caption": "Coffee",
-          "label": "Mockup"
-        },
-        {
-          "image": "/mockups/totebag.webp",
-          "imageAlt": "Tote bag with the ShippersLab identity",
-          "caption": "Tote bag",
-          "label": "Mockup"
-        },
-        {
-          "image": "/mockups/sticker.webp",
-          "imageAlt": "Stickers with the ShippersLab identity",
-          "caption": "Stickers",
-          "label": "Mockup"
-        },
-        {
-          "image": "/mockups/poster.webp",
-          "imageAlt": "ShippersLab poster on the street",
-          "caption": "Poster",
-          "label": "Mockup"
-        }
-      ]
-    }
+    "contactTitle": "Contact",
+    "message": "Send us a message"
   },
   "notFound": {
     "title": "404",
-    "description": "This page doesn't exist. Maybe it shipped and you missed it.",
+    "description": "This page doesn't exist or has moved. Head back to the home page to keep going.",
     "cta": "Back to home"
   },
   "casos": {
-    "metaTitle": "Software case studies: Tuturnero, EventOps and Estacionar",
-    "metaDescription": "ShippersLab case studies: Tuturnero, de ShippersLab, online booking for courts and independent professionals; EventOps, our management system in production for event companies; and Estacionar, the branding of a parking marketplace.",
-    "title": "Latest projects.",
-    "description": "A selection of what we have built and have in production.",
+    "metaTitle": "Software case studies: products we built",
+    "metaDescription": "Our own products: Tuturnero, an online booking page; EventOps, management for event companies; and Estacionar, not published yet.",
+    "title": "What we work on.",
+    "description": "Our own products and companies we help grow with software, AI and design.",
     "soon": {
       "title": "Your case goes here.",
       "description": "We're adding the projects we build with our clients. The next one could be yours."
     },
     "eventops": {
-      "category": "Management systems · Event companies",
       "heroAlt": "Screenshot of the EventOps home page",
       "title": "EventOps",
-      "summary": "Calendar, staff and finances for your events company.",
-      "tags": ["Event management", "B2B"],
-      "metaTitle": "EventOps: event company management system",
-      "metaDescription": "EventOps brings the calendar, clients, staff and finances of an event company into a single system. A ShippersLab own product, in production.",
+      "metaTitle": "EventOps",
+      "metaDescription": "EventOps brings the calendar, clients, staff and finances of your event company into one system. A ShippersLab own product, in production.",
       "visitLabel": "Try EventOps",
       "galleryTitle": "Gallery",
       "galleryAlts": [
-        "EventOps home page",
-        "EventOps calendar",
-        "EventOps events list",
-        "EventOps clients list",
-        "EventOps staff list",
-        "EventOps finances dashboard"
+        "EventOps home page with the system's monthly calendar",
+        "EventOps calendar showing a wedding's stages: site visit, setup, event day and teardown",
+        "EventOps staff view: who works each stage, their pay and payment status, with a double-booking warning",
+        "EventOps finances: deposit and installments, paid and pending, next to the event quote",
+        "Quote, pro forma invoice and receipt PDFs generated by EventOps with the company's logo",
+        "EventOps security: daily backups, per-page permissions and a change history"
       ],
-      "eyebrow": "Own product",
-      "lead": "The calendar, clients, staff and finances of your events company in one place. It is a ShippersLab own product, in production and used every day by events companies.",
+      "lead": "The management system for event companies: calendar, clients, staff and finances in one place.",
       "backLabel": "All projects",
-      "factsLabel": "Project details",
       "facts": [
         {
           "label": "Project",
@@ -381,72 +117,72 @@
       ],
       "sections": [
         {
-          "title": "Why we built it.",
+          "title": "Why we built it",
           "body": [
-            "Events companies coordinate dates, staff and payments with spreadsheets and messages. We saw that does not scale and built a system around the way they work.",
-            "We offer it as our own product, so any events company can get organized without commissioning custom software."
+            "An events company runs on coordination: dates, setups, staff, deposits and installments. Most handle it with spreadsheets and WhatsApp groups, and that holds up until peak season.",
+            "We built it for owners and operations leads who need to know what is happening this week, who works each date and how much is still owed, without asking anyone."
           ]
         },
         {
-          "title": "The problem.",
+          "title": "The problem",
           "body": [
-            "An events company juggles dates, crews, clients and payments at once. With everything spread across spreadsheets and messages, two events overlap, staff is missing and nobody knows how much came in and how much is still owed.",
-            "If you still run it on spreadsheets, read [how to organize an events company](/blog/como-organizar-una-empresa-de-eventos)."
+            "With operations spread across spreadsheets and messages, mistakes show up at the worst moment: two events on the same date, a setup with no crew or an installment nobody collected. Every detail gets copied by hand and nobody sees the whole month.",
+            "If you still run it on spreadsheets, start with [how to choose between Excel and a system](/articulos/excel-o-sistema-de-gestion)."
           ]
         },
         {
-          "title": "What we built.",
+          "title": "What we built",
           "body": [
-            "EventOps puts the whole operation in one system. Each event has its client, its team and its money, and the calendar shows at a glance what to do and when.",
-            "The whole team always sees the same information, with nothing to copy from one spreadsheet to another."
+            "A system where each event holds its client, its dates, its crew and its money. You enter the event once, with the site visit, setup, sound check and teardown, and the calendar shows at a glance what needs doing and when.",
+            "Quotes go out as a PDF with your logo, staff gets assigned while you see who is free, and payments are recorded in pesos or dollars, with deposit, installments and expenses. To start without an account, there is a [free quote template](https://eventops.digital/plantilla-presupuesto-eventos) and a guide to [staff payment and assignment](https://eventops.digital/gestion-de-personal)."
           ]
         },
         {
-          "title": "How we built it.",
+          "title": "How we built it",
           "body": [
-            "We designed and developed it ourselves, from the interface to the full system. Each company signs in with its own users, invited by email, and sees only its own data.",
-            "We talk to the people using it often and every improvement comes from what they need day to day."
+            "Product, design and engineering in one team, from the first screen to the full system. We built it multi-tenant: each company signs in with its own users, invited by email, and sees only its own data.",
+            "We talk to the people using it often. Every improvement comes from what they need day to day, and it ships without waiting for a big release."
           ]
         },
         {
-          "title": "How it works.",
+          "title": "What your company gets",
           "body": [
-            "You create an event once, with its client and dates: site visit, setup, sound check and teardown. Then you build the quote, which goes out as a PDF with your logo, and assign staff while seeing who is free. There is a [free quote template](https://eventops.digital/plantilla-presupuesto-eventos) and a guide to [staff payment and assignment](https://eventops.digital/gestion-de-personal).",
-            "To get paid, you record the deposit and installments in pesos or dollars, along with expenses. The monthly summary shows what came in and what is still owed, and everything exports to CSV."
+            "The whole team looks at the same information. Double-booked dates and hand-copied spreadsheets go away, and the monthly summary shows what came in and what is still owed.",
+            "If you need the numbers somewhere else, everything exports to CSV."
           ]
         },
         {
-          "title": "Where it stands.",
-          "body": ["EventOps is in production and events companies use it."]
+          "title": "Where it stands",
+          "body": [
+            "EventOps is in production and events companies use it. We keep improving it with them, week by week."
+          ]
         }
       ],
       "productTitle": "Get your events company in order.",
       "productDescription": "Calendar, clients, staff and finances in one system. Try it on your next event.",
-      "productCta": "Try EventOps"
+      "productCta": "Try EventOps",
+      "videoLabel": "EventOps in use: calendar, events, staff and finances"
     },
     "tuturnero": {
-      "category": "Online booking · Courts and professionals",
       "heroAlt": "Screenshot of the Tuturnero home page",
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
-      "summary": "Online booking for courts and professionals, from ShippersLab.",
-      "tags": ["Online booking", "Courts"],
-      "metaTitle": "Tuturnero, de ShippersLab: online booking",
-      "metaDescription": "Tuturnero, de ShippersLab is online booking for court complexes and independent professionals in Argentina. Clients book at tuturnero.app with no account.",
+      "metaTitle": "Tuturnero",
+      "metaDescription": "Tuturnero is our online booking page for courts and professionals in Argentina. Clients book with a link or a QR code, with no account and no commission.",
       "visitLabel": "Try Tuturnero",
       "galleryTitle": "Gallery",
       "galleryAlts": [
-        "Tuturnero home page",
-        "Three steps to create a Tuturnero page",
-        "Opening hours in Tuturnero",
-        "Booking requests in Tuturnero",
-        "A court booking page in Tuturnero",
-        "Booking page features in Tuturnero"
+        "Tuturnero home page with a preview of a booking page",
+        "The three steps to set up a Tuturnero page: sign in with Google, set your hours and share your link",
+        "Booking an appointment over WhatsApp with Tuturnero",
+        "Setting opening hours for each day in Tuturnero",
+        "Today's pending and confirmed booking requests in Tuturnero",
+        "Booking page for a photo studio, one of Tuturnero's per-industry layouts",
+        "Tuturnero plans: free Inicial, Negocio, Pro and Cadena",
+        "ShippersLab's booking page on Tuturnero with the calendar and a day's open time slots"
       ],
-      "eyebrow": "Own product",
-      "lead": "Tuturnero, de ShippersLab, is an online booking system for sports complexes with courts and for independent professionals in Argentina. You set up the page, share the link, and clients book an open time without creating an account.",
+      "lead": "The booking page for sports courts and professionals. Clients book with a link or a QR code, with no account and no commission.",
       "backLabel": "All projects",
-      "factsLabel": "Project details",
       "facts": [
         {
           "label": "Project",
@@ -467,44 +203,37 @@
       ],
       "sections": [
         {
-          "title": "Why we built it.",
+          "title": "Why we built it",
           "body": [
-            "A sports complex and a professional who works by appointment usually book over messages. Booking a five-a-side or padel court, or a slot with a physical therapist, should not take a conversation.",
-            "We built it at ShippersLab so the business has a booking page without commissioning a one-off build. If you need a website or a booking flow made for your business, see [websites, booking and catalogs](/webs-y-catalogos)."
+            "Sports complexes and professionals who work by appointment usually book over WhatsApp. Every booking is a conversation: what is free, what time, can you confirm.",
+            "We wanted booking a padel court or a physical therapy slot to take a minute, without waiting on someone to reply."
           ]
         },
         {
-          "title": "The problem.",
+          "title": "The problem",
           "body": [
-            "Every appointment is an exchange: the client asks what is free, someone checks the schedule, replies, confirms and writes it down. If two people ask for the same time, one of them loses the slot.",
-            "At a complex with several courts the clash shows up faster. When the schedule lives in a chat, two bookings can land on the same court. The business loses time. The client waits on a reply."
+            "When the schedule lives in a chat, the business loses hours replying and the client waits. If two people ask for the same time, one of them loses the slot.",
+            "At a complex with several courts it gets worse: two bookings can land on the same court at the same time."
           ]
         },
         {
-          "title": "What we built.",
+          "title": "What we built",
           "body": [
-            "Tuturnero gives each business a page with its brand, its hours and a short link with a QR code. The client picks an open time, leaves a name and books, without creating an account. As soon as they request it, that time is no longer available, and the business accepts or declines the request.",
-            "On a courts page, the same link can list five-a-side, seven-a-side and padel, with 60 or 90 minute slots. A court can be closed for a tournament, and the page shows only what is free. Google Calendar connects so bookings do not overlap. A remote appointment includes a Meet link once it is confirmed. The public page lives at [tuturnero.app](https://tuturnero.app)."
+            "A booking page with the business's brand, its hours and a short link with a QR code. The client picks an open time, leaves a name and books without creating an account. That time is blocked right away, and the business accepts or declines the request.",
+            "For courts, the same page lists five-a-side, seven-a-side and padel, with 60 or 90 minute slots, and a court can be closed for a tournament. See how it looks at [tuturnero.app](https://tuturnero.app)."
           ]
         },
         {
-          "title": "How we built it.",
+          "title": "How we built it",
           "body": [
-            "We designed and built it at ShippersLab, from the interface to the system. If you know how to use WhatsApp, you know how to use Tuturnero: you sign in with Google, set the days and hours, and the page is ready to share.",
-            "Each business sets its week, a different schedule per day, holidays and time off. The system blocks double bookings on its own. What we add comes from the people already using it."
+            "Product, design and engineering in house, with one rule: if you can use WhatsApp, you can use Tuturnero. You sign in with Google, set your days and hours, and the page is ready to share.",
+            "Under the hood, the system blocks double bookings on its own, handles a different schedule per day, holidays and time off, and connects to Google Calendar. For remote appointments, the confirmation includes a Meet link."
           ]
         },
         {
-          "title": "How it works.",
+          "title": "What the business gets",
           "body": [
-            "You create the account, upload a banner and a photo, and set the days and hours you are open. Then you share the link on Instagram, over WhatsApp or with the QR code at the counter.",
-            "If someone books by phone, you can add that appointment by hand. On a court page, the client picks the court and the duration before the time."
-          ]
-        },
-        {
-          "title": "Where it stands.",
-          "body": [
-            "Tuturnero is in production. Businesses already use it every day, and we keep improving it with them.",
+            "Less time answering messages and a schedule that fills itself. The link goes in the Instagram bio, on WhatsApp or on a QR code at the counter, and bookings that come in by phone go into the same schedule by hand.",
             "Bookings pay no commission."
           ]
         }
@@ -514,36 +243,12 @@
       "productCta": "Create my page"
     },
     "estacionar": {
-      "factsLabel": "Project facts",
-      "facts": [
-        {
-          "label": "Project",
-          "value": "Own product"
-        },
-        {
-          "label": "Status",
-          "value": "In development"
-        },
-        {
-          "label": "Service",
-          "value": "Brand, web app and landing page"
-        },
-        {
-          "label": "Type",
-          "value": "Marketplace"
-        }
-      ],
       "heroAlt": "Estacionar logo, a map pin spiral, on a yellow background",
       "title": "Estacionar",
-      "category": "Branding · Parking marketplace",
-      "summary": "The identity of a marketplace to rent and find parking spaces.",
-      "tags": ["Marketplace", "Branding"],
-      "metaTitle": "Estacionar: the parking space marketplace",
-      "metaDescription": "Estacionar connects people with an unused garage to drivers looking for parking. A ShippersLab own product: brand, app and landing page. Not published yet.",
-      "eyebrow": "Own product",
-      "lead": "A marketplace to rent out the garage you do not use or find parking in any city, even on vacation. Our idea, designed and built by us.",
+      "metaTitle": "Estacionar",
+      "metaDescription": "A parking marketplace we came up with and designed: brand, web app and landing page. A ShippersLab own product, not published yet.",
+      "lead": "A marketplace to rent out the garage you don't use or find parking in any city. The idea, the brand, the web app and the landing page are ours.",
       "backLabel": "All work",
-      "status": "In development. Not published yet.",
       "images": [
         {
           "alt": "Estacionar logo on a yellow background"
@@ -557,1117 +262,322 @@
       ],
       "sections": [
         {
-          "title": "Why we built it.",
+          "title": "The idea",
           "body": [
-            "There are empty garages and people circling without finding a place to park. Both sides exist in the same city and almost never meet.",
-            "The idea was ours: something like Airbnb for parking. We took it on as our own product and took it seriously."
+            "Something like Airbnb for parking. Every city has garages and spaces that sit empty all day, and drivers circling the block looking for somewhere to leave the car.",
+            "Estacionar brings both sides into one place."
           ]
         },
         {
-          "title": "The problem.",
+          "title": "The problem",
           "body": [
-            "Anyone with an unused garage or space has no simple place to rent it out. Anyone driving does not know where there is room and loses time looking.",
-            "And on vacation in another city, figuring out where to leave the car becomes one more problem."
+            "Anyone with an unused garage has no simple place to offer it. Anyone driving does not know where there is room until they get there.",
+            "And on vacation, in a city you do not know, figuring out where to leave the car is one more thing to worry about."
           ]
         },
         {
-          "title": "What we built.",
+          "title": "What we built",
           "body": [
-            "A marketplace with three sides on one platform. Drivers search for parking by city and book the spot. Garage owners list a space they do not use and rent it out.",
-            "Commercial parking lots could join too: our plan was to talk to parking lots in different cities so they could load their profile and prices."
+            "A marketplace with two kinds of spaces: private garages and commercial parking lots. Drivers search by city and book their spot, including for a trip. Owners list the space they do not use and rent it out.",
+            "To grow supply, the plan was to talk to parking lots in different cities so they could load their profile and prices."
           ]
         },
         {
-          "title": "How we built it.",
+          "title": "The brand",
           "body": [
-            "We did it end to end ourselves: the brand, the social media, a web app and a landing page.",
-            "We thought of the colors in terms of traffic: road signs, roads and garages. That is why we chose yellow and black, a palette you can see from far away. The logo is a P for parking combined with a map pin."
+            "We built it on the language of traffic: road signs, roads and garages. Hence the yellow and black, a palette you can read from far away and that any driver already links to the street.",
+            "The logo combines a P for parking with a map pin, so the mark says what it is and where it is."
           ]
         },
         {
-          "title": "Where it stands.",
+          "title": "How we built it",
           "body": [
-            "Estacionar is not published yet. The brand is defined, the social media is set up, and the web app and the landing page are built.",
-            "We keep thinking of it as our own product."
+            "We took it end to end ourselves: the brand identity, the social media, a web app and a landing page. It is the same path we take with a client, from the idea to something you can show and use."
+          ]
+        },
+        {
+          "title": "Where it stands",
+          "body": [
+            "Estacionar is not published yet. The brand is defined, the social media is set up, and the web app and the landing page are built."
           ]
         }
       ]
     },
     "ctaTitle": "Let's build something together.",
     "ctaDescription": "We design and build products like this end to end. Tell us what you want to get organized and we reply with scope and price in writing.",
-    "ctaButton": "Tell us your problem",
-    "ctaMore": "See more projects"
-  },
-  "servicePages": {
-    "relatedTitle": "Other services.",
-    "sistemas-de-gestion": {
-      "navLabel": "Management systems",
-      "metaTitle": "Custom management systems for small businesses",
-      "metaDescription": "Inventory, orders, sales or bookings in one system built around how your business works. Scope and price in writing before we start.",
-      "h1": "Custom management systems.",
-      "lead": "Inventory, orders, sales or bookings in one place, built around how your business works. Stop fighting spreadsheets that can't keep up.",
-      "covers": {
-        "title": "What we solve.",
-        "body": "A system shaped around your operation: inventory control, orders, sales, bookings or whatever slips between chats and spreadsheets today. We build it around how your team already works. If you are asking for a quote, read [What a custom management system costs a small business](/blog/cuanto-cuesta-un-sistema-de-gestion-a-medida).",
-        "items": [
-          {
-            "id": "stock",
-            "label": "Inventory"
-          },
-          {
-            "id": "orders",
-            "label": "Orders",
-            "href": "/sistemas-de-gestion/pedidos"
-          },
-          {
-            "id": "cash",
-            "label": "Sales"
-          },
-          {
-            "id": "appointments",
-            "label": "Bookings"
-          }
-        ]
-      },
-      "example": {
-        "title": "A real example: EventOps.",
-        "body": "We built EventOps, our own product now in production, for event companies. Each event is entered once, and the calendar, quote, deposits and installments, expenses and crew for each date all come from it.",
-        "link": {
-          "label": "See how we built EventOps",
-          "href": "/casos/eventops"
-        },
-        "tabs": ["Calendar", "Quotes", "Crew"],
-        "alt": "EventOps calendar showing each event's site visit, setup and sound check"
-      },
-      "audience": {
-        "title": "Who it's for.",
-        "intro": "For small businesses with stock, orders or bookings run on Excel, WhatsApp or an old system. If you're losing time entering the same data twice, we start there.",
-        "items": [
-          {
-            "id": "distributor",
-            "title": "Distributors and wholesalers",
-            "body": "Orders come in over WhatsApp and inventory lives in a spreadsheet.",
-            "href": "/sistemas-de-gestion/pedidos"
-          },
-          {
-            "id": "appointments",
-            "title": "Appointment-based businesses",
-            "body": "The schedule lives in a notebook or on one person's phone."
-          },
-          {
-            "id": "events",
-            "title": "Event companies",
-            "body": "Dates, crew and payments spread across chats and spreadsheets."
-          }
-        ]
-      },
-      "examples": {
-        "title": "What it looks like in different businesses.",
-        "items": [
-          {
-            "title": "Distributor or wholesaler",
-            "body": "Orders come in over WhatsApp, inventory lives in an Excel file and nobody's quite sure what's in the warehouse. An inventory and sales system can update stock when an order is confirmed and show you what to restock before you run out."
-          },
-          {
-            "title": "Appointment-based business",
-            "body": "In a clinic, a repair shop or a beauty salon, the schedule often lives in a notebook or on one person's phone. A booking system brings together the team's calendar, each client's history and the day's payments."
-          },
-          {
-            "title": "Event company",
-            "body": "Dates, crew and payments spread across chats and spreadsheets. That's what EventOps solves: a calendar with site visits, setup and teardown, clients with their history, crew assigned per date and each month's results."
-          }
-        ],
-        "tabsLabel": "Examples by business type"
-      },
-      "process": {
-        "title": "How we work and how we quote.",
-        "steps": [
-          {
-            "title": "A 30-minute call",
-            "body": "What gets entered, who enters it and where things get stuck. That tells us where to start."
-          },
-          {
-            "title": "A scope document",
-            "body": "What's in, what's out, what it costs and when it'll be ready. All clear before we start."
-          },
-          {
-            "title": "Partial deliveries every week",
-            "body": "If the system is large, we split it up and start with what hurts most, like inventory or orders. Every week you see a working piece and try it with your team."
-          },
-          {
-            "title": "Rollout",
-            "body": "We roll it out with your team and adjust it based on real use."
-          }
-        ],
-        "pricing": {
-          "label": "Price and timeline",
-          "body": "They depend on how many parts the system has and what it needs to connect to. If you already pay for hosting or other services, we use them. If not, we handle them and charge their cost plus a management fee."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Warranty",
-          "body": "If a bug turns up on our side, we fix it under warranty."
-        },
-        {
-          "label": "Maintenance",
-          "body": "Optional, for changes and improvements after launch. Without it, the project costs less."
-        },
-        {
-          "label": "Your data",
-          "body": "It's confidential and we only use it for your project."
-        }
-      ],
-      "faq": {
-        "title": "Questions about management systems.",
-        "items": [
-          {
-            "question": "Should I get a custom system or an off-the-shelf one?",
-            "answer": "If an off-the-shelf system fits how you work, it may be enough. A custom system makes sense when your operation has its own steps that packaged software doesn't cover, or when you end up using three programs and a spreadsheet to fill the gaps. In the first conversation we tell you what we think fits your case."
-          },
-          {
-            "question": "I run everything on Excel today. What happens to that data?",
-            "answer": "We start from there. We move your product, client or order spreadsheets into the new system, and that's planned in the proposal. If a spreadsheet still works for you, we can keep it connected."
-          },
-          {
-            "question": "Will my team be able to use it?",
-            "answer": "We build it around how your team works, and they test it every week while it's being built. If you want, we add a training session so everyone can use it from day one."
-          },
-          {
-            "question": "Who owns the system, and what happens to my data?",
-            "answer": "Your data is confidential and we only use it for your project. Who owns the code depends on whether it's a custom build or one of our products like EventOps. We put it in writing in the proposal before we start."
-          }
-        ]
-      },
-      "ctaTitle": "Has your operation outgrown a spreadsheet?",
-      "ctaDescription": "Tell us how you work today. We start with a free 30-minute call, then send scope and price in writing before we begin.",
-      "ctaButton": "Tell us your problem"
-    },
-    "webs-y-catalogos": {
-      "navLabel": "Websites and catalogs",
-      "metaTitle": "Websites, booking and catalogs for shops",
-      "metaDescription": "A website for your shop, online booking or a catalog with WhatsApp ordering. Customers find you and get in touch with you. Ask for a quote today.",
-      "h1": "Websites, booking and catalogs.",
-      "lead": "A clear website for your business, online booking or a catalog with WhatsApp ordering. Customers find you, see what you offer and get in touch.",
-      "covers": {
-        "title": "What we solve.",
-        "body": "Concrete digital presence: a landing that explains what you do, online booking so people schedule themselves, or a catalog with WhatsApp ordering. For bookings, we built one like [Tuturnero, de ShippersLab](/casos/tuturnero). No platforms that take your margin, no templates that do not look like your business. If you are not sure you need a website yet, read [Does your business need a website?](/blog/como-saber-si-tu-negocio-necesita-pagina-web).",
-        "items": [
-          {
-            "id": "web",
-            "label": "Website"
-          },
-          {
-            "id": "appointments",
-            "label": "Booking"
-          },
-          {
-            "id": "catalog",
-            "label": "Catalog"
-          },
-          {
-            "id": "whatsapp",
-            "label": "WhatsApp orders"
-          }
-        ]
-      },
-      "audience": {
-        "title": "Who it is for.",
-        "intro": "For shops and small businesses that need customers to find them online, book a slot or order on WhatsApp without jumping through hoops.",
-        "items": [
-          {
-            "id": "store",
-            "title": "Shops with products",
-            "body": "They want to show their catalog and get the order ready-made on WhatsApp."
-          },
-          {
-            "id": "appointments",
-            "title": "Appointment-based businesses",
-            "body": "Hair salons, clinics or repair shops that book by message."
-          },
-          {
-            "id": "services",
-            "title": "Service businesses",
-            "body": "People get a recommendation, search on Google and find nothing."
-          }
-        ]
-      },
-      "examples": {
-        "title": "What we can build for each business.",
-        "items": [
-          {
-            "title": "Shop with products",
-            "body": "An online catalog with photos, prices and a button to order on WhatsApp. The order reaches you ready, with items and quantities, and you close the sale in the chat the way you already do."
-          },
-          {
-            "title": "Appointment-based business",
-            "body": "For a hair salon, a clinic or a repair shop, an online booking page lets clients see open slots and book on their own, any time. You see the day's schedule without coordinating by message."
-          },
-          {
-            "title": "Service business",
-            "body": "A website that explains what you do, shows your work and has a form or WhatsApp button to request a quote. It is what people find when they search for you on Google after someone recommended you."
-          }
-        ],
-        "tabsLabel": "Examples by business type"
-      },
-      "process": {
-        "title": "How we work and what it costs.",
-        "steps": [
-          {
-            "title": "A 30-minute call",
-            "body": "We look at what you want people to do when they land: message you, book or order. From there we define which pages you need."
-          },
-          {
-            "title": "A scope document",
-            "body": "Which pages and features are in, what it costs and when it will be ready. All clear before we start."
-          },
-          {
-            "title": "Partial deliveries every week",
-            "body": "Every week you see another part of the site built. If you need help with the copy, we write it with you; photos work best when they are yours, and if you have none, they can be generated with AI."
-          },
-          {
-            "title": "Rollout",
-            "body": "We publish it on your domain with the basics Google needs: a title and description on every page and fast loading on mobile."
-          }
-        ],
-        "pricing": {
-          "label": "Price and timeline",
-          "body": "They depend on how many pages and features it needs. If you already have a domain and hosting, we use them. If not, we handle them and charge their cost plus a management fee."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Warranty",
-          "body": "If a bug turns up on our side, we fix it under warranty."
-        },
-        {
-          "label": "Maintenance",
-          "body": "Optional, for changes and improvements after launch. Without it, the project costs less."
-        },
-        {
-          "label": "Your data",
-          "body": "It's confidential and we only use it for your project."
-        }
-      ],
-      "faq": {
-        "title": "Questions about websites, booking pages and catalogs.",
-        "items": [
-          {
-            "question": "Can I update prices and products myself?",
-            "answer": "We can add a dashboard so you can edit prices, photos and products without depending on anyone. We define it in the proposal based on how often your catalog changes."
-          },
-          {
-            "question": "How is this different from opening a store on an e-commerce platform?",
-            "answer": "E-commerce platforms make sense if you want checkout with a cart and automated shipping. If your customers already buy from you on WhatsApp, a catalog with WhatsApp ordering is usually simpler: they pick, message you with the order ready, and you keep selling the way you always have. We help you figure out which one fits."
-          },
-          {
-            "question": "Can the booking page send reminders?",
-            "answer": "It can be included. Reminders, cancellations and rescheduling are defined in the proposal based on what your business needs."
-          },
-          {
-            "question": "Will the site show up on Google?",
-            "answer": "We build it so Google can read it properly: every page with its own title, description and content, and fast on mobile. Ranking high takes time and depends on how many people search for what you offer. We do not promise rankings."
-          },
-          {
-            "question": "I already have an old website. Do you rebuild it or fix it?",
-            "answer": "It depends on how it was built. We take a look, and if improving it makes more sense than starting over, we say so in the proposal."
-          }
-        ]
-      },
-      "ctaTitle": "Can customers not find you online?",
-      "ctaDescription": "Tell us what you want to show or sell. We reply with scope and price in writing.",
-      "ctaButton": "Tell us your problem"
-    },
-    "bots-con-ia": {
-      "navLabel": "AI bots",
-      "metaTitle": "WhatsApp bots and AI agents for businesses",
-      "metaDescription": "A bot or agent that answers 24/7 on WhatsApp or your site: it takes orders, books appointments and answers questions. When a person is needed, it hands over.",
-      "h1": "AI bots and agents.",
-      "lead": "A bot or agent that answers around the clock on WhatsApp, your website or wherever your customers are. It takes orders, books appointments or answers questions. When something needs a person, it hands it to you.",
-      "covers": {
-        "title": "What we solve.",
-        "body": "The repeated questions that eat your day: hours, prices, stock, open slots. The bot answers what it can and escalates what it cannot. AI where it pays off, not for show.",
-        "items": [
-          {
-            "id": "questions",
-            "label": "Questions"
-          },
-          {
-            "id": "orders",
-            "label": "Orders"
-          },
-          {
-            "id": "appointments",
-            "label": "Bookings"
-          },
-          {
-            "id": "handoff",
-            "label": "Handoff"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": "Where it lives.",
-          "body": "On WhatsApp, on your site or on the channel where people already write to you. It connects to what you already use: your calendar, catalog or spreadsheet. You do not need to replace everything to start."
-        }
-      ],
-      "audience": {
-        "title": "Who it is for.",
-        "intro": "For businesses that get a lot of questions and cannot reply on time. If your team spends hours on the same answers every day, a well-built bot takes that load off.",
-        "items": [
-          {
-            "id": "store",
-            "title": "Shops that sell on WhatsApp",
-            "body": "The same stock, price and shipping questions, all day long."
-          },
-          {
-            "id": "appointments",
-            "title": "Appointment-based businesses",
-            "body": "Coordinating every booking by message eats the team's hours."
-          },
-          {
-            "id": "events",
-            "title": "Event companies",
-            "body": "Date and quote inquiries that arrive after hours."
-          }
-        ]
-      },
-      "examples": {
-        "title": "What a bot can do for your business.",
-        "items": [
-          {
-            "title": "Shop that sells on WhatsApp",
-            "body": "People ask all day whether something is in stock, how much it costs and whether you ship. A bot can answer with your catalog and prices, take the order and pass it to you to close payment or arrange delivery."
-          },
-          {
-            "title": "Appointment-based business",
-            "body": "The bot shows open slots, books the appointment and confirms it on WhatsApp. If someone asks for something unusual, it lets you know so you can reply yourself."
-          },
-          {
-            "title": "Event company",
-            "body": "Inquiries about dates and quotes arrive after hours. The bot collects the basics, like date, venue, guest count and service, and leaves the inquiry ready for you to quote."
-          }
-        ],
-        "tabsLabel": "Examples by business type"
-      },
-      "process": {
-        "title": "How we build it and how we quote.",
-        "steps": [
-          {
-            "title": "A 30-minute call",
-            "body": "We look at the messages you get today: which ones repeat, which ones a bot could answer and which ones still need a person."
-          },
-          {
-            "title": "A scope document",
-            "body": "What the bot does, where it gets its information and when it hands off to you. Price and timeline in writing before we start."
-          },
-          {
-            "title": "Partial deliveries every week",
-            "body": "Every week you test the bot with your team and we adjust the answers. It only talks to customers once you approve it."
-          },
-          {
-            "title": "Rollout",
-            "body": "We connect it to your WhatsApp or your site and review real conversations to fix whatever needs fixing."
-          }
-        ],
-        "pricing": {
-          "label": "Price and timeline",
-          "body": "They depend on scope. A bot runs on external services, like the WhatsApp API and an AI model. If you already have those accounts, we use them. If not, we handle them and charge their cost plus a management fee, which depends on how many messages the bot handles."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Warranty",
-          "body": "If a bug turns up on our side, we fix it under warranty."
-        },
-        {
-          "label": "Maintenance",
-          "body": "Optional, for changes and improvements after launch. Without it, the project costs less."
-        },
-        {
-          "label": "Your data",
-          "body": "It's confidential and we only use it for your project."
-        }
-      ],
-      "faq": {
-        "title": "Questions about bots and AI agents.",
-        "items": [
-          {
-            "question": "Does it work with my current WhatsApp number?",
-            "answer": "It depends on how you use that number today. We assess each case and walk you through the options before we start."
-          },
-          {
-            "question": "What if the bot says something wrong?",
-            "answer": "The bot answers with the information we give it: your prices, your hours, your catalog. If it does not know something, it says so and hands the conversation to you. You test it before your customers ever see it."
-          },
-          {
-            "question": "What is the difference between a bot and an AI agent?",
-            "answer": "A bot follows a set path, with menus, options and fixed answers. An AI agent understands what the customer writes in their own words and can take actions, like checking your stock or booking an appointment. We use AI where it helps resolve the request, and a simple bot when that is enough."
-          },
-          {
-            "question": "Can I see the conversations and reply myself?",
-            "answer": "It can be added depending on the project, for example an inbox to review what the bot said or a direct handoff to your WhatsApp. We define it in the proposal."
-          },
-          {
-            "question": "Does it replace my support team?",
-            "answer": "It takes care of the repetitive questions so your team can focus on what needs a person: a complaint, a large sale, a special case."
-          }
-        ]
-      },
-      "ctaTitle": "Do the same questions land all day?",
-      "ctaDescription": "Tell us which questions eat your time. We reply with scope and price in writing.",
-      "ctaButton": "Tell us your problem"
-    },
-    "integraciones": {
-      "navLabel": "Integrations",
-      "metaTitle": "Tiendanube, Mercado Pago and ARCA integrations",
-      "metaDescription": "Custom integrations with Mercado Pago, Tiendanube, ARCA invoicing, AI WhatsApp bots and Google Sheets. Enter data once. Scope in writing.",
-      "h1": "Custom integrations with your current tools.",
-      "lead": "We connect Mercado Pago, Tiendanube, ARCA invoicing, WhatsApp and your spreadsheets to each other. Enter something once and it shows up where it should, without tearing down what already works.",
-      "covers": {
-        "title": "What we solve.",
-        "body": "Data that moves by hand from one place to another: an order that comes in on WhatsApp and gets typed into a spreadsheet, a sale you collect in one place and invoice in another. We connect those pieces so the data is entered once and nobody has to copy it. If you sell online, we also do [Tiendanube development](/integraciones/tiendanube): migration from WooCommerce, wholesale prices and connected stock.",
-        "items": [
-          {
-            "id": "whatsapp",
-            "label": "WhatsApp"
-          },
-          {
-            "id": "sheets",
-            "label": "Google Sheets"
-          },
-          {
-            "id": "mercadopago",
-            "label": "Mercado Pago"
-          },
-          {
-            "id": "tiendanube",
-            "label": "Tiendanube"
-          },
-          {
-            "id": "arca",
-            "label": "ARCA invoicing"
-          },
-          {
-            "id": "crm",
-            "label": "CRM"
-          }
-        ]
-      },
-      "tools": {
-        "title": "What we connect.",
-        "items": [
-          {
-            "id": "mercadopago",
-            "title": "Mercado Pago: payments and reconciliation",
-            "body": "Every payment that comes in through Mercado Pago can be recorded automatically in your spreadsheet or system, linked to its order. Reconciliation stops being a line-by-line review at the end of the month, and you see right away what is paid and what is pending."
-          },
-          {
-            "id": "tiendanube",
-            "title": "Tiendanube: stock and orders",
-            "body": "If you sell online and in a physical shop, there should be a single stock. We sync Tiendanube inventory with your spreadsheet or system and make each new order reach whoever prepares it, without checking the dashboard. To set up the store, migrate from WooCommerce or configure wholesale prices, the detail is in [Tiendanube development and integration](/integraciones/tiendanube). If the wholesaler or distributor order is the center and the store is one more channel, that circuit is the [order management system](/sistemas-de-gestion/pedidos)."
-          },
-          {
-            "id": "arca",
-            "title": "ARCA electronic invoicing",
-            "body": "We connect your sales to ARCA (formerly AFIP) electronic invoicing services so the invoice is issued automatically when a payment or order is confirmed. You set the rules: which receipt type, for whom and when."
-          },
-          {
-            "id": "whatsapp",
-            "title": "AI WhatsApp bot",
-            "body": "A WhatsApp assistant that answers common questions, takes orders or bookings and records them where they belong. When a conversation needs a person, it hands it over. We build it with your answers and your rules, not generic scripts. If that order has to reserve stock and reach the invoice, we record it in an [order management system](/sistemas-de-gestion/pedidos)."
-          },
-          {
-            "id": "sheets",
-            "title": "Google Sheets and CRM",
-            "body": "If your team works in Google Sheets or a CRM, we use it as the hub: orders, payments and contacts from other tools arrive there organized, and changes you make there are reflected wherever needed."
-          }
-        ]
-      },
-      "process": {
-        "title": "How we work and how we quote.",
-        "steps": [
-          {
-            "title": "A 30-minute call",
-            "body": "We look at how data moves today: where it comes in, where it gets copied by hand and where it gets lost. That shows which connection saves you the most work."
-          },
-          {
-            "title": "A scope document",
-            "body": "What gets connected, what happens if something fails and what we need from you. Price and timeline in writing before we start."
-          },
-          {
-            "title": "Partial deliveries every week",
-            "body": "We connect each tool through its official API, and every week you test a working piece with your real cases."
-          },
-          {
-            "title": "Rollout",
-            "body": "We leave it running with your team. Every integration alerts you when something does not go as expected."
-          }
-        ],
-        "pricing": {
-          "label": "Price and timeline",
-          "body": "We charge an implementation fee based on the complexity of the integration and, once it is running, a maintenance fee. Some tools charge for their own usage: if you already have the accounts, we use them; if not, we handle them and charge you their cost."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Warranty",
-          "body": "If an integration fails because of a bug on our side, we fix it under warranty."
-        },
-        {
-          "label": "Maintenance",
-          "body": "Covers the adjustments when an external tool changes how it connects. Without it, that adjustment is on you."
-        },
-        {
-          "label": "Your data",
-          "body": "It's confidential and we only use it for your project."
-        }
-      ],
-      "faq": {
-        "title": "Questions about integrations.",
-        "items": [
-          {
-            "question": "Which tools can you connect?",
-            "answer": "WhatsApp, Google Sheets, Mercado Pago, Tiendanube, ARCA electronic invoicing and CRMs, among other tools that offer a way to connect from outside (an API). If yours does not, we look at it in our first conversation and tell you the alternatives."
-          },
-          {
-            "question": "Can you connect ARCA (formerly AFIP) electronic invoicing?",
-            "answer": "Yes. We connect your sales to ARCA so each invoice is issued without entering it by hand. In our first conversation we go over which account details are needed and help you set them up."
-          },
-          {
-            "question": "What happens if an integration breaks?",
-            "answer": "We build every integration to alert you when something fails. If the bug is ours, we fix it. If an external tool you chose changes how it connects, the adjustment is on you, unless you have a maintenance plan with us."
-          },
-          {
-            "question": "Should I do this or build a new system?",
-            "answer": "If what you use today works and the problem is moving data by hand, connecting is usually faster and cheaper. If your tools no longer give you what you need, a management system may make more sense. We tell you in the first conversation."
-          },
-          {
-            "question": "Can't I just do this myself with Zapier or Make?",
-            "answer": "For simple connections, yes, and sometimes that is what we recommend. When there are rules specific to your business, many steps or high volume, it pays to have something custom built that you can control."
-          }
-        ]
-      },
-      "ctaTitle": "Entering the same data in three places?",
-      "ctaDescription": "Tell us which tools you use today. We reply with scope and price in writing.",
-      "ctaButton": "Tell us your problem"
-    },
-    "processLink": "See how we work"
-  },
-  "tiendanube": {
-    "navLabel": "Tiendanube",
-    "metaTitle": "Tiendanube development and migration",
-    "metaDescription": "We build your Tiendanube store: migrate from WooCommerce, set up wholesale prices and connect stock to your management system. Scope and price in writing.",
-    "h1": "Tiendanube development and integration.",
-    "lead": "We migrate the catalog from WooCommerce, set up wholesale and retail prices, and connect stock, invoicing and measurement. The domain stays yours.",
-    "covers": {
-      "title": "What we solve.",
-      "body": "A WooCommerce store that no longer holds up, wholesale orders put together by hand over WhatsApp, or stock entered in two places that never match. We sort it out on Tiendanube, with your domain and email left as they are. Scope and price in writing before we start.",
-      "items": [
-        {
-          "id": "catalog",
-          "label": "Catalog"
-        },
-        {
-          "id": "wholesale",
-          "label": "Wholesale"
-        },
-        {
-          "id": "theme",
-          "label": "Theme"
-        },
-        {
-          "id": "stock",
-          "label": "Stock and prices"
-        },
-        {
-          "id": "arca",
-          "label": "ARCA invoicing"
-        },
-        {
-          "id": "measurement",
-          "label": "Measurement"
-        },
-        {
-          "id": "domain",
-          "label": "Domain and email"
-        },
-        {
-          "id": "redirect",
-          "label": "301 redirects"
-        }
-      ]
-    },
-    "tools": {
-      "title": "How we solve it.",
-      "items": [
-        {
-          "id": "stock",
-          "title": "Migrate WooCommerce to Tiendanube",
-          "body": "Your whole catalog moves to Tiendanube: products, prices, SKUs, categories and images, with variants grouped by size or color. We move it with our own script, and order history stays in WooCommerce unless we add it to the scope. The step by step for keeping rankings is in [How to migrate from WooCommerce to Tiendanube](/blog/como-migrar-de-woocommerce-a-tiendanube)."
-        },
-        {
-          "id": "wholesale",
-          "title": "Wholesale prices",
-          "body": "Your wholesale buyers log in and see their price, with their own payment and shipping methods and a minimum order. We set it up with Tiendanube's native wholesale price list."
-        },
-        {
-          "id": "theme",
-          "title": "The store theme",
-          "body": "Your store looks like your brand, with an adapted theme or a custom one. Tiendanube hosts the checkout and we don't redesign it."
-        },
-        {
-          "id": "sync",
-          "title": "Management system and invoicing",
-          "body": "Stock and retail prices update on their own between the store and systems such as Tango or Contabilium. Each sale is invoiced with ARCA through an invoicing app connected to the store."
-        },
-        {
-          "id": "measurement",
-          "title": "Measurement ready for ads",
-          "body": "You reach your first campaign knowing which ad brings sales. We connect the Meta Pixel and Conversions API, Google Analytics 4 and Merchant Center, and check it all with a test purchase."
-        },
-        {
-          "id": "domain",
-          "title": "Domain, email and 301 redirects",
-          "body": "Your domain stays where it is and email keeps arriving, because we leave its records alone. Every old URL redirects to the new one with a 301, so people coming from Google don't land on an error."
-        },
-        {
-          "id": "custom",
-          "title": "When a custom store makes more sense",
-          "body": "If wholesale prices come from your system, or the checkout needs rules Tiendanube doesn't allow, a store of your own fits better. We build it as a [custom management system](/sistemas-de-gestion), plus hosting and maintenance."
-        }
-      ]
-    },
-    "audience": {
-      "title": "Who it's for.",
-      "intro": "For shops that already sell online, or want to start, and need the store to fit how they work: with wholesale buyers, with a stock system or with years of catalog in WooCommerce.",
-      "items": [
-        {
-          "id": "store",
-          "title": "Shops on WooCommerce",
-          "body": "The store grew and keeping it running became a job of its own."
-        },
-        {
-          "id": "distributor",
-          "title": "Wholesalers and distributors",
-          "body": "They want to sell online at their price without building every order over WhatsApp.",
-          "href": "/sistemas-de-gestion/pedidos"
-        },
-        {
-          "id": "sync",
-          "title": "Shops already on Tiendanube",
-          "body": "Stock lives in another system and gets entered twice."
-        }
-      ]
-    },
-    "process": {
-      "title": "How we work and how we quote.",
-      "steps": [
-        {
-          "title": "A 30-minute call",
-          "body": "We look at how you sell today: WooCommerce or another store, whether you have wholesale prices, which system holds stock and prices, and who manages the domain and email."
-        },
-        {
-          "title": "A scope document",
-          "body": "What migrates, which Tiendanube plan you need, what gets connected and what stays out. Price and timeline in writing before we start."
-        },
-        {
-          "title": "Partial deliveries every week",
-          "body": "We work on a test store. Every week you see a working piece: the loaded catalog, the theme, the wholesale list or the sync, and you try it with real products."
-        },
-        {
-          "title": "Rollout",
-          "body": "We connect the domain without touching email, load the redirects and set up payment and shipping: Envío Nube, in-store pickup or rates by zone. We close with a test purchase to validate measurement."
-        }
-      ],
-      "pricing": {
-        "label": "Price and timeline",
-        "body": "They depend on catalog size, on how much variant and category cleanup is needed, on the theme and on whether a management system needs connecting. The Tiendanube plan and any paid apps are paid separately, directly to each provider. If email stays on your current hosting, that hosting keeps being billed."
-      }
-    },
-    "afterDelivery": [
-      {
-        "label": "Warranty",
-        "body": "If a bug is on our side, we fix it under warranty."
-      },
-      {
-        "label": "Maintenance",
-        "body": "Optional, for changes and for the adjustments when Tiendanube or a connected app changes how it connects. Without it, that adjustment is on you."
-      },
-      {
-        "label": "Your data",
-        "body": "It's confidential and we only use it for your project."
-      }
-    ],
-    "faq": {
-      "title": "Questions about Tiendanube development.",
-      "items": [
-        {
-          "question": "Can you migrate WooCommerce to Tiendanube?",
-          "answer": "Yes. We move products, prices, SKUs, categories and images with our own script. Order history stays in WooCommerce unless we add it to the scope. Customer passwords don't carry over with this method, so each customer creates a new account."
-        },
-        {
-          "question": "Which Tiendanube plan do I need for wholesale prices?",
-          "answer": "The native wholesale price list is available from the Impulso plan up. Tiendanube updates its plans, so the scope document tells you which one fits your store."
-        },
-        {
-          "question": "Can ARCA invoicing run automatically?",
-          "answer": "Yes, with an invoicing app connected to the store. If you collect with Pago Nube, automatic invoicing currently works only with Facturante, and with other apps invoices are issued by hand."
-        },
-        {
-          "question": "Do you integrate Tiendanube with a management system?",
-          "answer": "Yes, when the system has a way to connect. Stock and retail prices sync. Wholesale prices are loaded and kept in the store."
-        },
-        {
-          "question": "Do 301 redirects protect rankings in a migration?",
-          "answer": "Yes. They send people coming from Google, or from an old link, to the new URL instead of an error. We map products, categories and pages, and the domain stays the same."
-        },
-        {
-          "question": "When is a custom store a better fit than Tiendanube?",
-          "answer": "When wholesale prices have to come from the management system, or when the checkout needs rules Tiendanube doesn't allow. If the platform covers payments, shipping, wholesale and invoicing, Tiendanube is usually the shortest path."
-        }
-      ]
-    },
-    "ctaTitle": "Selling on Tiendanube?",
-    "ctaDescription": "Tell us if you are coming from WooCommerce, whether you sell wholesale and which system holds your stock. We reply with scope and price in writing.",
     "ctaButton": "Tell us your problem"
   },
-  "pedidos": {
-    "navLabel": "Orders",
-    "metaTitle": "Custom order management system",
-    "metaDescription": "Wholesale orders, per-customer price lists and stock in one system for factories and distributors. Scope and price in writing.",
-    "h1": "Order management system for factories, distributors and wholesalers",
-    "lead": "Each order is entered once, from WhatsApp, a salesperson or the web, and preparation, stock and the invoice come out of it. Built around how you sell today.",
-    "covers": {
-      "title": "What we solve.",
-      "body": "The order arrives on WhatsApp, by email or on paper. Someone types it into Excel. The warehouse does not know what to pick until they are told, and the invoice is issued somewhere else, with the same data again. Along the way a case goes missing, an old price gets charged or stock is promised that is not there. An order management system joins that chain. We build it around how you sell today, and we can start with the stretch that eats the most time.",
-      "items": [
-        {
-          "id": "orders",
-          "label": "Orders"
-        },
-        {
-          "id": "wholesale",
-          "label": "Price lists"
-        },
-        {
-          "id": "stock",
-          "label": "Stock"
-        },
-        {
-          "id": "arca",
-          "label": "ARCA invoicing"
-        },
-        {
-          "id": "cash",
-          "label": "Collections"
-        }
-      ]
-    },
-    "tools": {
-      "title": "What your order system can include.",
-      "intro": "You choose the modules. We start with the one that hurts most, usually order entry or stock, and the rest comes in once that stretch is in use. What follows can be included, and each module is chosen separately.",
-      "items": [
-        {
-          "id": "orders",
-          "title": "Order entry from any channel",
-          "body": "An order can come in on WhatsApp, from a salesperson on the road, at the counter or through a web portal, and it stays the same order: customer, products and the price that customer gets. If taking orders on WhatsApp ends in a chat someone copies into a spreadsheet, that order can be left entered without the second pass. Entry from the phone, for the salesperson on the road, can be defined in the scope."
-        },
-        {
-          "id": "wholesale",
-          "title": "A price list per customer",
-          "body": "Each customer can have their own list: wholesale, retail or a channel of their own, with a minimum order and a different price for a case or a single unit. When the order is entered, the price comes from that list. If the lists live in Excel, importing them can be included so nobody retypes them."
-        },
-        {
-          "id": "status",
-          "title": "A status for every order",
-          "body": "Each order moves through a status: received, being prepared, ready and delivered. Sales sees what came in, the warehouse sees what to pick and admin sees what still needs an invoice or a payment. Tracking shows where each one stands, and profiles are set by area."
-        },
-        {
-          "id": "stock",
-          "title": "Stock reserved on confirmation",
-          "body": "On confirmation, that stock is reserved and stops being available for the next order. If you have more than one warehouse, stock can be kept separate and the order draws from the one that applies. Reorder alerts fire before the shortage reaches the customer. Orders and stock end up in one place."
-        },
-        {
-          "id": "cash",
-          "title": "Customer balance and collections",
-          "body": "Each customer has a balance: what they ordered, what was invoiced and what they paid. A payment can be recorded on the road or when it comes in through Mercado Pago, and it is assigned to that customer."
-        },
-        {
-          "id": "production",
-          "title": "From the order to production",
-          "body": "In a factory that makes to order, confirming can open a production order with the promised date. For a factory, this piece starts from that production order."
-        }
-      ],
-      "closing": "Presales on the phone, route sheets, a portal where the customer builds their own order, and importing price lists from Excel can also be looked at for the scope. What goes in is written in the scope."
-    },
-    "connections": {
-      "title": "Connected to what you already use.",
-      "intro": "What already works stays, and the system connects to it. Each piece, and the moment the data has to move, is in [integrations](/integraciones).",
-      "items": [
-        {
-          "id": "arca",
-          "title": "ARCA electronic invoicing",
-          "body": "The invoice can be issued when the order is confirmed or when it is handed over. Invoicing uses the customer, the items and the price already on the order. You set the moment and the receipt type."
-        },
-        {
-          "id": "mercadopago",
-          "title": "Mercado Pago",
-          "body": "A payment that comes in through Mercado Pago can be assigned to the order and to the customer's account. Reconciliation stops being a match of a statement against a spreadsheet."
-        },
-        {
-          "id": "whatsapp",
-          "title": "WhatsApp",
-          "body": "A bot can take the order in the chat, on that customer's list, and leave it entered. If the conversation needs a person, it hands the chat over. The bot is built in [AI bots](/bots-con-ia). The order system receives the result."
-        },
-        {
-          "id": "portal",
-          "title": "Online store or B2B portal",
-          "body": "Online sales can live on Tiendanube, on another platform or on a portal of your own. Tiendanube is one option when you already sell there or when its checkout is enough: building that store is in [Tiendanube development](/integraciones/tiendanube). If the price, the minimum or the assortment does not fit a packaged store, a portal of your own can be included as a [website or catalog](/webs-y-catalogos), tied to the same order."
-        }
-      ]
-    },
-    "audience": {
-      "title": "Who it's for.",
-      "intro": "It fits when the order is the center of the day and today it falls apart between the chat, the spreadsheet and the program where you invoice. It is shaped by who sells and how the goods leave.",
-      "items": [
-        {
-          "id": "distributor",
-          "title": "Distributors with field sales and routes",
-          "body": "The salesperson writes the order down and at night someone types it in. The warehouse picks late and the truck leaves with whatever was ready. An order system for a distributor can leave the order entered on the visit, with that customer's list. If you run a route every day, as a food or beverage distributor does, it can be built around that route."
-        },
-        {
-          "id": "store",
-          "title": "Wholesalers with a counter and online sales",
-          "body": "The counter sells at one price and the web at another, and stock finds out late. A system for wholesalers joins both channels, each with its own list. Counter and route use the same order, and the invoice can be issued when the order is picked up or when it is dispatched."
-        },
-        {
-          "id": "factory",
-          "title": "Factories that produce to order",
-          "body": "There is a promised date and what has to be made to meet it. Confirming the order can open the production order. Tracking shows whether that date still holds."
-        }
-      ]
-    },
-    "flow": {
-      "title": "What an order looks like from end to end.",
-      "intro": "This path is an example circuit, so the pieces can be seen in order. Yours is written in the scope, based on how you work today.",
-      "steps": [
-        {
-          "title": "Entry",
-          "body": "The order comes in through the channel you use and lands with the customer, the products and the price from their list. If something is missing or the minimum is not met, that shows before it goes to be picked."
-        },
-        {
-          "title": "Picking",
-          "body": "The warehouse sees what to pick. On confirmation, stock for those items is reserved. If there is not enough, the order shows it before promising a delivery date."
-        },
-        {
-          "title": "Handover with an ARCA invoice",
-          "body": "When the goods leave, or on confirmation if you set it that way, the ARCA invoice is issued with the order data."
-        },
-        {
-          "title": "Collection",
-          "body": "The payment is recorded against that order and the customer's balance updates. What is still unpaid stays visible, without rebuilding it at month end."
-        }
-      ]
-    },
-    "comparison": {
-      "title": "Custom, or a packaged system for distributors?",
+  "nosotros": {
+    "metaTitle": "About us: who builds your software",
+    "metaDescription": "Engineers and designers from Argentina. We help businesses grow with management systems, automations, AI bots and digital products.",
+    "title": "We are ShippersLab.",
+    "description": "Engineers and designers from Argentina building the software that helps businesses grow.",
+    "who": {
+      "title": "Who we are",
       "paragraphs": [
-        "A packaged system for distributors is enough when your circuit fits what that program already does and the team can work that way, without a spreadsheet beside it. Custom is the better fit when the path is your own: several programs plus Excel, price, warehouse or route rules that cannot be configured, or when it has to connect to what you already have.",
-        "On the first call we tell you which of the two looks like the better fit. We do not publish a price: it depends on the modules, the permissions and the connections. How that number is worked out is in [what a custom management system costs](/blog/cuanto-cuesta-un-sistema-de-gestion-a-medida). If the order is one part of a larger operation, the wider frame is [management systems](/sistemas-de-gestion).",
-        "If you want to see a system that is built and in production, the [EventOps](/casos/eventops) case is our own product for event companies: each event is entered once, and the calendar, the quote and the payments come out of it. It shows how we build from each company's real operation."
+        "We are a studio for businesses that want to grow without adding more hours. We design and build management systems, automations, AI bots and digital products from end to end.",
+        "The name comes from “shippear”, Argentine dev slang for shipping something, and “Lab”, the place where you try things out. What we start ends up in the hands of the people who use it."
       ]
     },
-    "process": {
-      "title": "How we work and how we quote.",
-      "steps": [
-        {
-          "title": "A 30-minute call",
-          "body": "What gets entered, who enters it, where the order comes in and where it gets stuck. That tells us where to start."
-        },
-        {
-          "title": "A scope document",
-          "body": "Which modules are in, what stays out, what it connects to, what it costs and when it will be ready. All clear before we start."
-        },
-        {
-          "title": "Partial deliveries every week",
-          "body": "If the system is large, we split it and start with what hurts most, such as order entry or stock. Every week you see a working piece and try it with your team."
-        },
-        {
-          "title": "Rollout",
-          "body": "We roll it out with the people who enter orders, pick them and invoice them, and we adjust it from real use."
-        }
-      ],
-      "pricing": {
-        "label": "Price and timeline",
-        "body": "They depend on how many parts the system has and what it needs to connect to. If you already pay for hosting or other services, we use them. If not, we handle them and charge their cost plus a management fee."
-      }
-    },
-    "afterDelivery": [
-      {
-        "label": "Warranty",
-        "body": "If a bug turns up on our side, we fix it under warranty."
-      },
-      {
-        "label": "Maintenance",
-        "body": "Optional, for changes and improvements after launch. Without it, the project costs less."
-      },
-      {
-        "label": "Your data",
-        "body": "It's confidential and we only use it for your project."
-      }
-    ],
-    "faq": {
-      "title": "Questions about order systems.",
+    "vision": {
+      "title": "What we do for your business",
+      "description": "Fewer repetitive tasks and more time to sell, serve customers and plan what comes next.",
       "items": [
         {
-          "question": "Can orders come in on WhatsApp and be entered on their own?",
-          "answer": "That can be included. A bot takes the order in the chat, with that customer's list, and leaves it entered. If the conversation leaves what the bot knows, it hands the chat to a person. If typing it in from the message is enough today, it can stay that way and the bot can be added later. It is defined in the scope."
+          "id": "growth",
+          "title": "We grow your business",
+          "description": "You sell, serve customers and get found better, with tools that grow with you."
         },
         {
-          "question": "Can I have a different price list for each customer?",
-          "answer": "Yes. Each customer can have their own list, wholesale, retail or a channel of their own, with minimums and a price by case or by unit. When the order is entered, the price comes from that list. If the lists are in Excel today, importing them can be included."
+          "id": "time",
+          "title": "We save you time",
+          "description": "What takes hours across spreadsheets and messages today gets done in minutes."
         },
         {
-          "question": "Does the system invoice in ARCA when I confirm or hand over an order?",
-          "answer": "That can be included. The ARCA e-invoice is issued at the moment you set: on confirmation or when the goods leave. It uses the data on the order, so the sale is not typed again. The receipt type is written in the scope."
+          "id": "automation",
+          "title": "We automate your processes",
+          "description": "Orders, invoices and alerts run on their own, connected to the tools you use."
         },
         {
-          "question": "Can my salespeople enter orders from a phone?",
-          "answer": "Entering orders from a phone can go in the scope, with each customer's list. If your route has areas with no signal, we look at that on the call, based on your route."
-        },
-        {
-          "question": "Is a custom system a better fit, or one already built for distributors?",
-          "answer": "If a system already built for distributors covers your circuit and the team can leave the spreadsheet, it can be enough. Custom is the better fit when there are steps of your own, when you use several programs plus Excel, or when it has to connect to what you already have. On the first call we tell you what looks like the better fit. The price comes from the scope, in writing."
+          "id": "ideas",
+          "title": "We build your ideas",
+          "description": "Bring what you have in mind: we design it, build it and get it up and running."
         }
       ]
     },
-    "ctaTitle": "Are orders still arriving on WhatsApp and getting typed in by hand?",
-    "ctaDescription": "Tell us how an order comes in today and where it gets typed again. We reply with scope and price in writing.",
-    "ctaButton": "Tell us your problem"
-  },
-  "comoTrabajamos": {
-    "navLabel": "How we work",
-    "metaTitle": "How we work: custom software process",
-    "metaDescription": "How we work at ShippersLab: a free 30-minute call, a written scope document, weekly deliveries and clear pricing for implementation and maintenance.",
-    "h1": "How we work, step by step.",
-    "lead": "This is the process we follow on every project, so you know from day one what working with us looks like, no fine print.",
-    "overviewLabel": "Process steps",
-    "stepLabel": "Step",
-    "steps": {
-      "call": {
-        "short": "Free call",
-        "summary": "30 minutes, free and with no commitment.",
-        "title": "A free 30-minute call.",
-        "body": "We start with a half-hour conversation. Our job there is to listen and pin down the real problem, which is not always the first one that shows up.",
-        "topics": {
-          "label": "You tell us",
-          "items": ["How you work today", "What takes up your time", "What you want to solve"]
-        }
-      },
-      "scope": {
-        "short": "Scope in writing",
-        "summary": "What's in, what's out and what it costs, before we start.",
-        "title": "A scope document before we start.",
-        "body": "Before writing a line of code we send you a detailed document with everything the project involves. We review it together until it is clear. It prevents surprises halfway through and makes sure we share the same expectations.",
-        "document": {
-          "label": "Scope document",
-          "items": [
-            "What gets built",
-            "What is left out",
-            "How it will be used",
-            "What we need from you",
-            "Scope and price, in writing"
-          ]
-        }
-      },
-      "weekly": {
-        "short": "Progress every week",
-        "summary": "A partial delivery you test with your team.",
-        "title": "Partial deliveries every week.",
-        "body": "We do not disappear for weeks and come back with something finished. You see it take shape, and there are no surprises at the end.",
-        "cycle": {
-          "label": "Every week",
-          "items": [
-            {
-              "label": "We show",
-              "body": "We show you progress you can try out."
-            },
-            {
-              "label": "You test",
-              "body": "You use it with your team in your daily work."
-            },
-            {
-              "label": "We adjust",
-              "body": "You tell us what to change while it is still easy."
-            }
-          ]
-        }
-      },
-      "pricing": {
-        "short": "Clear pricing",
-        "summary": "Implementation and maintenance, each with its own number.",
-        "title": "How we charge.",
-        "body": "We do not publish a fixed rate: we give you a number once we understand what you need.",
-        "fees": [
-          {
-            "label": "Implementation",
-            "body": "A fee that depends on the complexity of the system. A single integration does not cost the same as a full management system."
-          },
-          {
-            "label": "Maintenance",
-            "tag": "Optional",
-            "body": "Once it is running, a fee so the system keeps working and can keep evolving."
-          }
-        ]
-      }
-    },
-    "faq": {
-      "title": "Questions about how we work.",
+    "how": {
+      "title": "How we work",
       "items": [
         {
-          "question": "Is the first call free?",
-          "answer": "Yes. It is 30 free minutes to understand your need and identify the problem. No commitment."
+          "title": "You talk to the builders",
+          "description": "No middlemen. The person who listens to you on the call is the one who writes the code."
         },
         {
-          "question": "What does the scope document include?",
-          "answer": "Everything the project involves: what gets built, what does not, what we need from you, the implementation cost and the maintenance cost. It is in writing before we start."
+          "title": "Progress every week",
+          "description": "Every week you see working progress and can adjust course before we move on."
         },
         {
-          "question": "Is maintenance mandatory?",
-          "answer": "No. Maintenance and training for your team are optional. If a bug is ours, we fix it either way."
-        },
-        {
-          "question": "How often do I see progress?",
-          "answer": "Every week. We show you a partial delivery you can test and you tell us what to adjust."
-        },
-        {
-          "question": "What happens with my business data?",
-          "answer": "It is confidential. We only use it to build and maintain your system."
+          "title": "Scope in writing",
+          "description": "What is in, what is out and when, clear from day one."
         }
       ]
     },
-    "ctaTitle": "Shall we start with the call?",
-    "ctaDescription": "Tell us what takes up your time or what you want to organize. We set up the 30 minutes and reply with scope and price in writing.",
-    "ctaButton": "Tell us your problem",
-    "servicesTitle": "What we build."
+    "founders": {
+      "title": "The co-founders",
+      "description": "You talk to them from the first message, with a team of engineers behind them.",
+      "coverAlt": "Cover photo of {name}",
+      "linkLabel": "{name} on {network}",
+      "members": {
+        "juani": {
+          "role": "Co-founder · Engineering and product",
+          "bio": "Industrial and software engineer. Reads a business from the inside, spots where time and money leak, and turns that into software that pays off from day one."
+        },
+        "franco": {
+          "role": "Co-founder · Engineering and design",
+          "bio": "Software and AI engineer with a designer's eye. Turns tangled processes into online stores, management dashboards and AI agents that are clear, fast and easy to use."
+        }
+      }
+    },
+    "gallery": {
+      "items": [
+        {
+          "image": "/mockups/coffee.webp",
+          "alt": "Coffee cup with the ShippersLab identity"
+        },
+        {
+          "image": "/mockups/totebag.webp",
+          "alt": "Tote bag with the ShippersLab identity"
+        },
+        {
+          "image": "/mockups/sticker.webp",
+          "alt": "Stickers with the ShippersLab identity"
+        },
+        {
+          "image": "/mockups/poster.webp",
+          "alt": "ShippersLab poster on a street wall"
+        }
+      ]
+    }
   },
-  "blog": {
-    "navLabel": "Blog",
-    "metaTitle": "Blog: software and web for small businesses",
-    "metaDescription": "Practical guides for small businesses and shops about websites, management systems, integrations and automation. No jargon.",
-    "title": "Software and website blog for small businesses.",
-    "description": "Practical guides for small businesses and shops on websites, systems, integrations and automation.",
-    "readMore": "Read article",
-    "publishedOn": "Published on",
-    "answerLabel": "Short answer",
+  "articles": {
+    "navLabel": "Articles",
+    "metaTitle": "Articles",
+    "metaDescription": "Guides for small business owners in Argentina: when to leave Excel, how to request a software quote and whether you need a website.",
+    "title": "Guides to make better calls in your business.",
+    "description": "Tests, tables and checklists on systems, quotes and websites for shops and small businesses.",
+    "servicesTitle": "Other services",
+    "moreTitle": "More articles",
+    "breadcrumbLabel": "Breadcrumb",
     "draft": "Draft",
     "empty": "No articles published yet.",
-    "ctaTitle": "Have a similar problem? Let's talk.",
-    "ctaDescription": "Tell us what eats your time or what you want to organize. We set up a free 30-minute call and reply with scope and price in writing.",
-    "ctaButton": "Tell us your problem",
     "home": "Home",
-    "readingTime": "{minutes} min read"
+    "categories": {
+      "systems": "Systems",
+      "pricing": "Quotes",
+      "web": "Websites"
+    }
+  },
+  "home": {
+    "hero": {
+      "lead": "Custom software for small businesses and shops.",
+      "description": "We design and build management systems, AI agents, automations and products from scratch.",
+      "employersLine": "A team of engineers who worked at",
+      "imageAlt": "A human hand and a robotic hand about to touch fingertips, drawn in orange line work on a white background"
+    },
+    "services": {
+      "title": "Our services.",
+      "description": "We get into your project from day one. We think it through with you, show progress every week and build what your business needs.",
+      "items": [
+        {
+          "id": "systems",
+          "label": "Custom management systems",
+          "title": "Leave the spreadsheet. See everything at a glance.",
+          "description": "Stock, orders, cash and appointments in one panel, built around how you work.",
+          "benefits": [
+            "Stock and orders up to date",
+            "Every sale recorded as it happens",
+            "Role permissions for your team"
+          ]
+        },
+        {
+          "id": "bots",
+          "label": "AI agents and automation",
+          "title": "An agent that works for you.",
+          "description": "It serves customers, logs orders, issues invoices and keeps your team posted. AI connected to your tools, only where it pays off.",
+          "benefits": [
+            "Serves customers around the clock",
+            "Automates repetitive tasks",
+            "Pings you when a person is needed"
+          ]
+        },
+        {
+          "id": "presence",
+          "label": "Websites, stores and landings",
+          "title": "Be found and chosen.",
+          "description": "Landing pages, online stores and fast catalogs, built for mobile. Be found, chosen and bought from.",
+          "benefits": [
+            "Landing pages that convert",
+            "Online stores and catalogs",
+            "Ready for Google and AI agents"
+          ]
+        },
+        {
+          "id": "products",
+          "label": "Products from scratch",
+          "title": "From idea to a product people use.",
+          "description": "We validate the idea with real customers and take it to production. One team for design, development and launch.",
+          "benefits": [
+            "Validation before you invest",
+            "One team end to end",
+            "A product in use, not a deck"
+          ]
+        }
+      ],
+      "demos": {
+        "systems": {
+          "cash": "Cash today",
+          "stock": "Alfajores in stock",
+          "notes": [
+            {
+              "title": "New sale",
+              "value": "+ $6,400"
+            },
+            {
+              "title": "Order paid",
+              "value": "Now"
+            },
+            {
+              "title": "Invoice sent",
+              "value": "Now"
+            }
+          ]
+        },
+        "bots": {
+          "agent": "AI agent",
+          "online": "Online",
+          "ask": "Can you set aside 2 boxes of alfajores for tomorrow?",
+          "reply": "Done, they are reserved. That is $6,400.",
+          "actions": [
+            "Order logged",
+            "Invoice issued",
+            "Team notified"
+          ]
+        },
+        "presence": {
+          "search": "sneaker shop",
+          "url": "yourshop.com",
+          "name": "Your shop",
+          "snippet": "Online catalogue, shipping and instant payment.",
+          "buy": "Buy",
+          "added": "Added",
+          "toast": "New order",
+          "total": "$42,000",
+          "products": [
+            {
+              "name": "Street model",
+              "price": "$42,000"
+            },
+            {
+              "name": "Running model",
+              "price": "$56,000"
+            }
+          ]
+        },
+        "products": {
+          "stages": [
+            "Idea",
+            "Design",
+            "Code",
+            "Business"
+          ],
+          "ideaTitle": "New idea",
+          "idea": "My customers should book on their own, from their phone.",
+          "button": "Book now",
+          "frame": "Home",
+          "layersTitle": "Layers",
+          "layers": [
+            "Image",
+            "Title",
+            "Button"
+          ],
+          "headline": "Book online",
+          "designer": "Design",
+          "terminal": [
+            "$ npm run build",
+            "Built with no errors",
+            "Tests passing",
+            "$ npm run deploy",
+            "Live at yourbusiness.com"
+          ],
+          "visits": "Visits this month",
+          "growth": "+38%",
+          "bookings": "Bookings",
+          "customers": "New customers"
+        }
+      }
+    },
+    "projects": {
+      "title": "What we work on.",
+      "description": "Our own products and companies we help grow with software, AI and design.",
+      "allCta": "See all work",
+      "items": [
+        {
+          "id": "eventops",
+          "title": "EventOps",
+          "description": "The system event companies use to run their calendar, staff and payments."
+        },
+        {
+          "id": "tuturnero",
+          "title": "Tuturnero",
+          "description": "Commission-free online booking: a booking page with a link and QR code, also on WhatsApp."
+        },
+        {
+          "id": "estacionar",
+          "title": "Estacionar",
+          "description": "The identity for a parking marketplace: logo, palette and assets inspired by road signs."
+        }
+      ]
+    },
+    "cta": {}
   }
 }

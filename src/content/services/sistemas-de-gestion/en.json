@@ -1,0 +1,76 @@
+{
+  "navLabel": "Custom management systems",
+  "metaTitle": "Custom management software for small businesses",
+  "metaDescription": "Stock, sales, orders, cash and bookings in one system built around how your business works. Scope and price in writing. First call is free.",
+  "title": "Custom management systems for small and mid-size businesses",
+  "lead": "Your whole business in one place: what comes in, what goes out, who owes you and what needs restocking. Built around the way you work.",
+  "sections": [
+    {
+      "title": "What we solve",
+      "paragraphs": [
+        "A spreadsheet works until the business grows. Then come the copies, the numbers that do not match and the one person who knows how it all fits together. A management system puts that operation in order and in plain sight."
+      ],
+      "items": [
+        "Stock and warehouse. Every sale updates it and you know what to reorder before you run out.",
+        "Orders and sales. Each order is entered once and the whole team sees its status.",
+        "Cash and collections. What came in, who owes and what is due this week.",
+        "Bookings and schedules. A calendar for each person and a history for each customer.",
+        "Reports. Your monthly numbers without building them by hand."
+      ]
+    },
+    {
+      "title": "How it improves your company",
+      "paragraphs": [
+        "The hours spent copying, checking and asking go back to your team. You decide with today's data, you can hire without the process living in someone's memory, and each person sees only what they should."
+      ]
+    },
+    {
+      "title": "What we have already built",
+      "paragraphs": [
+        "We build and run our own products that people use every day, such as [Tuturnero](/casos/tuturnero), our online booking product. The team has worked on backend, infrastructure, AWS and frontend at companies such as Mercado Libre, Coderhouse, PUMA and NFTYDoor. We bring that way of building to your business."
+      ]
+    },
+    {
+      "title": "How we work",
+      "items": [
+        "Free 30-minute call. You tell us how the business runs and where it gets stuck.",
+        "Scope and price in writing. What is in, what waits and when it is ready.",
+        "Progress every week. You see the system running and adjust before we go on.",
+        "Go live. We load your data and support the team as they start."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "What we want to solve with you",
+      "paragraphs": [
+        "We want no small business to lose a sale because it did not know what it had. We want opening a new branch to be as simple as adding a location. We want owners to take a week off and still see the business from their phone. Not sure yet? Read [Excel or a system?](/articulos/excel-o-sistema-de-gestion)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "How much does a custom system cost?",
+        "answer": "It depends on how many parts of the business it covers, how many people use it and what it connects to. After the first call you get the price in writing."
+      },
+      {
+        "question": "How long does it take?",
+        "answer": "We split it into stages. The first one fixes what hurts most and is in use while we build the rest."
+      },
+      {
+        "question": "Can I bring my spreadsheets?",
+        "answer": "Yes. We move products, customers and balances into the new system and include it in the proposal."
+      },
+      {
+        "question": "Will my team be able to use it?",
+        "answer": "We design it around how your team works and they test it while it is being built."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Has your operation outgrown the spreadsheet?",
+    "body": "Tell us how you work today. In 30 minutes we will tell you where to start.",
+    "label": "Tell us your case"
+  }
+}

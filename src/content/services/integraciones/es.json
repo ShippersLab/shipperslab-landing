@@ -1,0 +1,72 @@
+{
+  "navLabel": "Integraciones",
+  "metaTitle": "Integraciones: conectá WhatsApp, planillas, pagos y facturación",
+  "metaDescription": "Conectamos las herramientas que ya usás: WhatsApp, planillas, pagos, facturación ARCA y tiendas online. Cargás una vez y listo. Primera charla gratis.",
+  "title": "Integraciones para que tus herramientas trabajen juntas",
+  "lead": "Cargás un dato una vez y aparece donde tiene que estar, sin cambiar los programas que tu equipo ya conoce.",
+  "sections": [
+    {
+      "title": "Qué resolvemos",
+      "paragraphs": [
+        "Cada herramienta hace bien lo suyo, pero entre una y otra hay una persona copiando. Ese pasaje manual cuesta horas y produce errores."
+      ],
+      "items": [
+        "WhatsApp con tu sistema o tu planilla.",
+        "Pagos, como Mercado Pago, con cobranzas y cuentas de clientes.",
+        "Facturación electrónica ARCA desde la venta.",
+        "Tienda online con stock y precios.",
+        "Formularios y consultas de tu web con tu CRM o tu correo."
+      ]
+    },
+    {
+      "title": "Cómo mejora tu empresa",
+      "paragraphs": [
+        "Stock que coincide en todos lados, facturas sin volver a tipear y reportes armados con datos completos. El equipo deja de ser el puente entre programas."
+      ]
+    },
+    {
+      "title": "Cómo lo construimos",
+      "paragraphs": [
+        "Conectamos por las APIs oficiales, registramos cada operación y, si un servicio falla, el dato queda en espera y se reintenta. Vos te enterás antes que tu cliente. El equipo trabajó en backend, infraestructura y AWS en empresas como Mercado Libre, Coderhouse, PUMA y NFTYDoor."
+      ]
+    },
+    {
+      "title": "Cómo trabajamos",
+      "items": [
+        "Charla gratis de 30 minutos: qué usás y qué copiás a mano.",
+        "Revisamos qué permite cada herramienta y te pasamos alcance y precio por escrito.",
+        "Probamos con datos reales antes de prender nada.",
+        "Puesta en marcha y seguimiento."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "Lo que queremos resolver con vos",
+      "paragraphs": [
+        "Queremos que en tu negocio nadie vuelva a tipear lo que ya está escrito. Cuando las herramientas no alcanzan, el siguiente paso es un [sistema de gestión a medida](/sistemas-de-gestion)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Tengo que cambiar de sistema?",
+        "answer": "No. La idea es conectar lo que ya funciona."
+      },
+      {
+        "question": "¿Se puede integrar cualquier programa?",
+        "answer": "Depende de que permita leer o recibir datos. Lo revisamos antes de presupuestar y te decimos si conviene."
+      },
+      {
+        "question": "¿Qué pasa si algo deja de funcionar?",
+        "answer": "La integración avisa y reintenta. El mantenimiento es opcional y cubre los cambios de cada servicio."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Qué estás copiando a mano?",
+    "body": "Contanos entre qué programas y vemos cómo unirlos.",
+    "label": "Quiero conectarlo"
+  }
+}

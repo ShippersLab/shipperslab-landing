@@ -9,9 +9,9 @@
   --color-border: var(--border);
   --color-surface: var(--surface);
 
-  --font-sans: var(--font-geist-sans), sans-serif;
-  --font-mono: var(--font-dm-mono), monospace;
-  --font-heading: var(--font-hanken-grotesk), var(--font-geist-sans), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+  --font-heading: var(--display-face);
+  --font-display: var(--display-face);
 
   --text-hero: clamp(2.5rem, 6vw, 5rem);
   --text-hero--line-height: 0.96;
@@ -23,17 +23,18 @@
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
 
   --tracking-hero: -0.06em;
-  --tracking-heading: -0.045em;
+  --tracking-heading: -0.02em;
+  --tracking-display: -0.025em;
   --tracking-label: 0.12em;
 
   --radius-xs: 2px;
   --radius-sm: 4px;
   --radius-md: 6px;
   --radius-lg: 8px;
-  --radius-xl: 8px;
-  --radius-2xl: 8px;
-  --radius-3xl: 8px;
-  --radius-4xl: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-4xl: 24px;
 
   --shadow-2xs: none;
   --shadow-xs: none;
@@ -44,16 +45,18 @@
   --shadow-2xl: none;
 
   --container-content: 75rem;
+  --container-article: 46rem;
   --spacing-section: 112px;
 }
 
 :root {
   --accent: #fe5634;
   --ink: #0b0f1a;
-  --paper: #fefefe;
-  --muted: #5f6777;
-  --border: #e0e3e9;
+  --paper: #faf9f6;
+  --muted: #6b6a67;
+  --border: #e9e5de;
   --surface: #ffffff;
+  --display-face: var(--font-geist-serif), Georgia, serif;
 }
 
 @layer base {
@@ -66,7 +69,7 @@
   h2,
   h3 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: var(--tracking-heading);
     line-height: 1.05;
   }
@@ -112,20 +115,6 @@
   color: transparent;
 }
 
-@keyframes marquee-vertical {
-  from {
-    transform: translateY(0);
-  }
-
-  to {
-    transform: translateY(-50%);
-  }
-}
-
-@utility animate-marquee-vertical {
-  animation: marquee-vertical 14s linear infinite;
-}
-
 @keyframes marquee-horizontal {
   from {
     transform: translateX(0);
@@ -152,22 +141,6 @@
 
 @utility animate-marquee-horizontal {
   animation: marquee-horizontal 70s linear infinite;
-}
-
-@keyframes hero-veil {
-  from {
-    opacity: 1;
-    backdrop-filter: blur(32px);
-  }
-
-  to {
-    opacity: 0;
-    backdrop-filter: blur(0);
-  }
-}
-
-@utility animate-hero-veil {
-  animation: hero-veil 2s var(--ease-out) 0.15s both;
 }
 
 @keyframes hero-image {
@@ -211,25 +184,21 @@
 @utility animate-hero-title {
   background-image: linear-gradient(
     90deg,
-    var(--ink) 0%,
-    var(--ink) 40%,
+    var(--sweep-color, var(--ink)) 0%,
+    var(--sweep-color, var(--ink)) 33.33%,
     var(--accent) 50%,
-    var(--ink) 60%,
-    var(--ink) 100%
+    transparent 66.67%,
+    transparent 100%
   );
   background-size: 300% 100%;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: hero-title-sweep 1.6s var(--ease-out) 0.3s both;
+  animation: hero-title-sweep 0.9s var(--ease-out) both;
 }
 
 @utility animate-navbar-in {
-  animation: hero-text 0.6s var(--ease-out) 0.15s backwards;
-}
-
-@utility animate-hero-text {
-  animation: hero-text 0.6s var(--ease-out) both;
+  animation: hero-text 0.4s var(--ease-out) backwards;
 }
 
 @keyframes scroll-fade-out {
@@ -296,13 +265,13 @@ body [data-rmiz-modal-overlay="hidden"] {
   --tw-prose-td-borders: var(--border);
   max-width: none;
   font-size: 1rem;
-  line-height: 1.7;
+  line-height: 1.6;
 
   & h2 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: var(--tracking-heading);
-    font-size: 1.625rem;
+    font-size: 1.5rem;
     line-height: 1.15;
     margin-top: 3rem;
     margin-bottom: 1rem;
@@ -312,17 +281,21 @@ body [data-rmiz-modal-overlay="hidden"] {
 
   & h3 {
     font-family: var(--font-heading);
-    font-weight: 500;
+    font-weight: 400;
     letter-spacing: var(--tracking-heading);
     font-size: 1.25rem;
     line-height: 1.2;
   }
 
-  & a {
-    font-weight: 500;
-    text-decoration-line: underline;
-    text-decoration-color: var(--accent);
-    text-underline-offset: 4px;
+  & a:not(:where(.not-prose a)) {
+    color: var(--ink);
+    font-weight: 600;
+    text-decoration-line: none;
+    transition: opacity 200ms var(--ease-out);
+  }
+
+  & a:not(:where(.not-prose a)):hover {
+    opacity: 0.7;
   }
 
   & a:focus-visible {

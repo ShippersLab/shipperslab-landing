@@ -9,10 +9,17 @@ type StaggerRevealProps = {
   children: ReactNode;
   className?: string;
   delay?: number;
+  stagger?: number;
   as?: "div" | "ul" | "ol";
 };
 
-export function StaggerReveal({ children, className, delay = 0, as = "div" }: StaggerRevealProps) {
+export function StaggerReveal({
+  children,
+  className,
+  delay = 0,
+  stagger,
+  as = "div",
+}: StaggerRevealProps) {
   const ref = useRef<HTMLElement>(null);
   const Tag = as as ElementType;
 
@@ -24,6 +31,7 @@ export function StaggerReveal({ children, className, delay = 0, as = "div" }: St
         trigger: element,
         targets: Array.from(element.children),
         delay,
+        stagger,
       });
     },
     { scope: ref },

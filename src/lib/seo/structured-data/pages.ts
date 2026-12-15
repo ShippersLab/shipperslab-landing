@@ -1,7 +1,6 @@
 import type { BreadcrumbList, FAQPage, Graph } from "schema-dts";
 
 import { languageTags, type Locale } from "@/i18n/config";
-import { getMessages } from "@/i18n/get-messages";
 import { localizedUrl } from "@/i18n/paths";
 import { homeLabel, websiteId } from "@/lib/seo/structured-data/shared";
 
@@ -58,19 +57,5 @@ export function buildFaqPage(
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },
     })),
-  };
-}
-
-export function buildComoTrabajamosStructuredData(lang: Locale): Graph {
-  const page = getMessages(lang).comoTrabajamos;
-  const path = "/como-trabajamos";
-  const url = localizedUrl(path, lang);
-
-  return {
-    "@context": "https://schema.org",
-    "@graph": [
-      ...buildPageBreadcrumbStructuredData(path, page.navLabel, lang)["@graph"],
-      buildFaqPage(url, page.faq.items, lang),
-    ],
   };
 }

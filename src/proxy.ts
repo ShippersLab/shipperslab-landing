@@ -9,6 +9,7 @@ export function proxy(request: NextRequest) {
   if (pathname === prefix || pathname.startsWith(`${prefix}/`)) {
     const url = request.nextUrl.clone();
     url.pathname = pathname.slice(prefix.length) || "/";
+
     return NextResponse.redirect(url, 308);
   }
 

@@ -1,0 +1,71 @@
+{
+  "navLabel": "Productos desde cero",
+  "metaTitle": "Desarrollo de productos digitales y MVP desde cero",
+  "metaDescription": "De la idea a un producto en uso: validación, diseño, desarrollo y lanzamiento con un solo equipo. Alcance y precio por escrito. Primera charla gratis.",
+  "title": "Desarrollo de productos digitales desde cero",
+  "lead": "Tomamos tu idea, la ponemos a prueba con gente real y la convertimos en un producto que se usa.",
+  "sections": [
+    {
+      "title": "Qué resolvemos",
+      "paragraphs": [
+        "Las ideas abundan. Lo difícil es llegar a algo publicado, que alguien abra y vuelva a usar. Nos ocupamos de todo ese recorrido."
+      ],
+      "items": [
+        "Validación. Definimos para quién es, qué problema resuelve y qué hay que probar primero.",
+        "Diseño. Marca, pantallas y textos pensados para quien lo va a usar.",
+        "Desarrollo. Web app, base de datos, pagos e infraestructura.",
+        "Lanzamiento. Publicación, medición y siguientes versiones."
+      ]
+    },
+    {
+      "title": "Cómo mejora tu empresa",
+      "paragraphs": [
+        "Probás una línea de negocio nueva sin armar un equipo interno, invertís por etapas y decidís con uso real qué construir después."
+      ]
+    },
+    {
+      "title": "Lo que ya resolvimos",
+      "paragraphs": [
+        "Lo hacemos primero con nuestros productos. [Tuturnero](/casos/tuturnero) está en producción y sus clientes lo usan todos los días. [Estacionar](/casos/estacionar) lo diseñamos y construimos de punta a punta, marca incluida, y todavía no está publicado."
+      ]
+    },
+    {
+      "title": "Cómo trabajamos",
+      "items": [
+        "Charla gratis de 30 minutos sobre la idea y a quién le sirve.",
+        "Alcance de una primera versión chica, con precio y fecha por escrito.",
+        "Avances cada semana, con algo que ya se puede tocar.",
+        "Lanzamiento y mejoras según lo que haga la gente."
+      ],
+      "ordered": true
+    },
+    {
+      "title": "Lo que queremos resolver con vos",
+      "paragraphs": [
+        "Queremos que más ideas de acá salgan a la calle. La tuya puede estar hoy en una nota del celular y en unas semanas en manos de sus primeros usuarios. Si tu producto necesita atender o automatizar, mirá [agentes de IA](/bots-con-ia)."
+      ]
+    }
+  ],
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Necesito tener todo definido?",
+        "answer": "No. Alcanza con el problema y a quién le pasa. El resto lo armamos juntos."
+      },
+      {
+        "question": "¿Qué es una primera versión o MVP?",
+        "answer": "La versión más chica que ya resuelve el problema principal y permite aprender de usuarios reales."
+      },
+      {
+        "question": "¿De quién es el producto?",
+        "answer": "Lo dejamos por escrito en la propuesta, antes de arrancar."
+      }
+    ]
+  },
+  "cta": {
+    "title": "¿Tenés una idea dando vueltas?",
+    "body": "Contanos de qué se trata y cómo la pondrías a prueba.",
+    "label": "Traé tu idea"
+  }
+}

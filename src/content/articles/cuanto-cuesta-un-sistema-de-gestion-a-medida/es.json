@@ -1,0 +1,152 @@
+{
+  "title": "¿Cuánto cuesta un sistema de gestión a medida?",
+  "metaDescription": "Cuánto cuesta un sistema de gestión a medida: qué sube o baja el precio, una ficha para pedir presupuesto y qué preguntar antes de aceptar.",
+  "excerpt": "Qué sube o baja el precio, cómo armar una ficha de una página para pedir presupuestos comparables y qué incluir en cada uno.",
+  "coverAlt": "Columnas de puntos que crecen por etapas sobre una regla, con una última columna punteada todavía sin construir",
+  "intro": [
+    "Dos presupuestos para «un sistema de stock» pueden estar hablando de cosas muy distintas. Uno incluye permisos, facturación y tus datos viejos. El otro, una pantalla para cargar productos.",
+    "Con la ficha de esta guía los proveedores cotizan lo mismo y vos podés compararlos. Sirve para cualquier [sistema de gestión a medida](/sistemas-de-gestion)."
+  ],
+  "sections": [
+    {
+      "title": "Qué mueve el precio",
+      "paragraphs": [],
+      "table": {
+        "caption": "Factores que bajan o suben el precio de un sistema a medida",
+        "labelColumn": "Factor",
+        "columns": [
+          "Lo baja",
+          "Lo sube"
+        ],
+        "rows": [
+          {
+            "label": "Partes del negocio",
+            "cells": [
+              "Una sola: pedidos, stock o turnos.",
+              "Pedidos, stock, caja y reportes juntos."
+            ]
+          },
+          {
+            "label": "Personas",
+            "cells": [
+              "Todos ven y hacen lo mismo.",
+              "Dueño, administración, depósito y sucursales con permisos distintos."
+            ]
+          },
+          {
+            "label": "Conexiones",
+            "cells": [
+              "Ninguna, o exportar a una planilla.",
+              "Facturación, pagos, WhatsApp o una tienda online."
+            ]
+          },
+          {
+            "label": "Datos",
+            "cells": [
+              "Se empieza desde cero.",
+              "Años de planillas con duplicados."
+            ]
+          },
+          {
+            "label": "Reportes",
+            "cells": [
+              "Listados que se pueden exportar.",
+              "Cierres y márgenes con reglas propias."
+            ]
+          }
+        ]
+      },
+      "closing": "Para achicar la primera etapa, dejá escrito qué queda para después."
+    },
+    {
+      "title": "La ficha de una página",
+      "paragraphs": [
+        "Copiá estos puntos en un documento, completalos con tus palabras y mandá la misma versión a todos."
+      ],
+      "ordered": true,
+      "items": [
+        "El negocio. Qué vendés, cuánta gente trabaja y cuántos locales hay.",
+        "Un caso real. Un pedido o un turno, paso a paso, desde que entra hasta que se cobra.",
+        "El problema. Qué se pierde, se traba o se discute hoy, y cada cuánto.",
+        "Los usuarios. Qué hace cada uno y qué no debería ver.",
+        "Las conexiones. Los programas y cuentas que ya usás.",
+        "Los datos. Qué planillas hay y desde cuándo.",
+        "La primera etapa. Qué tiene que estar sí o sí y qué puede esperar."
+      ]
+    },
+    {
+      "title": "Qué tiene que decir el presupuesto",
+      "paragraphs": [
+        "Si falta alguno de estos puntos, pedilo antes de comparar."
+      ],
+      "items": [
+        "Qué entra y qué queda afuera.",
+        "Precio y forma de pago.",
+        "Cada cuánto vas a ver avances y cómo.",
+        "Costos que se repiten: servidor, dominio, licencias, APIs o modelos de IA.",
+        "Si el mantenimiento y la capacitación están incluidos o van aparte.",
+        "Quién corrige los errores y durante cuánto tiempo."
+      ]
+    },
+    {
+      "title": "Preguntas para hacer antes de aceptar",
+      "paragraphs": [],
+      "items": [
+        "¿Con quién voy a hablar? Fijate si es con quien construye o con un intermediario.",
+        "¿Los datos son míos? Pedí poder exportarlos en un formato que se abra con una planilla.",
+        "¿De quién es el código? Que quede escrito, sea cual sea la respuesta.",
+        "¿Qué pasa si dejo de pagar? El sistema puede seguir andando, quedar en solo lectura o apagarse.",
+        "¿Cómo se cotiza un cambio? Cuando empieces a usarlo vas a querer ajustar cosas."
+      ]
+    },
+    {
+      "title": "Cómo lo hacemos en ShippersLab",
+      "paragraphs": [
+        "No publicamos una tarifa. Escuchamos cómo trabajás, escribimos qué entra, qué queda afuera y cuánto sale, y lo acordamos antes de arrancar. Hablás con las personas que construyen y cada semana ves avances.",
+        "Si ya tenés servidor, dominio o la API de WhatsApp, los usamos. Si no, los gestionamos y te cobramos el costo más la gestión. El mantenimiento y la capacitación son opcionales. Si el error es del sistema que construimos, lo corregimos nosotros.",
+        "Podés ver qué incluye nuestro servicio de [sistemas de gestión](/sistemas-de-gestion), de [integraciones](/integraciones) y de [agentes de IA](/bots-con-ia)."
+      ],
+      "link": {
+        "label": "Todavía no sé si necesito un sistema",
+        "href": "/articulos/excel-o-sistema-de-gestion"
+      }
+    }
+  ],
+  "checklist": {
+    "title": "Checklist para comparar",
+    "intro": "Con los presupuestos en la mano, repasá:",
+    "items": [
+      "Todos respondieron la misma ficha.",
+      "Todos dicen qué queda afuera.",
+      "Sumé los costos que se repiten durante un año.",
+      "Sé qué pasa con mis datos si cambio de proveedor.",
+      "Sé cuándo voy a ver funcionando la primera parte."
+    ],
+    "closing": "Si un precio es mucho más bajo que el resto, leé primero su lista de exclusiones."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Por qué no publican precios?",
+        "answer": "Porque ordenar un stock y sumar pedidos, caja y permisos son trabajos de tamaños muy distintos. El número sale del alcance escrito."
+      },
+      {
+        "question": "¿Me conviene un programa ya hecho?",
+        "answer": "Si cubre tu día a día y tu equipo lo usa sin una planilla al lado, sí. El desarrollo a medida tiene sentido cuando tus reglas no entran en ningún programa."
+      },
+      {
+        "question": "¿Qué pasa con los datos que les muestro?",
+        "answer": "Son confidenciales. Los usamos para construir el sistema y, si contratás mantenimiento, para mantenerlo."
+      },
+      {
+        "question": "¿Qué es un sistema de gestión a medida?",
+        "answer": "Un programa construido alrededor de cómo trabaja tu negocio, que junta en un lugar lo que hoy está repartido en planillas, chats y programas sueltos."
+      },
+      {
+        "question": "¿Se puede pagar por etapas?",
+        "answer": "Sí. Se define una primera etapa con su precio y las siguientes se deciden cuando ya la estás usando."
+      }
+    ]
+  }
+}

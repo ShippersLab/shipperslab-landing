@@ -3,7 +3,6 @@ export const site = {
   url: "https://www.shipperslab.tech",
   emails: {
     contact: "hola@shipperslab.tech",
-    events: "eventos@shipperslab.tech",
   },
   calUrl: "https://cal.com/shipperslab/hablemos",
   whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER,

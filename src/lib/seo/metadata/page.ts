@@ -12,6 +12,10 @@ type PageMetadataInput = {
   lang: Locale;
 };
 
+export function brandTitle(title: string) {
+  return `${title} · ${site.name}`;
+}
+
 const IMAGES = [{ url: `${site.url}/opengraph-image.jpg`, width: 1200, height: 630 }];
 
 function alternateOpenGraphLocales(lang: Locale) {
@@ -20,7 +24,7 @@ function alternateOpenGraphLocales(lang: Locale) {
 
 export function buildPageMetadata({ title, description, path, lang }: PageMetadataInput): Metadata {
   const url = localizedUrl(path, lang);
-  const fullTitle = `${title} | ${site.name}`;
+  const fullTitle = brandTitle(title);
 
   return {
     title,
@@ -41,6 +45,8 @@ export function buildPageMetadata({ title, description, path, lang }: PageMetada
     },
     twitter: {
       card: "summary_large_image",
+      site: site.social.xHandle,
+      creator: site.social.xHandle,
       title: fullTitle,
       description,
       images: IMAGES,
@@ -53,6 +59,8 @@ export function buildHomeMetadata(lang: Locale): Metadata {
   const url = localizedUrl("/", lang);
 
   return {
+    title: { absolute: title },
+    description,
     alternates: {
       canonical: url,
       languages: languageAlternates("/"),

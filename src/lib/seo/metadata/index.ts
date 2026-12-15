@@ -3,10 +3,11 @@ import type { Metadata } from "next";
 import { openGraphLocales, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
 import { localizedUrl } from "@/i18n/paths";
+import { brandTitle } from "@/lib/seo/metadata/page";
 import { site } from "@/lib/site";
 
 export function buildRootMetadata(lang: Locale): Metadata {
-  const { title, description, keywords } = getMessages(lang).seo.home;
+  const { title, description } = getMessages(lang).seo.home;
   const alternateLocale = Object.values(openGraphLocales).filter(
     (locale) => locale !== openGraphLocales[lang],
   );
@@ -15,11 +16,10 @@ export function buildRootMetadata(lang: Locale): Metadata {
     metadataBase: new URL(site.url),
     title: {
       default: title,
-      template: `%s | ${site.name}`,
+      template: brandTitle("%s"),
     },
     description,
     applicationName: site.name,
-    keywords,
     authors: [{ name: site.name, url: site.url }],
     creator: site.name,
     publisher: site.name,

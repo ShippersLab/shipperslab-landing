@@ -1,4 +1,4 @@
-export function singleLine(text: string) {
+function singleLine(text: string) {
   return text.replace(/\s*\n\s*/g, " ");
 }
 

@@ -2,63 +2,40 @@
   "common": {
     "opensNewTab": "abre en una pestaña nueva",
     "zoomImage": "Ampliar imagen",
-    "closeImage": "Cerrar imagen"
-  },
-  "site": {
-    "name": "ShippersLab"
+    "closeImage": "Cerrar imagen",
+    "loading": "Cargando",
+    "playVideo": "Reproducir",
+    "pauseVideo": "Pausar",
+    "unmuteVideo": "Activar sonido",
+    "muteVideo": "Silenciar"
   },
   "seo": {
     "home": {
-      "title": "ShippersLab | Software a medida para pymes y comercios",
-      "description": "Sistemas de gestión, integraciones, bots de WhatsApp y webs a medida para pymes y comercios. Charla gratis de 30 minutos.",
-      "keywords": [
-        "software a medida",
-        "software a medida para pymes",
-        "sistema de gestión a medida",
-        "sistema de stock",
-        "sistema de turnos",
-        "bots con IA para negocios",
-        "agentes de IA",
-        "integraciones",
-        "desarrollo web para comercios",
-        "catálogo con pedido por WhatsApp",
-        "desarrollo de software"
-      ]
-    },
-    "empecemos": {
-      "title": "Pedí presupuesto de software a medida",
-      "description": "Contanos qué te lleva tiempo o qué querés ordenar en tu negocio. Te respondemos con alcance y precio por escrito, después de una charla gratis de 30 minutos."
-    },
-    "eventos": {
-      "title": "Eventos para quienes construyen",
-      "description": "Workshops, build nights, demo nights y hackatones para gente que construye, empezando en Santa Fe. Todavía no hay fechas: escribinos a eventos@shipperslab.tech."
+      "title": "ShippersLab · Software a medida para tu negocio",
+      "description": "Sistemas de gestión, agentes de IA, automatizaciones, webs y productos a medida para pymes y comercios. Charla gratis de 30 minutos."
     },
     "notFound": {
-      "title": "Página no encontrada"
+      "title": "Página no encontrada",
+      "description": "La página que buscás no existe o cambió de dirección. Volvé al inicio de ShippersLab o recorré nuestros casos y artículos."
     }
   },
   "nav": {
     "services": "Servicios",
-    "events": "Eventos",
     "contact": "Hablemos",
+    "call": "Agenda una llamada",
     "skip": "Saltar al contenido",
     "casos": "Casos",
+    "nosotros": "Nosotros",
     "menuOpen": "Abrir menú",
     "menuClose": "Cerrar menú",
-    "menuLabel": "Menú",
-    "language": "Idioma"
+    "language": "Idioma",
+    "main": "Principal"
   },
   "hero": {
     "title": "Software a medida para tu negocio.",
-    "description": "Sistemas de gestión, webs, bots con IA e integraciones para pymes y comercios.",
-    "primaryCta": "Escribinos por WhatsApp",
-    "secondaryCta": "Ver casos",
-    "whatsappMessage": "Hola, quiero contarles sobre mi negocio",
-    "imageAlt": "Ilustración de una avenida monumental de Buenos Aires con el Obelisco en construcción, rodeado de andamios y grúas, en trazo naranja sobre fondo blanco"
+    "whatsappMessage": "Hola, quiero contarles sobre mi negocio"
   },
   "team": {
-    "title": "¿Quiénes somos?",
-    "description": "Somos un equipo de ingenieros y diseñadores de Argentina, con experiencia en empresas grandes.",
     "members": {
       "juani": {
         "role": "Cofundador · Ingeniería y producto",
@@ -68,299 +45,58 @@
         "role": "Cofundador · Ingeniería y diseño",
         "bio": "Diseña las pantallas y construye el sistema que hay detrás. Ingeniero de software e IA, con tiendas online, paneles de gestión y agentes de IA en su portfolio."
       }
-    },
-    "employersLine": "Y un equipo de ingenieros que trabajó en empresas como:",
-    "profileLink": "Ver perfil",
-    "profileLabel": "Ver perfil de {name}",
-    "coverAlt": "Foto de portada de {name}"
-  },
-  "services": {
-    "title": "Qué hacemos.",
-    "description": "Sistemas, webs, bots e integraciones para que tu negocio venda y atienda sin trabas.",
-    "eventopsPreviewAlt": "Captura de la página de inicio de EventOps",
-    "tuturneroPreviewAlt": "Captura de la página de inicio de Tuturnero",
-    "items": [
-      {
-        "id": "systems",
-        "title": "Sistemas de gestión a medida",
-        "description": "Dejá el Excel y manejá stock, pedidos y turnos en un solo lugar. Hicimos {EventOps} así, a medida de cómo trabaja cada negocio.",
-        "includes": ["Stock y pedidos", "Panel con tus números"],
-        "audience": "Pymes con stock y pedidos"
-      },
-      {
-        "id": "presence",
-        "title": "Webs, turneros y catálogos",
-        "description": "Que tus clientes te encuentren, reserven y te pidan sin vueltas. Armamos tu web, tu catálogo con pedidos por WhatsApp o tu turnero, como {Tuturnero}, de ShippersLab.",
-        "includes": ["Turnos online", "Catálogo con pedidos por WhatsApp"],
-        "audience": "Comercios y emprendedores"
-      },
-      {
-        "id": "bots",
-        "title": "Bots y agentes de IA",
-        "description": "Atendé a toda hora sin estar pegado al celular. Un bot en WhatsApp toma pedidos, agenda turnos y te avisa cuando hace falta una persona.",
-        "includes": ["Pedidos y turnos automáticos", "Aviso cuando entra una persona"],
-        "audience": "Negocios con muchas consultas"
-      },
-      {
-        "id": "integrations",
-        "title": "Integraciones con lo que ya usás",
-        "description": "Cargás algo una vez y aparece donde tiene que estar, sin cambiar de herramientas. Conectamos WhatsApp, planillas y facturación.",
-        "includes": [
-          "WhatsApp y planillas conectados",
-          "Facturación sin carga doble",
-          "[Desarrollo en Tiendanube](/integraciones/tiendanube)"
-        ],
-        "audience": "Equipos con varias herramientas"
-      }
-    ],
-    "casesCta": "Ver casos",
-    "moreCta": "Ver más"
-  },
-  "faq": {
-    "label": "Preguntas frecuentes",
-    "title": "Lo que nos preguntan antes de escribir.",
-    "description": "Lo que más nos preguntan, en pocas líneas.",
-    "help": {
-      "title": "¿Te quedó alguna duda?",
-      "description": "Escribinos y te responde alguien del equipo.",
-      "cta": "Agendanos una llamada"
-    },
-    "items": [
-      {
-        "question": "¿Cuánto cuesta?",
-        "answer": "Depende de qué haya que resolver. Después de la primera charla te mandamos el precio por escrito, antes de arrancar."
-      },
-      {
-        "question": "¿Cuánto tarda?",
-        "answer": "Depende del alcance. La fecha de entrega va en la propuesta por escrito, y mientras tanto ves avance cada semana."
-      },
-      {
-        "question": "¿Qué pasa con lo que ya usamos?",
-        "answer": "Partimos de ahí. Si tus planillas, tu facturación o tu WhatsApp te sirven, los conectamos en lugar de reemplazarlos."
-      },
-      {
-        "question": "¿Hay que cambiar todo el sistema?",
-        "answer": "No necesariamente. Muchas veces alcanza con resolver una parte, como el stock, los turnos o una integración. Lo vemos en la primera charla."
-      },
-      {
-        "question": "No sé qué necesito, ¿igual podemos hablar?",
-        "answer": "Sí. Contanos qué te lleva tiempo o qué se te escapa, y vemos juntos por dónde empezar."
-      }
-    ]
+    }
   },
   "cta": {
     "title": "Pegá el salto.",
-    "description": "Dejá el Excel y el WhatsApp desordenado. Te armamos el sistema que tu negocio necesita.",
+    "description": "Hablás directo con los ingenieros que construyen tu proyecto. Arrancamos con una llamada gratis de 30 minutos.",
     "button": "Hablemos"
   },
   "contact": {
-    "links": {
-      "whatsapp": "WhatsApp"
-    },
     "form": {
       "whatsappMessage": "Hola, quiero contarles un problema de mi negocio."
     }
   },
-  "onboarding": {
-    "title": "Empecemos.",
-    "description": "Tres pasos, menos de un minuto. Te respondemos para coordinar una charla.",
-    "stepsLabel": "Pasos del formulario",
-    "steps": ["Vos", "Contacto", "Tu problema"],
-    "fields": {
-      "name": "Nombre",
-      "namePlaceholder": "Tu nombre",
-      "company": "Negocio o empresa (opcional)",
-      "companyPlaceholder": "Nombre de tu negocio",
-      "email": "Email",
-      "emailPlaceholder": "vos@negocio.com",
-      "whatsapp": "WhatsApp (opcional)",
-      "whatsappPlaceholder": "+54 9 342 ...",
-      "needs": "¿Qué necesitás?",
-      "stage": "¿Cómo lo resuelven hoy?",
-      "message": "Contanos qué querés resolver",
-      "messagePlaceholder": "Ej: controlar el stock y la caja, ordenar los turnos o armar un catálogo para vender por WhatsApp."
-    },
-    "needs": {
-      "systems": "Sistema de gestión",
-      "integrations": "Conectar lo que ya uso",
-      "bots": "Bot o agente de IA",
-      "presence": "Web, turnero o catálogo",
-      "unsure": "No sé todavía"
-    },
-    "stages": {
-      "idea": "Hoy lo hacemos a mano",
-      "existing": "Ya tenemos un sistema y queremos mejorarlo"
-    },
-    "actions": {
-      "back": "Atrás",
-      "next": "Siguiente",
-      "submit": "Enviar",
-      "sending": "Enviando...",
-      "call": "Agendá una llamada"
-    },
-    "errors": {
-      "nameRequired": "Contanos cómo te llamás.",
-      "nameInvalid": "Escribí tu nombre real, con al menos 2 letras.",
-      "emailRequired": "Necesitamos un email para responderte.",
-      "emailInvalid": "Revisá el email, parece incompleto. Ej: vos@empresa.com.",
-      "whatsappInvalid": "Revisá el número. Incluí el código de área, ej: +54 9 342 555 1234.",
-      "messageRequired": "Contanos en una línea qué buscás.",
-      "messageTooShort": "Contanos un poco más, con al menos 15 caracteres.",
-      "messageInvalid": "Contanos con tus palabras qué necesitás resolver."
-    },
-    "error": "No se pudo enviar. Probá de nuevo o escribinos a hola@shipperslab.tech.",
-    "alternative": "¿Preferís un mail? Escribinos a",
-    "success": {
-      "title": "Listo.",
-      "description": "Te escribe alguien del equipo para coordinar una charla.",
-      "cta": "Volver al inicio"
-    },
-    "confirmation": {
-      "subject": "Recibimos tu mensaje | ShippersLab",
-      "greeting": "Hola {name},",
-      "body": "Gracias por escribirle a ShippersLab. Ya nos llegó lo que nos contaste sobre tu negocio y alguien del equipo te va a responder para coordinar una charla.",
-      "followUp": "Si querés sumar algo más, respondé este mail y le llega al mismo equipo.",
-      "signature": "El equipo de ShippersLab"
-    },
-    "stepCompleted": "Completado",
-    "stepLabel": "{title}, paso {step} de {total}",
-    "stepAnnouncement": "Paso {step} de {total}: {title}"
-  },
   "footer": {
-    "tagline": "Sistemas, webs, bots e integraciones para pymes y comercios. Un equipo chico de Argentina.",
+    "tagline": "Diseñamos y construimos sistemas de gestión, integraciones, bots y webs para pymes y comercios. Ingenieros y diseñadores de Argentina.",
+    "call": "Agendá una llamada",
     "legal": "Hecho en Argentina.",
     "servicesTitle": "Servicios",
     "exploreTitle": "Explorar",
-    "links": {
-      "sistemas-de-gestion": "Sistemas de gestión",
-      "pedidos": "Sistema de gestión de pedidos",
-      "webs-y-catalogos": "Webs y catálogos",
-      "bots-con-ia": "Bots con IA",
-      "integraciones": "Integraciones",
-      "tiendanube": "Desarrollo en Tiendanube",
-      "casos": "Casos",
-      "eventos": "Eventos",
-      "empecemos": "Empecemos",
-      "como-trabajamos": "Cómo trabajamos",
-      "blog": "Blog"
-    }
-  },
-  "events": {
-    "title": "Eventos para toda la comunidad",
-    "description": "Networking, demos de proyectos, charlas y hackathons abiertos a todos. Arrancamos en Santa Fe.",
-    "formats": [
-      {
-        "title": "Workshops",
-        "description": "Talleres prácticos donde se arma algo paso a paso, con gente de la zona que ya lo hizo."
-      },
-      {
-        "title": "Build nights",
-        "description": "Una noche, mesas compartidas y cada uno con lo suyo. Venís con algo a medias y te vas con algo más cerca de salir."
-      },
-      {
-        "title": "Demo nights",
-        "description": "Noches para mostrar lo que estás armando, tus proyectos propios, y recibir feedback de gente que también construye."
-      },
-      {
-        "title": "Hackatones",
-        "description": "Un fin de semana para formar equipos, armar algo desde cero y mostrarlo el domingo."
-      },
-      {
-        "title": "Café y networking",
-        "description": "Un rato para charlar con gente que construye cosas, sin agenda ni corbata."
-      }
-    ],
-    "formatsTitle": "Lo que nos gustaría armar.",
-    "formatsDescription": "Todavía no hay fechas. Estas son las ideas de eventos que queremos organizar.",
-    "formatSoon": "Próximamente",
-    "sponsorTitle": "Buscamos partners",
-    "sponsorDescription": "Queremos armar estos eventos junto a empresas y personas que quieran sumarse. No hace falta ser una marca grande: estas son algunas formas de ayudar, y si se te ocurre otra, también suma.",
-    "sponsorWays": [
-      {
-        "title": "Venues",
-        "description": "Una oficina, un cowork o cualquier espacio donde juntarnos. Si alguien viaja, un lugar donde quedarse también suma."
-      },
-      {
-        "title": "Sponsors",
-        "description": "Créditos, herramientas o premios para los proyectos y la gente que participa."
-      },
-      {
-        "title": "Una mano organizando",
-        "description": "Difusión, logística o tiempo para que cada evento salga bien."
-      },
-      {
-        "title": "Comida y café",
-        "description": "Café, comida, merch o lo que quieras ofrecer en el evento."
-      }
-    ],
-    "cta": "Enviar un mensaje",
-    "gallery": {
-      "title": "Así se va a ver.",
-      "description": "Un primer vistazo a la identidad que vamos a llevar a los eventos.",
-      "items": [
-        {
-          "image": "/mockups/coffee.webp",
-          "imageAlt": "Vaso de café con la identidad de ShippersLab",
-          "caption": "Café",
-          "label": "Mockup"
-        },
-        {
-          "image": "/mockups/totebag.webp",
-          "imageAlt": "Tote bag con la identidad de ShippersLab",
-          "caption": "Tote bag",
-          "label": "Mockup"
-        },
-        {
-          "image": "/mockups/sticker.webp",
-          "imageAlt": "Stickers con la identidad de ShippersLab",
-          "caption": "Stickers",
-          "label": "Mockup"
-        },
-        {
-          "image": "/mockups/poster.webp",
-          "imageAlt": "Afiche de ShippersLab pegado en la calle",
-          "caption": "Afiche",
-          "label": "Mockup"
-        }
-      ]
-    }
+    "contactTitle": "Contacto",
+    "message": "Mandanos un mensaje"
   },
   "notFound": {
     "title": "404",
-    "description": "Esta página no existe. A lo mejor esto se shippeó y no te enteraste.",
+    "description": "Esta página no existe o se movió de lugar. Volvé al inicio para seguir desde ahí.",
     "cta": "Volver al inicio"
   },
   "casos": {
-    "metaTitle": "Casos de software: Tuturnero, EventOps y Estacionar",
-    "metaDescription": "Casos de ShippersLab: Tuturnero, de ShippersLab, turnero online para canchas y profesionales; EventOps, el sistema de gestión en producción para empresas de eventos; y Estacionar, el branding de un marketplace de cocheras.",
-    "title": "Últimos proyectos.",
-    "description": "Una selección de lo que construimos y tenemos en producción.",
+    "metaTitle": "Casos de software: productos que construimos",
+    "metaDescription": "Conocé nuestros productos propios: Tuturnero, turnero online; EventOps, gestión para empresas de eventos; y Estacionar, aún sin publicar.",
+    "title": "En qué trabajamos.",
+    "description": "Productos propios y empresas que ayudamos a crecer con software, IA y diseño.",
     "soon": {
       "title": "Acá va tu caso.",
       "description": "Estamos sumando los proyectos que hacemos con nuestros clientes. El próximo puede ser el tuyo."
     },
     "eventops": {
-      "category": "Sistemas de gestión · Empresas de eventos",
       "heroAlt": "Captura de la página de inicio de EventOps",
       "title": "EventOps",
-      "summary": "Calendario, personal y finanzas de tu empresa de eventos.",
-      "tags": ["Gestión de eventos", "B2B"],
-      "metaTitle": "EventOps: sistema de gestión para eventos",
-      "metaDescription": "EventOps reúne calendario, clientes, personal y finanzas de una empresa de eventos en un solo sistema. Producto propio de ShippersLab, en producción.",
+      "metaTitle": "EventOps",
+      "metaDescription": "EventOps junta calendario, clientes, personal y finanzas de tu empresa de eventos en un solo sistema. Producto propio de ShippersLab, en producción.",
       "visitLabel": "Probar EventOps",
       "galleryTitle": "Galería",
       "galleryAlts": [
-        "Página de inicio de EventOps",
-        "Calendario de EventOps",
-        "Listado de eventos de EventOps",
-        "Listado de clientes de EventOps",
-        "Listado de personal de EventOps",
-        "Panel de finanzas de EventOps"
+        "Inicio de EventOps con el calendario mensual del sistema",
+        "Calendario de EventOps con las etapas de un casamiento: visita técnica, montaje, evento y desmontaje",
+        "Personal de EventOps: quién trabaja en cada etapa, cuánto cobra y el estado de pago, con aviso de superposición",
+        "Finanzas de EventOps: seña y cuotas cobradas y pendientes junto al presupuesto del evento",
+        "Presupuesto, proforma y recibo en PDF generados por EventOps con el logo de la productora",
+        "Seguridad en EventOps: copia diaria, permisos por página e historial de cambios"
       ],
-      "eyebrow": "Producto propio",
-      "lead": "El calendario, los clientes, el personal y las finanzas de tu empresa de eventos en un solo lugar. Es un producto propio de ShippersLab, está en producción y lo usan empresas de eventos todos los días.",
+      "lead": "El sistema de gestión para empresas de eventos: calendario, clientes, personal y finanzas en un solo lugar.",
       "backLabel": "Todos los casos",
-      "factsLabel": "Datos del proyecto",
       "facts": [
         {
           "label": "Proyecto",
@@ -381,72 +117,72 @@
       ],
       "sections": [
         {
-          "title": "Por qué lo hicimos.",
+          "title": "Por qué lo construimos",
           "body": [
-            "Las empresas de eventos coordinan fechas, personal y cobros con planillas y mensajes. Vimos que eso no escala y armamos un sistema desde su forma de trabajar.",
-            "Lo ofrecemos como producto propio, para que cualquier empresa de eventos pueda ordenarse sin encargar un desarrollo a medida."
+            "Una empresa de eventos vive de coordinar: fechas, montajes, personal, señas y cuotas. Casi todas lo resuelven con planillas y grupos de WhatsApp, y eso aguanta hasta que llega la temporada alta.",
+            "Lo construimos para dueños y encargados de operaciones que necesitan saber qué pasa esta semana, quién trabaja en cada fecha y cuánto falta cobrar, sin preguntarle a nadie."
           ]
         },
         {
-          "title": "El problema.",
+          "title": "El problema",
           "body": [
-            "Una empresa de eventos maneja fechas, equipos, clientes y pagos al mismo tiempo. Con todo repartido en planillas y mensajes, se pisan dos eventos, falta personal y nadie sabe cuánto entró y cuánto falta cobrar.",
-            "Si todavía lo resolvés con planillas, leé [cómo organizar una empresa de eventos](/blog/como-organizar-una-empresa-de-eventos)."
+            "Con la operación repartida en planillas y mensajes, los errores llegan en el peor momento: dos eventos en la misma fecha, un montaje sin gente o una cuota que nadie cobró. Cada dato se copia a mano de un lado a otro y nadie tiene la foto completa del mes.",
+            "Si hoy lo resolvés con planillas, empezá por [cómo decidir entre Excel y un sistema](/articulos/excel-o-sistema-de-gestion)."
           ]
         },
         {
-          "title": "Qué construimos.",
+          "title": "Qué construimos",
           "body": [
-            "EventOps junta toda la operación en un solo sistema. Cada evento tiene su cliente, su equipo y su plata, y el calendario muestra de un vistazo qué hay que hacer y cuándo.",
-            "Todo el equipo ve siempre la misma información, sin copiar nada de una planilla a otra."
+            "Un sistema donde cada evento junta su cliente, sus fechas, su equipo y su plata. Cargás el evento una sola vez, con la visita técnica, el montaje, la prueba y el desmontaje, y el calendario muestra de un vistazo qué hay que hacer y cuándo.",
+            "El presupuesto sale en PDF con tu logo, el personal se asigna viendo quién está libre y los cobros se registran en pesos o dólares, con seña, cuotas y gastos. Para empezar sin cuenta, hay una [plantilla de presupuesto gratis](https://eventops.digital/plantilla-presupuesto-eventos) y una guía de [pago y asignación del personal](https://eventops.digital/gestion-de-personal)."
           ]
         },
         {
-          "title": "Cómo lo hicimos.",
+          "title": "Cómo lo hicimos",
           "body": [
-            "Lo diseñamos y lo desarrollamos nosotros, de la interfaz al sistema completo. Cada empresa entra con sus propios usuarios, que se invitan por email, y ve solo sus datos.",
-            "Hablamos seguido con quienes lo usan y cada mejora sale de lo que necesitan en su día a día."
+            "Producto, diseño e ingeniería en el mismo equipo, de la primera pantalla al sistema completo. Lo armamos como un sistema multiempresa: cada empresa entra con sus propios usuarios, invitados por email, y ve solo sus datos.",
+            "Hablamos seguido con quienes lo usan. Cada mejora sale de lo que necesitan en su día a día, y llega a producción sin esperar una versión grande."
           ]
         },
         {
-          "title": "Cómo se usa.",
+          "title": "Qué gana tu empresa",
           "body": [
-            "Cargás el evento una sola vez, con su cliente y sus fechas: visita técnica, montaje, prueba y desmontaje. Después armás el presupuesto, que sale en PDF con tu logo, y asignás al personal viendo quién está libre. Hay una [plantilla de presupuesto gratis](https://eventops.digital/plantilla-presupuesto-eventos) y una guía de [pago y asignación del personal](https://eventops.digital/gestion-de-personal).",
-            "Para cobrar, registrás la seña y las cuotas en pesos o dólares, junto con los gastos. El resumen mensual muestra lo que entró y lo que falta, y todo se exporta a CSV."
+            "Todo el equipo mira la misma información. Se terminan las fechas pisadas y las planillas copiadas a mano, y el resumen mensual muestra lo que entró y lo que falta cobrar.",
+            "Si necesitás llevar los números a otro lado, todo se exporta a CSV."
           ]
         },
         {
-          "title": "Dónde está hoy.",
-          "body": ["EventOps está en producción y lo usan empresas de eventos."]
+          "title": "Dónde está hoy",
+          "body": [
+            "EventOps está en producción y lo usan empresas de eventos. Lo seguimos mejorando con ellas, semana a semana."
+          ]
         }
       ],
       "productTitle": "Ordená tu empresa de eventos.",
       "productDescription": "Calendario, clientes, personal y finanzas en un solo sistema. Probalo con tu próximo evento.",
-      "productCta": "Probar EventOps"
+      "productCta": "Probar EventOps",
+      "videoLabel": "EventOps en uso: calendario, eventos, personal y finanzas"
     },
     "tuturnero": {
-      "category": "Turnero online · Canchas y profesionales",
       "heroAlt": "Captura de la página de inicio de Tuturnero",
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
-      "summary": "Turnero online para canchas y profesionales, de ShippersLab.",
-      "tags": ["Turnero online", "Canchas"],
-      "metaTitle": "Tuturnero, de ShippersLab: turnero online",
-      "metaDescription": "Tuturnero, de ShippersLab, es el turnero online para complejos con canchas y profesionales independientes en Argentina. El cliente reserva en tuturnero.app.",
+      "metaTitle": "Tuturnero",
+      "metaDescription": "Tuturnero es nuestro turnero online para canchas y profesionales en Argentina. Tus clientes reservan con un link o un QR, sin cuenta y sin comisión.",
       "visitLabel": "Probar Tuturnero",
       "galleryTitle": "Galería",
       "galleryAlts": [
-        "Página de inicio de Tuturnero",
-        "Tres pasos para crear la página en Tuturnero",
-        "Horarios de atención en Tuturnero",
-        "Pedidos de turnos en Tuturnero",
-        "Página de reservas de una cancha en Tuturnero",
-        "Funciones de la página de reservas en Tuturnero"
+        "Inicio de Tuturnero con la vista previa de una página de reservas",
+        "Los tres pasos para crear la página en Tuturnero: entrar con Google, marcar los horarios y compartir el link",
+        "Reserva de un turno por WhatsApp en Tuturnero",
+        "Configuración de los horarios de atención por día en Tuturnero",
+        "Pedidos de turnos pendientes y confirmados del día en Tuturnero",
+        "Página de reservas de un estudio de fotos, una de las variantes por rubro de Tuturnero",
+        "Planes de Tuturnero: Inicial gratis, Negocio, Pro y Cadena",
+        "Página de reservas de ShippersLab en Tuturnero con el calendario y los horarios libres de un día"
       ],
-      "eyebrow": "Producto propio",
-      "lead": "Tuturnero, de ShippersLab, es un turnero online para complejos con canchas y para profesionales independientes en Argentina. Armás la página, compartís el link y tus clientes reservan un horario libre sin crear una cuenta.",
+      "lead": "La página de turnos para canchas y profesionales. Tus clientes reservan con un link o un QR, sin cuenta y sin comisión.",
       "backLabel": "Todos los casos",
-      "factsLabel": "Datos del proyecto",
       "facts": [
         {
           "label": "Proyecto",
@@ -467,44 +203,37 @@
       ],
       "sections": [
         {
-          "title": "Por qué lo hicimos.",
+          "title": "Por qué lo construimos",
           "body": [
-            "Un complejo con canchas y un profesional que atiende con turnos suelen agendar por mensajes. Reservar una cancha de fútbol 5 o pádel, o un turno con un kinesiólogo, no debería depender de esa conversación.",
-            "Lo armamos en ShippersLab para que el negocio tenga su página de turnos sin encargar un desarrollo desde cero. Si lo que necesitás es una web o un turnero hecho para tu negocio, está en [webs, turneros y catálogos](/webs-y-catalogos)."
+            "Los complejos con canchas y los profesionales que atienden con turno suelen agendar por WhatsApp. Cada reserva es una charla: qué hay libre, a qué hora, confirmame.",
+            "Quisimos que reservar una cancha de pádel o un turno con el kinesiólogo tome un minuto y no dependa de que alguien conteste."
           ]
         },
         {
-          "title": "El problema.",
+          "title": "El problema",
           "body": [
-            "Cada turno es un intercambio: el cliente pregunta qué hay libre, alguien revisa la agenda, responde, confirma y anota. Si dos personas piden el mismo horario, una se queda sin turno.",
-            "En un complejo con varias canchas el cruce se nota más. Si la agenda vive en un chat, dos reservas pueden caer en la misma cancha. Para el negocio es tiempo. Para el cliente es esperar una respuesta."
+            "Con la agenda en un chat, el negocio pierde horas respondiendo y el cliente espera. Si dos personas piden el mismo horario, una se queda sin turno.",
+            "En un complejo con varias canchas el cruce se nota más: dos reservas pueden caer en la misma cancha a la misma hora."
           ]
         },
         {
-          "title": "Qué construimos.",
+          "title": "Qué construimos",
           "body": [
-            "Tuturnero le da a cada negocio una página con su marca, sus horarios y un link corto con QR. El cliente elige un horario libre, deja su nombre y reserva, sin crear una cuenta. Apenas lo pide, ese horario deja de estar disponible, y el negocio acepta o rechaza el pedido.",
-            "En canchas, la misma página puede listar fútbol 5, fútbol 7 y pádel, con turnos de 60 o 90 minutos. Se puede cerrar una cancha por un torneo y la página muestra solo lo que está libre. Google Calendar se conecta para que los turnos no se pisen. Si el turno es a distancia, el confirmado incluye un link de Meet. La página pública está en [tuturnero.app](https://tuturnero.app)."
+            "Una página de reservas con la marca del negocio, sus horarios y un link corto con QR. El cliente elige un horario libre, deja su nombre y reserva sin crear una cuenta. Ese horario se bloquea al instante y el negocio acepta o rechaza el pedido.",
+            "En canchas, la misma página lista fútbol 5, fútbol 7 y pádel, con turnos de 60 o 90 minutos, y se puede cerrar una cancha por un torneo. Mirá cómo se ve en [tuturnero.app](https://tuturnero.app)."
           ]
         },
         {
-          "title": "Cómo lo hicimos.",
+          "title": "Cómo lo hicimos",
           "body": [
-            "Lo diseñamos y lo construimos en ShippersLab, de la interfaz al sistema. Si sabés usar WhatsApp, sabés usar Tuturnero: entrás con Google, marcás los días y horarios, y la página ya se puede compartir.",
-            "Cada negocio define su semana, un horario distinto por día, feriados y vacaciones. El sistema evita la doble reserva solo. Lo que sumamos sale de lo que nos cuentan quienes ya lo usan."
+            "Producto, diseño e ingeniería en casa, con una regla: si sabés usar WhatsApp, sabés usar Tuturnero. Entrás con Google, marcás tus días y horarios, y la página ya se puede compartir.",
+            "Por detrás, el sistema evita la doble reserva solo, maneja un horario distinto por día, feriados y vacaciones, y se conecta con Google Calendar. Si el turno es a distancia, la confirmación incluye un link de Meet."
           ]
         },
         {
-          "title": "Cómo se usa.",
+          "title": "Qué gana el negocio",
           "body": [
-            "Creás la cuenta, subís el banner y la foto, y marcás los días y horarios de atención. Después compartís el link en Instagram, por WhatsApp o con el QR en el mostrador.",
-            "Si te piden un turno por teléfono, también lo podés cargar a mano. En una cancha, el cliente elige el espacio y la duración antes del horario."
-          ]
-        },
-        {
-          "title": "Dónde está hoy.",
-          "body": [
-            "Tuturnero está en producción. Ya lo usan negocios todos los días y seguimos mejorándolo con ellos.",
+            "Menos tiempo contestando mensajes y una agenda que se llena sola. El link va en la bio de Instagram, en WhatsApp o en un QR sobre el mostrador, y los turnos que entran por teléfono se cargan a mano en la misma agenda.",
             "Las reservas no tienen comisión."
           ]
         }
@@ -514,36 +243,12 @@
       "productCta": "Crear mi página"
     },
     "estacionar": {
-      "factsLabel": "Datos del proyecto",
-      "facts": [
-        {
-          "label": "Proyecto",
-          "value": "Producto propio"
-        },
-        {
-          "label": "Estado",
-          "value": "En desarrollo"
-        },
-        {
-          "label": "Servicio",
-          "value": "Marca, aplicación web y landing"
-        },
-        {
-          "label": "Tipo",
-          "value": "Marketplace"
-        }
-      ],
       "heroAlt": "Logo de Estacionar, un pin de mapa en espiral, sobre fondo amarillo",
       "title": "Estacionar",
-      "category": "Branding · Marketplace de estacionamiento",
-      "summary": "La identidad de un marketplace para alquilar y encontrar cocheras.",
-      "tags": ["Marketplace", "Branding"],
-      "metaTitle": "Estacionar: el marketplace de cocheras",
-      "metaDescription": "Estacionar conecta a quienes tienen una cochera sin usar con quienes buscan dónde estacionar. Producto propio de ShippersLab. Aún sin publicar.",
-      "eyebrow": "Producto propio",
-      "lead": "Un marketplace para alquilar la cochera que no usás o encontrar dónde estacionar en cualquier ciudad, incluso de vacaciones. Idea nuestra, diseñada y construida por nosotros.",
+      "metaTitle": "Estacionar",
+      "metaDescription": "Un marketplace de cocheras que ideamos y diseñamos: marca, web app y landing. Producto propio de ShippersLab, aún sin publicar.",
+      "lead": "Un marketplace para alquilar la cochera que no usás o encontrar dónde estacionar en cualquier ciudad. La idea, la marca, la web app y la landing son nuestras.",
       "backLabel": "Todos los casos",
-      "status": "En desarrollo. Aún sin publicar.",
       "images": [
         {
           "alt": "Logo de Estacionar sobre fondo amarillo"
@@ -557,1117 +262,322 @@
       ],
       "sections": [
         {
-          "title": "Por qué lo hicimos.",
+          "title": "La idea",
           "body": [
-            "Hay cocheras vacías y gente que da vueltas sin encontrar dónde estacionar. Las dos puntas existen en la misma ciudad y casi nunca se encuentran.",
-            "Se nos ocurrió a nosotros: algo así como Airbnb para estacionar. Lo tomamos como producto propio y lo hicimos en serio."
+            "Algo así como Airbnb para estacionar. En cada ciudad hay cocheras y espacios que pasan el día vacíos, y conductores dando vueltas para encontrar dónde dejar el auto.",
+            "Estacionar junta las dos puntas en un mismo lugar."
           ]
         },
         {
-          "title": "El problema.",
+          "title": "El problema",
           "body": [
-            "Quien tiene una cochera o un espacio sin usar no tiene un lugar simple donde alquilarlo. Quien maneja no sabe dónde hay lugar y pierde tiempo buscando.",
-            "Y si estás de vacaciones en otra ciudad, resolver dónde dejar el auto se vuelve un problema más."
+            "Quien tiene una cochera sin usar no tiene un lugar simple donde ofrecerla. Quien maneja no sabe dónde hay lugar hasta que llega.",
+            "Y de vacaciones, en una ciudad que no conocés, resolver dónde dejar el auto es una preocupación más."
           ]
         },
         {
-          "title": "Qué construimos.",
+          "title": "Qué construimos",
           "body": [
-            "Un marketplace con tres puntas en una misma plataforma. Los conductores buscan estacionamiento por ciudad y reservan el lugar. Los dueños de cocheras publican un espacio que no usan y lo alquilan.",
-            "Los estacionamientos comerciales también podían sumarse: nuestro plan era hablar con estacionamientos de distintas ciudades para que cargaran su perfil y sus precios."
+            "Un marketplace con dos tipos de lugares: cocheras de particulares y estacionamientos comerciales. El conductor busca por ciudad y reserva su lugar, también para cuando se va de vacaciones. El dueño publica el espacio que no usa y lo alquila.",
+            "Para sumar oferta, el plan era hablar con estacionamientos de distintas ciudades para que cargaran su perfil y sus precios."
           ]
         },
         {
-          "title": "Cómo lo hicimos.",
+          "title": "La marca",
           "body": [
-            "Lo hicimos de punta a punta nosotros: la marca, las redes sociales, una aplicación web y una landing page.",
-            "Pensamos los colores como el tránsito: señales, rutas y cocheras. Por eso elegimos amarillo y negro, una paleta que se ve de lejos. El logo es una P de parking combinada con un pin de mapa."
+            "La pensamos con el idioma del tránsito: señales, rutas y cocheras. De ahí el amarillo y el negro, una paleta que se lee de lejos y que cualquier conductor ya asocia con la calle.",
+            "El logo combina la P de parking con un pin de mapa, así el símbolo dice qué es y dónde está."
           ]
         },
         {
-          "title": "Dónde está hoy.",
+          "title": "Cómo lo hicimos",
           "body": [
-            "Estacionar todavía no está publicado. La marca está definida, las redes armadas, y la aplicación web y la landing construidas.",
-            "Seguimos pensándolo como producto propio."
+            "La llevamos de punta a punta nosotros: la identidad de marca, las redes sociales, una aplicación web y una landing page. Es el mismo recorrido que hacemos con un cliente, de la idea a algo que se puede mostrar y usar."
+          ]
+        },
+        {
+          "title": "Dónde está hoy",
+          "body": [
+            "Estacionar todavía no está publicado. La marca está definida, las redes están armadas, y la aplicación web y la landing están construidas."
           ]
         }
       ]
     },
     "ctaTitle": "¿Construimos algo juntos?",
     "ctaDescription": "Diseñamos y construimos productos como este de punta a punta. Contanos qué querés ordenar y te respondemos con alcance y precio por escrito.",
-    "ctaButton": "Contanos tu problema",
-    "ctaMore": "Ver más casos"
-  },
-  "servicePages": {
-    "relatedTitle": "Otros servicios.",
-    "sistemas-de-gestion": {
-      "navLabel": "Sistemas de gestión",
-      "metaTitle": "Sistema de gestión a medida para pymes",
-      "metaDescription": "Stock, pedidos, caja o turnos en un solo sistema armado para cómo trabaja tu pyme. Alcance y precio por escrito antes de arrancar. Pedí tu charla gratis.",
-      "h1": "Sistemas de gestión a medida.",
-      "lead": "Stock, pedidos, caja o turnos en un solo lugar, armado para cómo trabaja tu negocio. Dejá de pelearte con planillas que ya no dan abasto.",
-      "covers": {
-        "title": "Qué resolvemos.",
-        "body": "Un sistema pensado para tu operación: control de stock, pedidos, caja, turnos o lo que hoy se te escapa entre chats y planillas. Lo armamos alrededor de cómo trabaja tu equipo. Si estás pidiendo un presupuesto, leé [Cuánto cuesta un sistema de gestión a medida](/blog/cuanto-cuesta-un-sistema-de-gestion-a-medida).",
-        "items": [
-          {
-            "id": "stock",
-            "label": "Stock"
-          },
-          {
-            "id": "orders",
-            "label": "Pedidos",
-            "href": "/sistemas-de-gestion/pedidos"
-          },
-          {
-            "id": "cash",
-            "label": "Caja"
-          },
-          {
-            "id": "appointments",
-            "label": "Turnos"
-          }
-        ]
-      },
-      "example": {
-        "title": "Un ejemplo real: EventOps.",
-        "body": "Hicimos EventOps para empresas de eventos, un producto propio en producción. Cada evento se carga una vez y de ahí salen el calendario, el presupuesto, las señas y cuotas, los gastos y quién del equipo va a cada fecha.",
-        "link": {
-          "label": "Ver el caso de EventOps",
-          "href": "/casos/eventops"
-        },
-        "tabs": ["Calendario", "Presupuestos", "Personal"],
-        "alt": "Calendario de EventOps con la visita técnica, el montaje y la prueba de sonido de cada evento"
-      },
-      "audience": {
-        "title": "Para quién.",
-        "intro": "Para pymes con stock, pedidos o turnos que hoy se manejan con Excel, WhatsApp o un sistema viejo. Si sentís que perdés tiempo cargando lo mismo dos veces, arrancamos por ahí.",
-        "items": [
-          {
-            "id": "distributor",
-            "title": "Distribuidoras y mayoristas",
-            "body": "Los pedidos entran por WhatsApp y el stock vive en una planilla.",
-            "href": "/sistemas-de-gestion/pedidos"
-          },
-          {
-            "id": "appointments",
-            "title": "Negocios con turnos",
-            "body": "La agenda está en un cuaderno o en el teléfono de una persona."
-          },
-          {
-            "id": "events",
-            "title": "Empresas de eventos",
-            "body": "Fechas, personal y cobros repartidos entre chats y planillas."
-          }
-        ]
-      },
-      "examples": {
-        "title": "Cómo se ve en distintos negocios.",
-        "items": [
-          {
-            "title": "Distribuidora o mayorista",
-            "body": "Los pedidos llegan por WhatsApp, el stock se lleva en un Excel y nadie sabe bien qué hay en el depósito. Un sistema de stock y ventas puede descontar el stock cuando se confirma un pedido y mostrarte qué reponer antes de quedarte sin mercadería."
-          },
-          {
-            "title": "Negocio con turnos",
-            "body": "En un consultorio, un taller o un centro de estética, la agenda suele estar en un cuaderno o en el teléfono de una persona. Un sistema de turnos junta la agenda del equipo, el historial de cada cliente y lo cobrado en el día."
-          },
-          {
-            "title": "Empresa de eventos",
-            "body": "Fechas, personal y cobros repartidos entre chats y planillas. Es lo que resuelve EventOps: calendario con visita técnica, montaje y desmontaje, clientes con su historial, personal asignado por fecha y el resultado de cada mes."
-          }
-        ],
-        "tabsLabel": "Ejemplos por tipo de negocio"
-      },
-      "process": {
-        "title": "Cómo trabajamos y cómo se cotiza.",
-        "steps": [
-          {
-            "title": "Una charla de 30 minutos",
-            "body": "Qué se carga, quién lo carga y dónde se traba. Con eso sabemos por dónde empezar."
-          },
-          {
-            "title": "Un documento de alcance",
-            "body": "Qué entra, qué no, cuánto cuesta y cuándo está. Todo claro antes de arrancar."
-          },
-          {
-            "title": "Entregas parciales cada semana",
-            "body": "Si el sistema es grande, lo partimos y empezamos por lo que más te duele, como el stock o los pedidos. Cada semana ves una parte funcionando y la probás con tu equipo."
-          },
-          {
-            "title": "Puesta en marcha",
-            "body": "Lo ponemos en marcha con tu equipo y lo ajustamos con el uso real."
-          }
-        ],
-        "pricing": {
-          "label": "Precio y plazo",
-          "body": "Dependen de cuántas partes tenga el sistema y con qué hay que conectarlo. Si ya tenés hosting o servicios contratados, los usamos. Si no, nos encargamos nosotros y te cobramos su costo más la gestión."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Garantía",
-          "body": "Si aparece un error de nuestro lado, lo arreglamos dentro de la garantía."
-        },
-        {
-          "label": "Mantenimiento",
-          "body": "Opcional, para cambios y mejoras después del lanzamiento. Sin él, el proyecto sale más barato."
-        },
-        {
-          "label": "Tus datos",
-          "body": "Son confidenciales y solo los usamos para tu proyecto."
-        }
-      ],
-      "faq": {
-        "title": "Preguntas sobre sistemas de gestión.",
-        "items": [
-          {
-            "question": "¿Conviene un sistema a medida o uno enlatado?",
-            "answer": "Si un sistema enlatado se adapta a cómo trabajás, puede alcanzar. El sistema a medida tiene sentido cuando tu operación tiene pasos propios que los enlatados no contemplan, o cuando terminás usando tres programas y un Excel para cubrir lo que falta. En la primera charla te decimos qué nos parece más conveniente para tu caso."
-          },
-          {
-            "question": "Hoy manejo todo en Excel. ¿Qué pasa con esos datos?",
-            "answer": "Partimos de ahí. Pasamos tus planillas de productos, clientes o pedidos al sistema nuevo, y eso queda planificado en la propuesta. Si alguna planilla te sigue sirviendo, la podemos dejar conectada."
-          },
-          {
-            "question": "¿Mi equipo lo va a poder usar?",
-            "answer": "Lo armamos alrededor de cómo trabaja tu equipo, y lo prueban cada semana mientras se construye. Si querés, sumamos una capacitación para que todos lo usen desde el primer día."
-          },
-          {
-            "question": "¿De quién es el sistema y qué pasa con mis datos?",
-            "answer": "Tus datos son confidenciales y solo los usamos para tu proyecto. De quién es el código depende de si es un sistema a medida o un producto nuestro como EventOps, y lo dejamos por escrito en la propuesta antes de arrancar."
-          }
-        ]
-      },
-      "ctaTitle": "¿Tu operación ya no entra en una planilla?",
-      "ctaDescription": "Contanos cómo trabajan hoy. Arrancamos con una charla gratis de 30 minutos y te mandamos alcance y precio por escrito antes de empezar.",
-      "ctaButton": "Contanos tu problema"
-    },
-    "webs-y-catalogos": {
-      "navLabel": "Webs y catálogos",
-      "metaTitle": "Página web para comercios, turnos y catálogos",
-      "metaDescription": "Una página web para tu comercio, un turnero online o un catálogo con pedido por WhatsApp. Tus clientes te encuentran y te escriben. Pedí presupuesto.",
-      "h1": "Webs, turneros y catálogos.",
-      "lead": "Una web clara para tu negocio, un turnero online o un catálogo con pedido por WhatsApp. Tus clientes te encuentran, ven lo que ofrecés y te escriben.",
-      "covers": {
-        "title": "Qué resolvemos.",
-        "body": "Presencia digital concreta: una landing que explica qué hacés, un turnero para que agenden solos o un catálogo con pedido por WhatsApp. Para los turnos, armamos uno como [Tuturnero, de ShippersLab](/casos/tuturnero). Sin plataformas que se quedan con el margen ni plantillas que no se parecen a tu negocio. Si todavía no sabés si necesitás una web, leé [¿Tu negocio necesita una página web?](/blog/como-saber-si-tu-negocio-necesita-pagina-web).",
-        "items": [
-          {
-            "id": "web",
-            "label": "Web"
-          },
-          {
-            "id": "appointments",
-            "label": "Turnero"
-          },
-          {
-            "id": "catalog",
-            "label": "Catálogo"
-          },
-          {
-            "id": "whatsapp",
-            "label": "Pedido por WhatsApp"
-          }
-        ]
-      },
-      "audience": {
-        "title": "Para quién.",
-        "intro": "Para comercios y emprendedores que necesitan que los clientes los encuentren online, reserven un turno o pidan por WhatsApp sin dar mil vueltas.",
-        "items": [
-          {
-            "id": "store",
-            "title": "Comercios con productos",
-            "body": "Quieren mostrar el catálogo y recibir el pedido armado por WhatsApp."
-          },
-          {
-            "id": "appointments",
-            "title": "Negocios con turnos",
-            "body": "Peluquerías, consultorios o talleres que agendan por mensaje."
-          },
-          {
-            "id": "services",
-            "title": "Pymes de servicios",
-            "body": "Las recomiendan, el cliente las busca en Google y no encuentra nada."
-          }
-        ]
-      },
-      "examples": {
-        "title": "Qué le podemos armar a cada negocio.",
-        "items": [
-          {
-            "title": "Comercio con productos",
-            "body": "Un catálogo online con fotos, precios y un botón para pedir por WhatsApp. El pedido te llega armado, con productos y cantidades, y cerrás la venta en el chat como ya lo hacés."
-          },
-          {
-            "title": "Negocio con turnos",
-            "body": "En una peluquería, un consultorio o un taller, un turnero online deja que el cliente vea los horarios libres y reserve solo, a cualquier hora. Vos ves la agenda del día sin coordinar por mensaje."
-          },
-          {
-            "title": "Pyme de servicios",
-            "body": "Una página web que explica qué hacés, muestra trabajos y tiene un formulario o WhatsApp para pedir presupuesto. Es lo que encuentra quien te busca en Google después de que te recomendaron."
-          }
-        ],
-        "tabsLabel": "Ejemplos por tipo de negocio"
-      },
-      "process": {
-        "title": "Cómo trabajamos y cuánto cuesta.",
-        "steps": [
-          {
-            "title": "Una charla de 30 minutos",
-            "body": "Vemos qué querés que pase cuando alguien entra: que te escriba, que reserve o que pida. Con eso definimos qué páginas hacen falta."
-          },
-          {
-            "title": "Un documento de alcance",
-            "body": "Qué páginas y funciones entran, cuánto cuesta y cuándo está. Todo claro antes de arrancar."
-          },
-          {
-            "title": "Entregas parciales cada semana",
-            "body": "Cada semana ves una parte más de la web armada. Si necesitás ayuda con los textos, los escribimos con vos; las fotos conviene que sean tuyas, y si no tenés, se pueden generar con IA."
-          },
-          {
-            "title": "Puesta en marcha",
-            "body": "La publicamos en tu dominio con lo básico para que Google la entienda: título y descripción en cada página y carga rápida en el celular."
-          }
-        ],
-        "pricing": {
-          "label": "Precio y plazo",
-          "body": "Dependen de cuántas páginas y funciones lleve. Si ya tenés dominio y hosting, los usamos. Si no, los gestionamos nosotros y te cobramos su costo más la gestión."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Garantía",
-          "body": "Si aparece un error de nuestro lado, lo arreglamos dentro de la garantía."
-        },
-        {
-          "label": "Mantenimiento",
-          "body": "Opcional, para cambios y mejoras después del lanzamiento. Sin él, el proyecto sale más barato."
-        },
-        {
-          "label": "Tus datos",
-          "body": "Son confidenciales y solo los usamos para tu proyecto."
-        }
-      ],
-      "faq": {
-        "title": "Preguntas sobre webs, turneros y catálogos.",
-        "items": [
-          {
-            "question": "¿Puedo cambiar precios y productos yo solo?",
-            "answer": "Se puede sumar un panel para que edites precios, fotos y productos sin depender de nadie. Lo definimos en la propuesta según cuánto cambie tu catálogo."
-          },
-          {
-            "question": "¿Qué diferencia hay con armar una tienda en una plataforma?",
-            "answer": "Las plataformas de tienda online sirven si querés cobrar con carrito y envío automático. Si tus clientes ya te compran por WhatsApp, un catálogo con pedido por WhatsApp suele ser más simple: el cliente elige, te escribe con el pedido armado y vos seguís atendiendo como siempre. Te ayudamos a ver qué te conviene."
-          },
-          {
-            "question": "¿El turnero puede mandar recordatorios?",
-            "answer": "Se puede incluir. Recordatorios, cancelaciones y cambios de horario se definen en la propuesta según lo que necesite tu negocio."
-          },
-          {
-            "question": "¿La web va a aparecer en Google?",
-            "answer": "La armamos para que Google la pueda leer bien: cada página con su título, su descripción y contenido propio, y rápida en el celular. Aparecer arriba lleva tiempo y depende de cuánta gente busca lo que ofrecés. No prometemos posiciones."
-          },
-          {
-            "question": "Ya tengo una web vieja. ¿La rehacen o la arreglan?",
-            "answer": "Depende de cómo está hecha. La miramos, y si conviene mejorarla en lugar de arrancar de cero, te lo decimos en la propuesta."
-          }
-        ]
-      },
-      "ctaTitle": "¿Tus clientes no te encuentran online?",
-      "ctaDescription": "Contanos qué querés mostrar o vender. Te respondemos con alcance y precio por escrito.",
-      "ctaButton": "Contanos tu problema"
-    },
-    "bots-con-ia": {
-      "navLabel": "Bots con IA",
-      "metaTitle": "Bot de WhatsApp y agentes de IA para negocios",
-      "metaDescription": "Un bot o agente que atiende a toda hora por WhatsApp o tu web: toma pedidos, agenda turnos o responde consultas. Cuando hace falta una persona, te lo pasa.",
-      "h1": "Bots y agentes de IA.",
-      "lead": "Un bot o agente que atiende a toda hora por WhatsApp, tu web o donde estén tus clientes. Toma pedidos, agenda turnos o responde consultas. Cuando algo necesita a una persona, te lo pasa.",
-      "covers": {
-        "title": "Qué resolvemos.",
-        "body": "Las consultas repetidas que te comen el día: horarios, precios, stock, turnos disponibles. El bot responde lo que puede y te escala lo que no. IA donde paga, no de adorno.",
-        "items": [
-          {
-            "id": "questions",
-            "label": "Consultas"
-          },
-          {
-            "id": "orders",
-            "label": "Pedidos"
-          },
-          {
-            "id": "appointments",
-            "label": "Turnos"
-          },
-          {
-            "id": "handoff",
-            "label": "Derivación"
-          }
-        ]
-      },
-      "sections": [
-        {
-          "title": "Dónde vive.",
-          "body": "En WhatsApp, en tu web o en el canal donde ya te escriben. Se conecta con lo que ya usás: tu agenda, tu catálogo o tu planilla. No hace falta cambiar todo para empezar."
-        }
-      ],
-      "audience": {
-        "title": "Para quién.",
-        "intro": "Para negocios que reciben muchas consultas y no llegan a contestar a tiempo. Si tu equipo pierde horas en lo mismo todos los días, un bot bien armado libera esa carga.",
-        "items": [
-          {
-            "id": "store",
-            "title": "Comercios que venden por WhatsApp",
-            "body": "Las mismas preguntas de stock, precio y envío, todo el día."
-          },
-          {
-            "id": "appointments",
-            "title": "Negocios con turnos",
-            "body": "Coordinar cada turno por mensaje se lleva horas del equipo."
-          },
-          {
-            "id": "events",
-            "title": "Empresas de eventos",
-            "body": "Consultas por fechas y presupuestos que llegan fuera de horario."
-          }
-        ]
-      },
-      "examples": {
-        "title": "Qué puede hacer un bot en tu negocio.",
-        "items": [
-          {
-            "title": "Comercio que vende por WhatsApp",
-            "body": "Te preguntan todo el día si hay stock, cuánto sale y si hacen envíos. Un bot puede responder con tu catálogo y tus precios, tomar el pedido y pasártelo para cerrar el pago o coordinar la entrega."
-          },
-          {
-            "title": "Negocio con turnos",
-            "body": "El bot muestra los horarios libres, agenda el turno y lo confirma por WhatsApp. Si alguien pide algo fuera de lo común, te avisa para que contestes vos."
-          },
-          {
-            "title": "Empresa de eventos",
-            "body": "Llegan consultas por fechas y presupuestos fuera de horario. El bot pide los datos básicos, como fecha, lugar, cantidad de invitados y servicio, y te deja la consulta lista para cotizar."
-          }
-        ],
-        "tabsLabel": "Ejemplos por tipo de negocio"
-      },
-      "process": {
-        "title": "Cómo lo armamos y cómo se cotiza.",
-        "steps": [
-          {
-            "title": "Una charla de 30 minutos",
-            "body": "Miramos las consultas que te llegan hoy: cuáles se repiten, cuáles puede responder un bot y cuáles tienen que seguir pasando por una persona."
-          },
-          {
-            "title": "Un documento de alcance",
-            "body": "Qué hace el bot, de dónde saca la información y cuándo te deriva. Precio y plazo por escrito antes de arrancar."
-          },
-          {
-            "title": "Entregas parciales cada semana",
-            "body": "Cada semana probás el bot con tu equipo y ajustamos las respuestas. Habla con clientes recién cuando vos lo aprobás."
-          },
-          {
-            "title": "Puesta en marcha",
-            "body": "Lo conectamos a tu WhatsApp o a tu web y revisamos conversaciones reales para corregir lo que haga falta."
-          }
-        ],
-        "pricing": {
-          "label": "Precio y plazo",
-          "body": "Dependen del alcance. Un bot usa servicios externos, como la API de WhatsApp y un modelo de IA. Si ya tenés esas cuentas, las usamos. Si no, las gestionamos nosotros y te cobramos su costo más la gestión, que depende de cuántos mensajes maneje el bot."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Garantía",
-          "body": "Si aparece un error de nuestro lado, lo arreglamos dentro de la garantía."
-        },
-        {
-          "label": "Mantenimiento",
-          "body": "Opcional, para cambios y mejoras después del lanzamiento. Sin él, el proyecto sale más barato."
-        },
-        {
-          "label": "Tus datos",
-          "body": "Son confidenciales y solo los usamos para tu proyecto."
-        }
-      ],
-      "faq": {
-        "title": "Preguntas sobre bots y agentes de IA.",
-        "items": [
-          {
-            "question": "¿Funciona con mi número de WhatsApp actual?",
-            "answer": "Depende de cómo usás hoy ese número. Lo evaluamos en cada caso y te contamos las opciones antes de arrancar."
-          },
-          {
-            "question": "¿Y si el bot responde cualquier cosa?",
-            "answer": "El bot responde con la información que le damos: tus precios, tus horarios, tu catálogo. Si no sabe algo, lo dice y te pasa la conversación. Lo probás antes de que lo vean tus clientes."
-          },
-          {
-            "question": "¿Qué diferencia hay entre un bot y un agente de IA?",
-            "answer": "Un bot sigue un camino armado, con menú, opciones y respuestas fijas. Un agente de IA entiende lo que escribe el cliente con sus palabras y puede hacer cosas, como consultar tu stock o agendar un turno. Usamos IA donde ayuda a resolver la consulta, y un bot simple cuando alcanza."
-          },
-          {
-            "question": "¿Puedo ver las conversaciones y responder yo?",
-            "answer": "Se puede sumar según el proyecto, por ejemplo una bandeja para ver lo que habló el bot o una derivación directa a tu WhatsApp. Lo definimos en la propuesta."
-          },
-          {
-            "question": "¿Reemplaza a mi equipo de atención?",
-            "answer": "Se ocupa de las preguntas repetidas para que tu equipo atienda lo que necesita a una persona: un reclamo, una venta grande, un caso especial."
-          }
-        ]
-      },
-      "ctaTitle": "¿Te llegan las mismas preguntas todo el día?",
-      "ctaDescription": "Contanos qué consultas te comen tiempo. Te respondemos con alcance y precio por escrito.",
-      "ctaButton": "Contanos tu problema"
-    },
-    "integraciones": {
-      "navLabel": "Integraciones",
-      "metaTitle": "Integraciones: Tiendanube, Mercado Pago y ARCA",
-      "metaDescription": "Integraciones a medida con Mercado Pago, Tiendanube, facturación de ARCA, WhatsApp con IA y Google Sheets. Cargás el dato una vez. Alcance por escrito.",
-      "h1": "Integraciones a medida con lo que ya usás.",
-      "lead": "Conectamos Mercado Pago, Tiendanube, la facturación de ARCA, WhatsApp y tus planillas entre sí. Cargás algo una vez y aparece donde tiene que estar, sin tirar abajo lo que hoy te funciona.",
-      "covers": {
-        "title": "Qué resolvemos.",
-        "body": "Datos que viajan a mano de un lado a otro: un pedido que llega por WhatsApp y después cargás en la planilla, una venta que cobrás por un lado y facturás por otro. Unimos esas piezas para que el dato entre una sola vez y nadie tenga que copiarlo. Si vendés online, también hacemos [desarrollo en Tiendanube](/integraciones/tiendanube): migración desde WooCommerce, precios mayoristas y stock conectado.",
-        "items": [
-          {
-            "id": "whatsapp",
-            "label": "WhatsApp"
-          },
-          {
-            "id": "sheets",
-            "label": "Google Sheets"
-          },
-          {
-            "id": "mercadopago",
-            "label": "Mercado Pago"
-          },
-          {
-            "id": "tiendanube",
-            "label": "Tiendanube"
-          },
-          {
-            "id": "arca",
-            "label": "Facturación ARCA"
-          },
-          {
-            "id": "crm",
-            "label": "CRM"
-          }
-        ]
-      },
-      "tools": {
-        "title": "Con qué conectamos.",
-        "items": [
-          {
-            "id": "mercadopago",
-            "title": "Mercado Pago: cobros y conciliación",
-            "body": "Cada cobro que entra por Mercado Pago puede quedar registrado solo en tu planilla o sistema, con el pedido al que corresponde. Así la conciliación deja de ser revisar movimientos uno por uno a fin de mes, y ves enseguida qué está cobrado y qué falta."
-          },
-          {
-            "id": "tiendanube",
-            "title": "Tiendanube: stock y pedidos",
-            "body": "Si vendés online y en un local, el stock tiene que ser uno solo. Sincronizamos el inventario de Tiendanube con tu planilla o sistema y hacemos que cada pedido nuevo llegue a quien lo prepara, sin tener que entrar al panel a mirar. Para armar la tienda, migrar desde WooCommerce o configurar precios mayoristas, está el detalle en [desarrollo e integración con Tiendanube](/integraciones/tiendanube). Si el pedido del mayorista o de la distribuidora es el centro, y la tienda es un canal más, el circuito está en [sistema de gestión de pedidos](/sistemas-de-gestion/pedidos)."
-          },
-          {
-            "id": "arca",
-            "title": "Facturación electrónica de ARCA",
-            "body": "Conectamos tus ventas con los servicios de facturación electrónica de ARCA (ex AFIP) para que la factura salga sola cuando se confirma un cobro o un pedido. Vos definís las reglas: qué tipo de comprobante, a quién y en qué momento."
-          },
-          {
-            "id": "whatsapp",
-            "title": "Bot de WhatsApp con IA",
-            "body": "Un asistente en WhatsApp que responde consultas frecuentes, toma pedidos o turnos y los deja cargados donde corresponde. Cuando la conversación necesita una persona, la deriva. Lo armamos con tus respuestas y tus reglas, no con textos genéricos. Si ese pedido tiene que reservar stock y seguir hasta la factura, lo dejamos en un [sistema de gestión de pedidos](/sistemas-de-gestion/pedidos)."
-          },
-          {
-            "id": "sheets",
-            "title": "Google Sheets y CRM",
-            "body": "Si tu equipo trabaja en Google Sheets o en un CRM, lo usamos como centro: los pedidos, cobros y contactos de las otras herramientas llegan ahí ordenados, y los cambios que hacés ahí se reflejan donde haga falta."
-          }
-        ]
-      },
-      "process": {
-        "title": "Cómo trabajamos y cómo se cotiza.",
-        "steps": [
-          {
-            "title": "Una charla de 30 minutos",
-            "body": "Vemos por dónde viaja el dato hoy: dónde entra, dónde se copia a mano y dónde se pierde. Eso muestra qué conexión te ahorra más trabajo."
-          },
-          {
-            "title": "Un documento de alcance",
-            "body": "Qué se conecta, qué pasa si algo falla y qué hace falta de tu lado. Precio y plazo por escrito antes de arrancar."
-          },
-          {
-            "title": "Entregas parciales cada semana",
-            "body": "Conectamos cada herramienta por su API oficial y cada semana probás una parte andando con tus casos reales."
-          },
-          {
-            "title": "Puesta en marcha",
-            "body": "La dejamos funcionando con tu equipo. Cada integración avisa cuando algo no salió como debía."
-          }
-        ],
-        "pricing": {
-          "label": "Precio y plazo",
-          "body": "Cobramos un monto por la implementación según la complejidad de la integración y, una vez en marcha, una cuota de mantenimiento. Algunas herramientas cobran su propio uso: si ya tenés las cuentas, las usamos; si no, las gestionamos nosotros y te cobramos su costo."
-        }
-      },
-      "afterDelivery": [
-        {
-          "label": "Garantía",
-          "body": "Si una integración falla por un error nuestro, lo arreglamos dentro de la garantía."
-        },
-        {
-          "label": "Mantenimiento",
-          "body": "Cubre los ajustes cuando una herramienta externa cambia su forma de conectarse. Sin él, ese ajuste corre por tu cuenta."
-        },
-        {
-          "label": "Tus datos",
-          "body": "Son confidenciales y solo los usamos para tu proyecto."
-        }
-      ],
-      "faq": {
-        "title": "Preguntas sobre integraciones.",
-        "items": [
-          {
-            "question": "¿Con qué herramientas se pueden conectar?",
-            "answer": "WhatsApp, Google Sheets, Mercado Pago, Tiendanube, la facturación electrónica de ARCA y CRMs, entre otras herramientas que tengan una forma de conectarse desde afuera (una API). Si la tuya no la tiene, lo vemos en la charla y te decimos qué alternativas hay."
-          },
-          {
-            "question": "¿Pueden conectar la facturación electrónica de ARCA (ex AFIP)?",
-            "answer": "Sí. Conectamos tus ventas con ARCA para que cada factura salga sin cargarla a mano. En la charla vemos qué datos de tu cuenta hacen falta y te ayudamos a configurarlos."
-          },
-          {
-            "question": "¿Qué pasa si una integración falla?",
-            "answer": "Armamos cada integración para que avise cuando algo falla. Si el error es nuestro, lo arreglamos nosotros. Si una herramienta externa que elegiste cambia su forma de conectarse, el ajuste corre por tu cuenta, salvo que tengas contratado el mantenimiento."
-          },
-          {
-            "question": "¿Conviene esto o hacer un sistema nuevo?",
-            "answer": "Si lo que usás hoy te funciona y el problema es pasar datos a mano, conectar suele ser más rápido y más barato. Si las herramientas ya no te dan lo que necesitás, un sistema de gestión puede tener más sentido. Te lo decimos en la primera charla."
-          },
-          {
-            "question": "¿No lo puedo hacer yo con Zapier o Make?",
-            "answer": "Para conexiones simples, sí, y a veces es lo que te recomendamos. Cuando hay reglas propias de tu negocio, muchos pasos o mucho volumen, conviene algo armado a medida que puedas controlar."
-          }
-        ]
-      },
-      "ctaTitle": "¿Cargás lo mismo en tres lugares?",
-      "ctaDescription": "Contanos qué herramientas usás hoy. Te respondemos con alcance y precio por escrito.",
-      "ctaButton": "Contanos tu problema"
-    },
-    "processLink": "Ver cómo trabajamos"
-  },
-  "tiendanube": {
-    "navLabel": "Tiendanube",
-    "metaTitle": "Desarrollo y migración a Tiendanube",
-    "metaDescription": "Armamos tu tienda en Tiendanube: migrar de WooCommerce, precios mayoristas y stock conectado con tu sistema de gestión. Alcance y precio por escrito.",
-    "h1": "Desarrollo e integración con Tiendanube.",
-    "lead": "Migramos el catálogo desde WooCommerce, configuramos precios mayoristas y minoristas, y conectamos stock, facturación y medición. El dominio sigue siendo el tuyo.",
-    "covers": {
-      "title": "Qué resolvemos.",
-      "body": "Una tienda en WooCommerce que ya no aguanta, pedidos mayoristas que se arman a mano por WhatsApp o el stock cargado en dos lugares que nunca coinciden. Lo ordenamos en Tiendanube, con tu dominio y tu correo como están. Alcance y precio por escrito antes de arrancar.",
-      "items": [
-        {
-          "id": "catalog",
-          "label": "Catálogo"
-        },
-        {
-          "id": "wholesale",
-          "label": "Mayorista"
-        },
-        {
-          "id": "theme",
-          "label": "Tema"
-        },
-        {
-          "id": "stock",
-          "label": "Stock y precios"
-        },
-        {
-          "id": "arca",
-          "label": "Facturación ARCA"
-        },
-        {
-          "id": "measurement",
-          "label": "Medición"
-        },
-        {
-          "id": "domain",
-          "label": "Dominio y correo"
-        },
-        {
-          "id": "redirect",
-          "label": "Redirecciones 301"
-        }
-      ]
-    },
-    "tools": {
-      "title": "Cómo lo resolvemos.",
-      "items": [
-        {
-          "id": "stock",
-          "title": "Migrar WooCommerce a Tiendanube",
-          "body": "Tu catálogo pasa completo a Tiendanube: productos, precios, códigos, categorías e imágenes, con las variantes agrupadas por talle o color. Lo movemos con un script propio, y el historial de pedidos queda en WooCommerce salvo que lo sumemos al alcance. El paso a paso para no perder posicionamiento está en [Cómo migrar de WooCommerce a Tiendanube](/blog/como-migrar-de-woocommerce-a-tiendanube)."
-        },
-        {
-          "id": "wholesale",
-          "title": "Precios mayoristas",
-          "body": "Tus mayoristas inician sesión y ven su precio, con medios de pago y envío propios y un mínimo de compra. Lo armamos con la tabla mayorista nativa de Tiendanube."
-        },
-        {
-          "id": "theme",
-          "title": "Tema de la tienda",
-          "body": "Tu tienda se ve como tu marca, con un tema adaptado o uno hecho a medida. El checkout lo hospeda Tiendanube y no lo rediseñamos."
-        },
-        {
-          "id": "sync",
-          "title": "Sistema de gestión y facturación",
-          "body": "El stock y los precios minoristas se actualizan solos entre la tienda y sistemas como Tango o Contabilium. Cada venta se factura en ARCA con una app de facturación conectada a la tienda."
-        },
-        {
-          "id": "measurement",
-          "title": "Medición lista para pautar",
-          "body": "Llegás a la primera campaña sabiendo qué anuncio trae ventas. Conectamos el Pixel y la API de Conversiones de Meta, Google Analytics 4 y Merchant Center, y lo validamos con una compra de prueba."
-        },
-        {
-          "id": "domain",
-          "title": "Dominio, correo y redirecciones 301",
-          "body": "Tu dominio queda donde está y el correo sigue llegando, porque no tocamos sus registros. Cada URL vieja redirige a la nueva con un 301, así quien entra desde Google no cae en un error."
-        },
-        {
-          "id": "custom",
-          "title": "Cuándo conviene una tienda a medida",
-          "body": "Si el precio mayorista sale de tu sistema o el checkout necesita reglas que Tiendanube no permite, te conviene una tienda propia. La armamos como un [sistema de gestión a medida](/sistemas-de-gestion), sumando hosting y mantenimiento."
-        }
-      ]
-    },
-    "audience": {
-      "title": "Para quién.",
-      "intro": "Para comercios que ya venden online, o quieren empezar, y necesitan que la tienda acompañe cómo trabajan: con mayoristas, con un sistema de stock o con años de catálogo en WooCommerce.",
-      "items": [
-        {
-          "id": "store",
-          "title": "Comercios en WooCommerce",
-          "body": "La tienda creció y mantenerla se volvió un trabajo aparte."
-        },
-        {
-          "id": "distributor",
-          "title": "Mayoristas y distribuidoras",
-          "body": "Quieren vender online a su precio sin armar cada pedido por WhatsApp.",
-          "href": "/sistemas-de-gestion/pedidos"
-        },
-        {
-          "id": "sync",
-          "title": "Tiendas que ya usan Tiendanube",
-          "body": "El stock vive en otro sistema y se carga dos veces."
-        }
-      ]
-    },
-    "process": {
-      "title": "Cómo trabajamos y cómo se cotiza.",
-      "steps": [
-        {
-          "title": "Una charla de 30 minutos",
-          "body": "Vemos cómo vendés hoy: WooCommerce u otra tienda, si hay precios mayoristas, de qué sistema salen el stock y los precios, y quién administra el dominio y el correo."
-        },
-        {
-          "title": "Un documento de alcance",
-          "body": "Qué migra, qué plan de Tiendanube hace falta, qué se conecta y qué queda afuera. Precio y plazo por escrito antes de arrancar."
-        },
-        {
-          "title": "Entregas parciales cada semana",
-          "body": "Trabajamos sobre una tienda de prueba. Cada semana ves una parte andando: el catálogo cargado, el tema, la tabla mayorista o la sincronización, y la probás con productos reales."
-        },
-        {
-          "title": "Puesta en marcha",
-          "body": "Conectamos el dominio sin tocar el correo, cargamos las redirecciones y dejamos listos los medios de pago y los envíos: Envío Nube, retiro en el local o costos por zona. Cerramos con una compra de prueba para validar la medición."
-        }
-      ],
-      "pricing": {
-        "label": "Precio y plazo",
-        "body": "Dependen del tamaño del catálogo, de cuánto hay que ordenar variantes y categorías, del tema y de si hay que conectar un sistema de gestión. El plan de Tiendanube y las apps pagas se pagan aparte, directo a cada proveedor. Si el correo sigue en tu hosting actual, ese hosting se sigue pagando."
-      }
-    },
-    "afterDelivery": [
-      {
-        "label": "Garantía",
-        "body": "Si aparece un error de nuestro lado, lo arreglamos dentro de la garantía."
-      },
-      {
-        "label": "Mantenimiento",
-        "body": "Opcional, para cambios y para los ajustes cuando Tiendanube o una app conectada cambia su forma de conectarse. Sin él, ese ajuste corre por tu cuenta."
-      },
-      {
-        "label": "Tus datos",
-        "body": "Son confidenciales y solo los usamos para tu proyecto."
-      }
-    ],
-    "faq": {
-      "title": "Preguntas sobre desarrollo en Tiendanube.",
-      "items": [
-        {
-          "question": "¿Pueden migrar WooCommerce a Tiendanube?",
-          "answer": "Sí. Pasamos productos, precios, códigos, categorías e imágenes con un script propio. El historial de pedidos queda en WooCommerce salvo que lo sumemos al alcance. Las contraseñas de los clientes no pasan con este método, así que cada cliente crea su cuenta nueva."
-        },
-        {
-          "question": "¿Qué plan de Tiendanube necesito para precios mayoristas?",
-          "answer": "La tabla mayorista nativa está disponible desde el plan Impulso. Tiendanube actualiza sus planes, así que en el documento de alcance te decimos cuál conviene para tu tienda."
-        },
-        {
-          "question": "¿Se puede facturar en ARCA de forma automática?",
-          "answer": "Sí, con una app de facturación conectada a la tienda. Si cobrás con Pago Nube, hoy la facturación automática funciona solo con Facturante, y con otras apps la factura se hace a mano."
-        },
-        {
-          "question": "¿Hacen la integración de Tiendanube con un sistema de gestión?",
-          "answer": "Sí, cuando el sistema tiene una vía de conexión. El stock y los precios minoristas se sincronizan. Los precios mayoristas se cargan y se mantienen en la tienda."
-        },
-        {
-          "question": "¿Las redirecciones 301 cuidan el posicionamiento al migrar?",
-          "answer": "Sí. Llevan a quien entra desde Google, o desde un link viejo, a la URL nueva en lugar de a un error. Armamos el mapa de productos, categorías y páginas, y el dominio se mantiene."
-        },
-        {
-          "question": "¿Cuándo conviene una tienda a medida en lugar de Tiendanube?",
-          "answer": "Cuando el precio mayorista tiene que salir del sistema de gestión, o cuando el checkout necesita reglas que Tiendanube no permite. Si la plataforma cubre pagos, envíos, mayorista y facturación, Tiendanube suele ser el camino más corto."
-        }
-      ]
-    },
-    "ctaTitle": "¿Vas a vender con Tiendanube?",
-    "ctaDescription": "Contanos si venís de WooCommerce, si vendés a mayoristas y con qué sistema llevás el stock. Te respondemos con alcance y precio por escrito.",
     "ctaButton": "Contanos tu problema"
   },
-  "pedidos": {
-    "navLabel": "Pedidos",
-    "metaTitle": "Sistema de gestión de pedidos a medida",
-    "metaDescription": "Pedidos de mayoristas, listas de precios por cliente y stock en un solo sistema para fábricas y distribuidoras. Alcance y precio por escrito.",
-    "h1": "Sistema de gestión de pedidos para fábricas, distribuidoras y mayoristas",
-    "lead": "Cada pedido entra una vez, por WhatsApp, vendedor o web, y de ahí salen la preparación, el stock y la factura. Armado a cómo vendés hoy.",
-    "covers": {
-      "title": "Qué resolvemos.",
-      "body": "El pedido llega por WhatsApp, por mail o en un papel. Alguien lo carga en un Excel. El depósito no sabe qué preparar hasta que le avisan, y la factura se hace aparte, con los mismos datos otra vez. En el medio se pierde un bulto, se cobra un precio viejo o se promete mercadería que no está. Un sistema de gestión de pedidos junta esa cadena. Se arma a cómo vendés hoy, y se puede empezar por el tramo que más tiempo te come.",
-      "items": [
-        {
-          "id": "orders",
-          "label": "Pedidos"
-        },
-        {
-          "id": "wholesale",
-          "label": "Listas de precios"
-        },
-        {
-          "id": "stock",
-          "label": "Stock"
-        },
-        {
-          "id": "arca",
-          "label": "Facturación ARCA"
-        },
-        {
-          "id": "cash",
-          "label": "Cobranzas"
-        }
-      ]
-    },
-    "tools": {
-      "title": "Qué puede incluir tu sistema de pedidos.",
-      "intro": "Los módulos se eligen. Se arranca por el que más duele, casi siempre la carga o el stock, y el resto entra cuando ese tramo ya se usa. Lo que sigue se puede incluir, y cada módulo se elige por separado.",
-      "items": [
-        {
-          "id": "orders",
-          "title": "Carga de pedidos desde cualquier canal",
-          "body": "El pedido puede entrar por WhatsApp, por un vendedor en la calle, en el mostrador o en un portal web, y queda el mismo: cliente, productos y el precio que le corresponde. Si el pedido por WhatsApp termina en un chat que alguien copia a la planilla, el sistema puede dejarlo cargado sin esa segunda pasada. La carga desde el celular, para el vendedor en la calle, se puede definir en el alcance."
-        },
-        {
-          "id": "wholesale",
-          "title": "Listas de precios por cliente",
-          "body": "Cada cliente puede tener su lista: mayorista, minorista o un canal propio, con un mínimo de compra y con precio distinto si lleva bulto o unidad. Al cargar, el precio sale de esa lista. Si las listas viven en Excel, se puede incluir la importación para no tipearlas de a una."
-        },
-        {
-          "id": "status",
-          "title": "Estado de cada pedido",
-          "body": "Cada pedido recorre un estado: nuevo, en preparación, preparado y entregado. Ventas ve lo que entró, el depósito lo que hay que armar y administración lo que falta facturar o cobrar. El seguimiento muestra en qué está cada uno, y los perfiles se definen por área."
-        },
-        {
-          "id": "stock",
-          "title": "Stock reservado al confirmar",
-          "body": "Al confirmar, esa mercadería queda reservada y deja de estar disponible para el pedido siguiente. Si hay más de un depósito, el stock se puede llevar separado y el pedido descuenta del que corresponde. Las alertas de reposición avisan antes del faltante. Pedidos y stock quedan en un solo lugar."
-        },
-        {
-          "id": "cash",
-          "title": "Cuenta corriente y cobranzas",
-          "body": "Cada cliente tiene su saldo: qué pidió, qué se facturó y qué pagó. El cobro se puede anotar en la calle o cuando entra por Mercado Pago, y queda asignado a ese cliente."
-        },
-        {
-          "id": "production",
-          "title": "Del pedido a la producción",
-          "body": "En una fábrica que produce a pedido, confirmar puede abrir una orden de fabricación con la fecha comprometida. Para una fábrica, esta parte arranca desde esa orden de fabricación."
-        }
-      ],
-      "closing": "También se pueden evaluar para el alcance la preventa en el celular, las hojas de ruta del reparto, un portal para que el cliente arme su pedido e importar listas de precios desde Excel. Lo que entra se escribe en el alcance."
-    },
-    "connections": {
-      "title": "Conectado con lo que ya usás.",
-      "intro": "Lo que ya te sirve se queda, y el sistema se conecta con eso. Cada pieza, y el momento en que el dato tiene que pasar, está en [integraciones](/integraciones).",
-      "items": [
-        {
-          "id": "arca",
-          "title": "Facturación electrónica ARCA",
-          "body": "La factura puede salir al confirmar el pedido o al entregarlo. La facturación usa el cliente, los ítems y el precio que ya están cargados. Vos definís el momento y el tipo de comprobante."
-        },
-        {
-          "id": "mercadopago",
-          "title": "Mercado Pago",
-          "body": "El cobro que entra por Mercado Pago se puede asignar al pedido y a la cuenta del cliente. La conciliación deja de ser cruzar un extracto contra una planilla."
-        },
-        {
-          "id": "whatsapp",
-          "title": "WhatsApp",
-          "body": "Un bot puede tomar el pedido en el chat, con la lista de ese cliente, y dejarlo cargado. Si la conversación necesita a una persona, se la pasa. El bot se arma en [bots con IA](/bots-con-ia); el sistema de pedidos recibe el resultado."
-        },
-        {
-          "id": "portal",
-          "title": "Tienda online o portal B2B",
-          "body": "La venta online puede estar en Tiendanube, en otra plataforma o en un portal propio. Tiendanube es una opción cuando ya vendés ahí o cuando su checkout te alcanza: armar esa tienda está en [desarrollo en Tiendanube](/integraciones/tiendanube). Si el precio, el mínimo o el surtido no entran en una tienda ya armada, un portal propio se puede incluir como [web o catálogo](/webs-y-catalogos), atado al mismo pedido."
-        }
-      ]
-    },
-    "audience": {
-      "title": "Para quién.",
-      "intro": "Sirve cuando el pedido es el centro del día y hoy se desarma entre el chat, la planilla y el programa donde facturás. Se arma distinto según quién vende y cómo sale la mercadería.",
-      "items": [
-        {
-          "id": "distributor",
-          "title": "Distribuidoras con preventistas y reparto",
-          "body": "El preventista anota y a la noche alguien carga. El depósito arma tarde y el reparto sale con lo que alcanzó. Un sistema de pedidos para distribuidoras puede dejar el pedido cargado en la visita, con la lista de ese cliente. Si tenés reparto todos los días, como en una distribuidora de alimentos o de bebidas, se arma alrededor de esa recorrida."
-        },
-        {
-          "id": "store",
-          "title": "Mayoristas con mostrador y venta online",
-          "body": "En el mostrador se vende a un precio y online a otro, y el stock se entera tarde. Un sistema de gestión para mayoristas une los dos canales, cada uno con su lista. Mostrador y reparto usan el mismo pedido, y la factura puede emitirse al retirar o al despachar."
-        },
-        {
-          "id": "factory",
-          "title": "Fábricas que producen a pedido",
-          "body": "Hay una fecha comprometida y lo que hay que fabricar para cumplirla. Confirmar el pedido puede abrir la orden. El seguimiento muestra si esa fecha sigue en pie."
-        }
-      ]
-    },
-    "flow": {
-      "title": "Cómo se ve un pedido de punta a punta.",
-      "intro": "Este recorrido es un circuito de ejemplo, para ver las piezas en orden. El tuyo se escribe en el alcance, a partir de cómo trabajás hoy.",
-      "steps": [
-        {
-          "title": "Carga",
-          "body": "El pedido entra por el canal que uses y queda con el cliente, los productos y el precio de su lista. Si falta un dato o no se cumple el mínimo, se ve antes de mandarlo a preparar."
-        },
-        {
-          "title": "Preparación",
-          "body": "El depósito ve qué armar. Al confirmar, el stock de esos ítems queda reservado. Si no alcanza, el pedido lo muestra antes de prometer la entrega."
-        },
-        {
-          "title": "Entrega con factura ARCA",
-          "body": "Al entregar, o al confirmar si así lo dejás definido, sale la factura ARCA con los datos del pedido."
-        },
-        {
-          "title": "Cobranza",
-          "body": "El cobro se registra contra ese pedido y el saldo del cliente se actualiza. Lo que falta cobrar queda a la vista, sin reconstruirlo a fin de mes."
-        }
-      ]
-    },
-    "comparison": {
-      "title": "¿A medida o un sistema para distribuidoras enlatado?",
+  "nosotros": {
+    "metaTitle": "Nosotros: quiénes construyen tu software",
+    "metaDescription": "Ingenieros y diseñadores de Argentina. Hacemos crecer negocios con sistemas de gestión, automatizaciones, bots con IA y productos digitales.",
+    "title": "Somos ShippersLab.",
+    "description": "Ingenieros y diseñadores de Argentina que construyen el software con el que los negocios crecen.",
+    "who": {
+      "title": "Quiénes somos",
       "paragraphs": [
-        "Un sistema de gestión para distribuidoras ya armado alcanza cuando tu circuito entra en lo que ese programa hace y el equipo puede trabajar así, sin una planilla al lado. Conviene a medida cuando el recorrido es propio: varios programas más un Excel, reglas de precio, depósito o reparto que no se dejan configurar, o cuando hay que integrarlo con lo que ya tenés.",
-        "En la primera charla te decimos cuál de las dos nos parece más conveniente. No publicamos un precio: depende de los módulos, de los permisos y de las conexiones. Cómo se arma ese número está en [cuánto cuesta un sistema de gestión a medida](/blog/cuanto-cuesta-un-sistema-de-gestion-a-medida). Si el pedido es una parte de una operación más grande, el marco está en [sistemas de gestión](/sistemas-de-gestion).",
-        "Si querés ver un sistema construido y en producción, el caso de [EventOps](/casos/eventops) es un producto propio para empresas de eventos: cada evento se carga una vez y de ahí salen el calendario, el presupuesto y los cobros. Muestra cómo armamos a partir de la operación real de cada empresa."
+        "Somos un estudio para negocios que quieren crecer sin sumar más horas. Diseñamos y construimos sistemas de gestión, automatizaciones, bots con IA y productos digitales de punta a punta.",
+        "El nombre viene de «shippear», la jerga de los devs para lanzar algo, y de «Lab», el lugar donde se prueban cosas. Lo que arrancamos termina en manos de quien lo usa."
       ]
     },
-    "process": {
-      "title": "Cómo trabajamos y cómo se cotiza.",
-      "steps": [
-        {
-          "title": "Una charla de 30 minutos",
-          "body": "Qué se carga, quién lo carga, por dónde entra el pedido y dónde se traba. Con eso sabemos por dónde empezar."
-        },
-        {
-          "title": "Un documento de alcance",
-          "body": "Qué módulos entran, qué queda afuera, con qué se conecta, cuánto cuesta y cuándo está. Todo claro antes de arrancar."
-        },
-        {
-          "title": "Entregas parciales cada semana",
-          "body": "Si el sistema es grande, lo partimos y empezamos por lo que más duele, como la carga de pedidos o el stock. Cada semana ves una parte funcionando y la probás con tu equipo."
-        },
-        {
-          "title": "Puesta en marcha",
-          "body": "Lo ponemos en marcha con quien carga, quien prepara y quien factura, y lo ajustamos con el uso real."
-        }
-      ],
-      "pricing": {
-        "label": "Precio y plazo",
-        "body": "Dependen de cuántas partes tenga el sistema y con qué hay que conectarlo. Si ya tenés hosting o servicios contratados, los usamos. Si no, nos encargamos nosotros y te cobramos su costo más la gestión."
-      }
-    },
-    "afterDelivery": [
-      {
-        "label": "Garantía",
-        "body": "Si aparece un error de nuestro lado, lo arreglamos dentro de la garantía."
-      },
-      {
-        "label": "Mantenimiento",
-        "body": "Opcional, para cambios y mejoras después del lanzamiento. Sin él, el proyecto sale más barato."
-      },
-      {
-        "label": "Tus datos",
-        "body": "Son confidenciales y solo los usamos para tu proyecto."
-      }
-    ],
-    "faq": {
-      "title": "Preguntas sobre sistemas de pedidos.",
+    "vision": {
+      "title": "Qué hacemos por tu negocio",
+      "description": "Menos tareas repetidas y más tiempo para vender, atender y pensar en lo que viene.",
       "items": [
         {
-          "question": "¿Se pueden tomar pedidos por WhatsApp y que queden cargados solos?",
-          "answer": "Se puede incluir. Un bot toma el pedido en el chat, con la lista de ese cliente, y lo deja cargado. Si la conversación se sale de lo que el bot sabe, la pasa a una persona. Si hoy alcanza con cargarlo a mano desde el mensaje, se puede dejar así y sumar el bot después. Queda definido en el alcance."
+          "id": "growth",
+          "title": "Hacemos crecer tu negocio",
+          "description": "Vendés, atendés y te encuentran mejor, con herramientas que crecen junto con vos."
         },
         {
-          "question": "¿Puedo tener una lista de precios distinta para cada cliente?",
-          "answer": "Sí. Cada cliente puede tener su lista, mayorista, minorista o un canal propio, con mínimos de compra y precio por bulto o por unidad. Al cargar el pedido, el precio sale de esa lista. Si hoy las listas están en Excel, se puede incluir la importación."
+          "id": "time",
+          "title": "Te ahorramos tiempo",
+          "description": "Lo que hoy te lleva horas entre planillas y mensajes pasa a resolverse en minutos."
         },
         {
-          "question": "¿El sistema factura en ARCA cuando confirmo o entrego un pedido?",
-          "answer": "Se puede incluir. La factura electrónica de ARCA sale en el momento que definas, al confirmar o al entregar. Usa los datos del pedido, así no se vuelve a cargar la venta. El tipo de comprobante queda escrito en el alcance."
+          "id": "automation",
+          "title": "Automatizamos tus procesos",
+          "description": "Pedidos, facturas y avisos corren solos, conectados a las herramientas que ya usás."
         },
         {
-          "question": "¿Mis vendedores pueden cargar pedidos desde el celular?",
-          "answer": "Cargar pedidos desde el celular puede entrar en el alcance, con la lista de cada cliente. Si tu recorrido tiene zonas sin señal, lo vemos en la charla según tu ruta."
-        },
-        {
-          "question": "¿Conviene un sistema a medida o uno para distribuidoras ya armado?",
-          "answer": "Si un sistema para distribuidoras ya armado cubre tu circuito y el equipo puede dejar la planilla, puede alcanzar. Conviene a medida cuando hay pasos propios, cuando hoy usás varios programas más un Excel, o cuando hay que conectarlo con lo que ya tenés. En la primera charla te decimos qué nos parece más conveniente. El precio sale del alcance, por escrito."
+          "id": "ideas",
+          "title": "Desarrollamos tus ideas",
+          "description": "Traé lo que tenés en la cabeza: lo diseñamos, lo construimos y lo ponemos en marcha."
         }
       ]
     },
-    "ctaTitle": "¿Tus pedidos todavía llegan por WhatsApp y se cargan a mano?",
-    "ctaDescription": "Contanos cómo entra un pedido hoy y dónde se vuelve a cargar. Te respondemos con alcance y precio por escrito.",
-    "ctaButton": "Contanos tu problema"
-  },
-  "comoTrabajamos": {
-    "navLabel": "Cómo trabajamos",
-    "metaTitle": "Cómo trabajamos: proceso de software a medida",
-    "metaDescription": "Cómo trabajamos en ShippersLab: charla gratis de 30 minutos, alcance por escrito, entregas cada semana y precio claro de implementación y mantenimiento.",
-    "h1": "Cómo trabajamos, paso a paso.",
-    "lead": "Este es el proceso que seguimos en cada proyecto, para que sepas desde el principio cómo es trabajar con nosotros, sin letra chica.",
-    "overviewLabel": "Los pasos del proceso",
-    "stepLabel": "Paso",
-    "steps": {
-      "call": {
-        "short": "Charla gratis",
-        "summary": "30 minutos, sin costo y sin compromiso.",
-        "title": "Una charla gratis de 30 minutos.",
-        "body": "Arrancamos con una charla de media hora. Nuestro trabajo ahí es escuchar e identificar bien el problema, que no siempre es el que aparece primero.",
-        "topics": {
-          "label": "Nos contás",
-          "items": ["Cómo trabajan hoy", "Qué te lleva tiempo", "Qué querés resolver"]
-        }
-      },
-      "scope": {
-        "short": "Alcance por escrito",
-        "summary": "Qué entra, qué no y cuánto cuesta, antes de arrancar.",
-        "title": "Un documento de alcance antes de arrancar.",
-        "body": "Antes de escribir una línea de código te pasamos un documento detallado con todo lo que implica el proyecto. Lo revisamos juntos hasta que esté claro. Sirve para evitar imprevistos a mitad de camino y para que los dos tengamos las mismas expectativas.",
-        "document": {
-          "label": "Documento de alcance",
-          "items": [
-            "Qué se construye",
-            "Qué queda afuera",
-            "Cómo se va a usar",
-            "Qué hace falta de tu lado",
-            "El alcance y el precio, por escrito"
-          ]
-        }
-      },
-      "weekly": {
-        "short": "Avance cada semana",
-        "summary": "Una entrega parcial que probás con tu equipo.",
-        "title": "Entregas parciales cada semana.",
-        "body": "No desaparecemos durante semanas para volver con algo terminado. Ves cómo va tomando forma y no hay sorpresas al final.",
-        "cycle": {
-          "label": "Cada semana",
-          "items": [
-            {
-              "label": "Mostramos",
-              "body": "Te mostramos un avance que podés probar."
-            },
-            {
-              "label": "Probás",
-              "body": "Lo usás con tu equipo en tu día a día."
-            },
-            {
-              "label": "Ajustamos",
-              "body": "Nos decís qué cambiar mientras todavía es fácil."
-            }
-          ]
-        }
-      },
-      "pricing": {
-        "short": "Precio claro",
-        "summary": "Implementación y mantenimiento, cada uno con su número.",
-        "title": "Cómo cobramos.",
-        "body": "No publicamos una tarifa fija: te pasamos el número después de entender qué necesitás.",
-        "fees": [
-          {
-            "label": "Implementación",
-            "body": "Un monto que depende de la complejidad del sistema. No cuesta lo mismo una integración puntual que un sistema de gestión completo."
-          },
-          {
-            "label": "Mantenimiento",
-            "tag": "Opcional",
-            "body": "Una vez en marcha, una cuota para que el sistema siga funcionando y se pueda ir ajustando."
-          }
-        ]
-      }
-    },
-    "faq": {
-      "title": "Preguntas sobre cómo trabajamos.",
+    "how": {
+      "title": "Cómo trabajamos",
       "items": [
         {
-          "question": "¿La primera charla tiene costo?",
-          "answer": "No. Son 30 minutos gratis para entender tu necesidad e identificar el problema. No te comprometés a nada."
+          "title": "Hablás con quienes construyen",
+          "description": "Sin intermediarios. Quien te escucha en la llamada es quien después escribe el código."
         },
         {
-          "question": "¿Qué incluye el documento de alcance?",
-          "answer": "Todo lo que implica el proyecto: qué se construye, qué no, qué hace falta de tu lado, cuánto cuesta la implementación y cuánto el mantenimiento. Queda por escrito antes de arrancar."
+          "title": "Avance cada semana",
+          "description": "Cada semana ves avances funcionando y podés corregir el rumbo antes de seguir."
         },
         {
-          "question": "¿El mantenimiento es obligatorio?",
-          "answer": "No. El mantenimiento y la capacitación de tu equipo son opcionales. Si un error es nuestro, lo arreglamos nosotros igual."
-        },
-        {
-          "question": "¿Cada cuánto veo avances?",
-          "answer": "Cada semana. Te mostramos una entrega parcial que podés probar y nos decís qué ajustar."
-        },
-        {
-          "question": "¿Qué pasa con los datos de mi negocio?",
-          "answer": "Son confidenciales. Los usamos solo para construir y mantener tu sistema."
+          "title": "Alcance por escrito",
+          "description": "Qué entra, qué no y para cuándo, claro desde el primer día."
         }
       ]
     },
-    "ctaTitle": "¿Arrancamos con la charla?",
-    "ctaDescription": "Contanos qué te lleva tiempo o qué querés ordenar. Coordinamos los 30 minutos y te respondemos con alcance y precio por escrito.",
-    "ctaButton": "Contanos tu problema",
-    "servicesTitle": "Lo que construimos."
+    "founders": {
+      "title": "Los cofundadores",
+      "description": "Hablás con ellos desde el primer mensaje, con un equipo de ingenieros atrás.",
+      "coverAlt": "Foto de portada de {name}",
+      "linkLabel": "{network} de {name}",
+      "members": {
+        "juani": {
+          "role": "Cofundador · Ingeniería y producto",
+          "bio": "Ingeniero industrial y de software. Entiende un negocio por dentro, detecta dónde se pierde tiempo y dinero, y lo convierte en software que rinde desde el primer día."
+        },
+        "franco": {
+          "role": "Cofundador · Ingeniería y diseño",
+          "bio": "Ingeniero de software e IA con ojo de diseñador. Transforma procesos enredados en tiendas online, paneles de gestión y agentes de IA claros, rápidos y fáciles de usar."
+        }
+      }
+    },
+    "gallery": {
+      "items": [
+        {
+          "image": "/mockups/coffee.webp",
+          "alt": "Vaso de café con la identidad de ShippersLab"
+        },
+        {
+          "image": "/mockups/totebag.webp",
+          "alt": "Tote bag con la identidad de ShippersLab"
+        },
+        {
+          "image": "/mockups/sticker.webp",
+          "alt": "Stickers con la identidad de ShippersLab"
+        },
+        {
+          "image": "/mockups/poster.webp",
+          "alt": "Afiche de ShippersLab pegado en la calle"
+        }
+      ]
+    }
   },
-  "blog": {
-    "navLabel": "Blog",
-    "metaTitle": "Blog: software y webs para pymes",
-    "metaDescription": "Guías prácticas para pymes y comercios sobre páginas web, sistemas de gestión, integraciones y automatización. Sin tecnicismos.",
-    "title": "Blog de software y webs para pymes.",
-    "description": "Guías prácticas para pymes y comercios sobre webs, sistemas, integraciones y automatización.",
-    "readMore": "Leer artículo",
-    "publishedOn": "Publicado el",
-    "answerLabel": "Respuesta corta",
+  "articles": {
+    "navLabel": "Artículos",
+    "metaTitle": "Artículos",
+    "metaDescription": "Guías para dueños de pymes y comercios en Argentina: cuándo dejar Excel, cómo pedir un presupuesto de software y si te conviene una web.",
+    "title": "Guías para decidir mejor en tu negocio.",
+    "description": "Pruebas, tablas y checklists sobre sistemas, presupuestos y webs para pymes y comercios.",
+    "servicesTitle": "Otros servicios",
+    "moreTitle": "Más artículos",
+    "breadcrumbLabel": "Ruta de navegación",
     "draft": "Borrador",
     "empty": "Todavía no hay artículos publicados.",
-    "ctaTitle": "Si tenés un problema parecido, charlemos.",
-    "ctaDescription": "Contanos qué te lleva tiempo o qué querés ordenar. Coordinamos 30 minutos gratis y te respondemos con alcance y precio por escrito.",
-    "ctaButton": "Contanos tu problema",
     "home": "Inicio",
-    "readingTime": "{minutes} min de lectura"
+    "categories": {
+      "systems": "Sistemas",
+      "pricing": "Presupuestos",
+      "web": "Webs"
+    }
+  },
+  "home": {
+    "hero": {
+      "lead": "Software a medida para pymes y comercios.",
+      "description": "Diseñamos y construimos sistemas de gestión, agentes de IA, automatizaciones y productos desde cero.",
+      "employersLine": "Un equipo de ingenieros que trabajó en",
+      "imageAlt": "Una mano humana y una mano robótica a punto de tocarse con la punta de los dedos, dibujadas en trazo naranja sobre fondo blanco"
+    },
+    "services": {
+      "title": "Nuestros servicios.",
+      "description": "Nos metemos en tu proyecto desde el primer día. Pensamos con vos, te mostramos avances cada semana y construimos lo que tu negocio necesita.",
+      "items": [
+        {
+          "id": "systems",
+          "label": "Sistemas de gestión a medida",
+          "title": "Dejá el Excel y tené todo a la vista.",
+          "description": "Stock, pedidos, caja y turnos en un solo panel, armado a medida de cómo trabajás.",
+          "benefits": [
+            "Stock y pedidos al día",
+            "Cada venta registrada al momento",
+            "Permisos por rol para tu equipo"
+          ]
+        },
+        {
+          "id": "bots",
+          "label": "Agentes de IA y automatizaciones",
+          "title": "Un agente que trabaja por vos.",
+          "description": "Atiende clientes, carga pedidos, emite facturas y avisa a tu equipo. IA conectada a tus herramientas, solo donde suma.",
+          "benefits": [
+            "Atiende clientes a toda hora",
+            "Automatiza tareas repetitivas",
+            "Te avisa cuando hace falta una persona"
+          ]
+        },
+        {
+          "id": "presence",
+          "label": "Webs, tiendas y landings",
+          "title": "Que te encuentren y te elijan.",
+          "description": "Landings, tiendas online y catálogos rápidos, pensados para el celular. Que te encuentren, te elijan y te compren.",
+          "benefits": [
+            "Landing pages que convierten",
+            "Tiendas y catálogos online",
+            "Listas para Google y agentes de IA"
+          ]
+        },
+        {
+          "id": "products",
+          "label": "Productos desde cero",
+          "title": "De la idea a un producto que se usa.",
+          "description": "Validamos la idea con clientes reales y la llevamos a producción. Un solo equipo para diseño, desarrollo y lanzamiento.",
+          "benefits": [
+            "Validación antes de invertir",
+            "Un solo equipo de punta a punta",
+            "Un producto en uso, no una presentación"
+          ]
+        }
+      ],
+      "demos": {
+        "systems": {
+          "cash": "Caja de hoy",
+          "stock": "Alfajores en stock",
+          "notes": [
+            {
+              "title": "Nueva venta",
+              "value": "+ $ 6.400"
+            },
+            {
+              "title": "Pedido pagado",
+              "value": "Ahora"
+            },
+            {
+              "title": "Factura enviada",
+              "value": "Ahora"
+            }
+          ]
+        },
+        "bots": {
+          "agent": "Agente de IA",
+          "online": "En línea",
+          "ask": "¿Me guardás 2 cajas de alfajores para mañana?",
+          "reply": "Listo, quedan reservadas. Son $ 6.400.",
+          "actions": [
+            "Pedido cargado",
+            "Factura emitida",
+            "Equipo avisado"
+          ]
+        },
+        "presence": {
+          "search": "tienda de zapatillas",
+          "url": "tutienda.com",
+          "name": "Tu tienda",
+          "snippet": "Catálogo online, envíos y pagos en el momento.",
+          "buy": "Comprar",
+          "added": "Agregado",
+          "toast": "Nuevo pedido",
+          "total": "$ 42.000",
+          "products": [
+            {
+              "name": "Modelo urbano",
+              "price": "$ 42.000"
+            },
+            {
+              "name": "Modelo running",
+              "price": "$ 56.000"
+            }
+          ]
+        },
+        "products": {
+          "stages": [
+            "Idea",
+            "Diseño",
+            "Código",
+            "Negocio"
+          ],
+          "ideaTitle": "Nueva idea",
+          "idea": "Que mis clientes reserven solos, desde el celular.",
+          "button": "Reservar turno",
+          "frame": "Inicio",
+          "layersTitle": "Capas",
+          "layers": [
+            "Imagen",
+            "Título",
+            "Botón"
+          ],
+          "headline": "Turnos online",
+          "designer": "Diseño",
+          "terminal": [
+            "$ npm run build",
+            "Compilado sin errores",
+            "Tests en verde",
+            "$ npm run deploy",
+            "Publicado en tunegocio.com"
+          ],
+          "visits": "Visitas este mes",
+          "growth": "+38%",
+          "bookings": "Reservas",
+          "customers": "Clientes nuevos"
+        }
+      }
+    },
+    "projects": {
+      "title": "En qué trabajamos.",
+      "description": "Productos propios y empresas que ayudamos a crecer con software, IA y diseño.",
+      "allCta": "Ver todos los casos",
+      "items": [
+        {
+          "id": "eventops",
+          "title": "EventOps",
+          "description": "El sistema con el que empresas de eventos manejan calendario, personal y cobros."
+        },
+        {
+          "id": "tuturnero",
+          "title": "Tuturnero",
+          "description": "Turnos online sin comisión: una página de reservas con link y QR, también por WhatsApp."
+        },
+        {
+          "id": "estacionar",
+          "title": "Estacionar",
+          "description": "La identidad de un marketplace de cocheras: logo, paleta y piezas inspiradas en el tránsito."
+        }
+      ]
+    },
+    "cta": {}
   }
 }

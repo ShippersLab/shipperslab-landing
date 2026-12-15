@@ -23,6 +23,7 @@ export function SkeletonImage({ className, onLoad, onError, ...props }: ImagePro
       />
       <Image
         ref={imageRef}
+        quality={100}
         {...props}
         onLoad={(event) => {
           setLoaded(true);
