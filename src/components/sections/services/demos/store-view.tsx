@@ -1,13 +1,17 @@
 "use client";
 
 import { motion } from "motion/react";
+import Image from "next/image";
 
 import { EASE_OUT } from "@/components/sections/services/motion";
-import { CheckIcon, ShoeIcon } from "@/components/ui/icons";
+import { CheckIcon } from "@/components/ui/icons";
 import { useI18n } from "@/i18n/provider";
 import { cn } from "@/lib/utils";
 
-const SWATCHES = ["from-accent/70 to-accent/20", "from-ink/70 to-ink/20"];
+const PHOTOS = [
+  "/images/services/zapatillas-urbano.webp",
+  "/images/services/zapatillas-running.webp",
+];
 
 export function StoreView({
   show,
@@ -31,13 +35,15 @@ export function StoreView({
       <div className="mt-3 grid grid-cols-2 gap-3">
         {t.products.map((product, index) => (
           <div key={product.name} className="flex flex-col">
-            <span
-              className={cn(
-                "flex h-24 items-center justify-center rounded-xl bg-linear-to-br text-paper sm:h-32",
-                SWATCHES[index],
-              )}
-            >
-              <ShoeIcon size={52} strokeWidth={1.25} />
+            <span className="relative block h-24 overflow-hidden rounded-xl bg-accent/20 sm:h-32">
+              <Image
+                src={PHOTOS[index]}
+                alt={product.name}
+                fill
+                quality={100}
+                sizes="200px"
+                className="object-cover"
+              />
             </span>
             <span className="mt-2.5 text-sm text-ink">{product.name}</span>
             <span className="text-sm text-muted tabular-nums">{product.price}</span>

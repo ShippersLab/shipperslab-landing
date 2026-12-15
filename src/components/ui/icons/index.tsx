@@ -14,7 +14,6 @@ import {
   PlusSignIcon,
   Refresh01Icon,
   Robot01Icon,
-  RunningShoesIcon,
   Rocket01Icon,
   Search01Icon,
   ShoppingCart01Icon,
@@ -41,7 +40,6 @@ export const ArrowUpRightIcon = createIcon(ArrowUpRight01Icon);
 export const BellIcon = createIcon(Notification01Icon);
 export const CursorIcon = createIcon(Cursor02Icon);
 export const SearchIcon = createIcon(Search01Icon);
-export const ShoeIcon = createIcon(RunningShoesIcon);
 export const PlusIcon = createIcon(PlusSignIcon);
 export const CheckIcon = createIcon(Tick02Icon);
 export const LinkedInIcon = createIcon(Linkedin01Icon);
