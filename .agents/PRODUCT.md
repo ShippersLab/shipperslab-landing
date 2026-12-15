@@ -30,7 +30,7 @@ Services are framed by the client's moment, not by technology ("what does this s
 
 - **Sistemas de gestión a medida**: stock, orders, cash, appointments. EventOps is the real example.
 - **Integraciones**: connect WhatsApp, spreadsheets, invoicing and the systems they already use.
-- **Bots de WhatsApp y agentes de IA**: AI only where it pays off, not hype.
+- **Bots con IA**: AI only where it pays off, not hype.
 - **Presencia digital para comercios o emprendedores**: landings, appointment booking, catalogs.
 
 EventOps is not a service card. It is proof behind the Services section's "Ver casos" link and the example inside the first service.
