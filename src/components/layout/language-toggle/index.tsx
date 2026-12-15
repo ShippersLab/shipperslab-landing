@@ -22,14 +22,13 @@ export function LanguageToggle() {
     <Link
       href={localizePath(pathname, next)}
       hrefLang={next}
-      lang={next}
       prefetch={false}
       scroll={false}
-      aria-label={`${messages.nav.language}: ${LANGUAGE_LABELS[next]}`}
-      className="flex items-center gap-2 rounded-md border border-muted/35 bg-paper px-3.5 py-2 text-sm text-ink transition-colors duration-200 ease-out hover:bg-border/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
+      className="flex items-center gap-2 rounded-md border border-muted/35 bg-paper px-3.5 py-2 pointer-coarse:min-h-11 text-sm text-ink transition-colors duration-200 ease-out hover:bg-border/60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink"
     >
       <LanguageIcon size={16} className="text-muted" />
-      {LANGUAGE_LABELS[next]}
+      <span className="sr-only">{messages.nav.language}: </span>
+      <span lang={next}>{LANGUAGE_LABELS[next]}</span>
     </Link>
   );
 }

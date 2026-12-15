@@ -23,8 +23,8 @@ export function MobileMenuPanel({ links, onNavigate, whatsappUrl }: MobileMenuPa
   const { locale, messages } = useI18n();
 
   return (
-    <div className="mx-auto flex h-full w-full max-w-content flex-col justify-between px-4 pt-28 pb-8 sm:px-6">
-      <nav className="flex flex-col gap-2">
+    <div className="mx-auto flex min-h-0 w-full max-w-content flex-1 flex-col justify-between gap-8 overflow-y-auto overscroll-contain px-4 pt-4 pb-8 sm:px-6">
+      <nav aria-label={messages.nav.main} className="flex flex-col gap-2">
         {links.map((link) =>
           link.kind === "anchor" ? (
             <a

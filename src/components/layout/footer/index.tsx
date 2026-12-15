@@ -4,6 +4,8 @@ import Image from "next/image";
 
 import { Wordmark } from "@/components/layout/footer/wordmark";
 import { LanguageToggle } from "@/components/layout/language-toggle";
+import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
+import { TextureButton } from "@/components/ui/button/texture-button";
 import { LocalizedLink } from "@/i18n/link";
 import { localizePath } from "@/i18n/paths";
 import { useI18n } from "@/i18n/provider";
@@ -13,7 +15,7 @@ import { site } from "@/lib/site";
 const YEAR = new Date().getFullYear();
 
 const LINK_CLASS =
-  "rounded-sm text-sm text-muted transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
+  "rounded-sm text-sm text-muted pointer-coarse:py-3 transition-colors duration-200 ease-out hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
 const TITLE_CLASS = "text-sm font-medium text-ink";
 
@@ -30,12 +32,16 @@ export function Footer() {
   return (
     <footer className="overflow-hidden border-t border-border">
       <div className="mx-auto w-full max-w-content px-4 sm:px-6">
-        <div className="grid gap-12 py-12 sm:grid-cols-[1.4fr_1fr_1fr]">
+        <StaggerReveal className="grid gap-12 py-12 sm:grid-cols-[1.4fr_1fr_1fr]">
           <div className="flex flex-col gap-4">
-            <LocalizedLink href="/" aria-label={site.name} className="w-fit">
+            <LocalizedLink
+              href="/"
+              aria-label={site.name}
+              className="w-fit pointer-coarse:-m-3 pointer-coarse:p-3"
+            >
               <Image
                 src="/logo/accent.svg"
-                alt="ShippersLab logo"
+                alt=""
                 width={44}
                 height={24}
                 unoptimized
@@ -43,9 +49,18 @@ export function Footer() {
               />
             </LocalizedLink>
             <p className="max-w-xs text-sm text-muted">{footer.tagline}</p>
+            <TextureButton asChild variant="secondary" size="round" className="mt-2 h-auto w-fit">
+              <a href={site.calUrl} target="_blank" rel="noopener noreferrer">
+                {footer.call}
+                <span className="sr-only">({messages.common.opensNewTab})</span>
+              </a>
+            </TextureButton>
           </div>
 
-          <div className="flex flex-col gap-3">
+          <nav
+            aria-label={footer.exploreTitle}
+            className="flex flex-col gap-3 pointer-coarse:gap-0"
+          >
             <p className={TITLE_CLASS}>{footer.exploreTitle}</p>
             <a href={localizePath("/#servicios", locale)} className={LINK_CLASS}>
               {messages.nav.services}
@@ -53,12 +68,15 @@ export function Footer() {
             <LocalizedLink href="/casos" className={LINK_CLASS}>
               {messages.nav.casos}
             </LocalizedLink>
+            <LocalizedLink href="/nosotros" className={LINK_CLASS}>
+              {messages.nav.nosotros}
+            </LocalizedLink>
             <LocalizedLink href="/articulos" className={LINK_CLASS}>
               {messages.articles.navLabel}
             </LocalizedLink>
-          </div>
+          </nav>
 
-          <div className="flex flex-col gap-3">
+          <div className="flex flex-col gap-3 pointer-coarse:gap-0">
             <p className={TITLE_CLASS}>{footer.contactTitle}</p>
             {whatsappUrl ? (
               <a
@@ -87,7 +105,7 @@ export function Footer() {
               </a>
             ))}
           </div>
-        </div>
+        </StaggerReveal>
 
         <div className="flex flex-col gap-4 border-t border-border py-6 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
           <span>

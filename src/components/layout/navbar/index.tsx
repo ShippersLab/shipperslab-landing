@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { useRef, useState } from "react";
+import { useCallback, useRef, useState } from "react";
 
 import { MobileMenu } from "@/components/layout/navbar/mobile-menu";
 import { NAV_LINKS } from "@/components/layout/navbar/nav-links";
@@ -17,14 +17,16 @@ import { cn } from "@/lib/utils";
 const FOCUS = "focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
 
 const LINK_CLASS = cn(
-  "rounded-sm py-2 text-sm text-ink/70 transition-colors duration-200 ease-out hover:text-ink",
+  "rounded-sm py-2 pointer-coarse:py-3 text-sm text-ink/70 transition-colors duration-500 ease-out hover:text-ink",
   FOCUS,
 );
 
 export function Navbar() {
   const { locale, messages } = useI18n();
-  const isHome = stripLocale(usePathname()) === "/";
+  const path = stripLocale(usePathname());
+  const isHome = path === "/";
   const [menuOpen, setMenuOpen] = useState(false);
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
   const headerRef = useRef<HTMLElement>(null);
   const whatsappUrl = buildWhatsAppUrl(site.whatsappNumber, messages.hero.whatsappMessage);
   useNavbarMorph(headerRef);
@@ -46,7 +48,10 @@ export function Navbar() {
               <LocalizedLink
                 href="/"
                 aria-label={site.name}
-                className={cn("-m-2 flex items-center gap-2 rounded-md p-2", FOCUS)}
+                className={cn(
+                  "-m-2 flex items-center gap-2 rounded-md p-2 pointer-coarse:-m-3 pointer-coarse:p-3",
+                  FOCUS,
+                )}
               >
                 <Image
                   src="/logo/accent.svg"
@@ -54,18 +59,24 @@ export function Navbar() {
                   width={44}
                   height={24}
                   unoptimized
+                  loading="eager"
                   className="h-5 w-auto"
                 />
               </LocalizedLink>
 
-              <nav className="hidden items-center gap-5 md:flex">
+              <nav aria-label={messages.nav.main} className="hidden items-center gap-5 md:flex">
                 {NAV_LINKS.map((link) =>
                   link.kind === "anchor" ? (
                     <a key={link.key} href={localizePath(link.href, locale)} className={LINK_CLASS}>
                       {messages.nav[link.key]}
                     </a>
                   ) : (
-                    <LocalizedLink key={link.key} href={link.href} className={LINK_CLASS}>
+                    <LocalizedLink
+                      key={link.key}
+                      href={link.href}
+                      aria-current={path === link.href ? "page" : undefined}
+                      className={LINK_CLASS}
+                    >
                       {messages.nav[link.key]}
                     </LocalizedLink>
                   ),
@@ -110,7 +121,7 @@ export function Navbar() {
               <MobileMenu
                 isOpen={menuOpen}
                 onToggle={() => setMenuOpen((value) => !value)}
-                onClose={() => setMenuOpen(false)}
+                onClose={closeMenu}
                 whatsappUrl={whatsappUrl}
               />
             </div>

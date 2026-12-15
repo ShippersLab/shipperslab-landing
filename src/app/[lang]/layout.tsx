@@ -38,7 +38,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
             <div className="group/shell relative flex min-h-screen flex-col px-4 pt-4">
               <SkipLink />
               <Navbar />
-              <main id="contenido" className="flex flex-1 flex-col">
+              <main id="contenido" tabIndex={-1} className="flex flex-1 flex-col outline-none">
                 {children}
               </main>
               <Footer />
