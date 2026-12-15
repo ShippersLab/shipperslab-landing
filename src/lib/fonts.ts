@@ -1,4 +1,4 @@
-import { GeistSerif } from "geist/font/serif";
+import { GeistSerif } from "geist/font/serif/variable";
 import { Inter } from "next/font/google";
 
 const fontSans = Inter({

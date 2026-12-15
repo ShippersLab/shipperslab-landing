@@ -8,9 +8,6 @@ import { omitUnpublishedArticleLinks } from "@/lib/articles";
 
 const INLINE_LINK = /\[([^\]]+)\]\((https?:\/\/[^)\s]+|\/(?!\/)[^)\s]+)\)/;
 
-export const INLINE_LINK_CLASS =
-  "font-semibold text-ink transition-colors duration-200 ease-out hover:text-muted focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink";
-
 export function InlineText({ text, className }: { text: string; className?: string }) {
   const { messages } = useI18n();
   const nodes: ReactNode[] = [];

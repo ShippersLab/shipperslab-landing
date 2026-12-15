@@ -48,7 +48,8 @@ const innerVariants = cva(
         lg: "text-sm rounded-md px-4 py-2",
         pill: "text-base rounded-full px-5 py-2.5",
         square: "justify-between gap-6 rounded-md py-1 pr-1 pl-4 text-sm sm:text-base",
-        round: "justify-between gap-5 rounded-full py-1 pr-1 pl-5 text-sm sm:text-base",
+        round:
+          "justify-between gap-5 rounded-full py-1 pr-1 pl-5 text-sm whitespace-normal pointer-coarse:min-h-11 sm:text-base",
         compact: "rounded-sm px-3 py-1.5 text-sm",
       },
     },

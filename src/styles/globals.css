@@ -115,20 +115,6 @@
   color: transparent;
 }
 
-@keyframes marquee-vertical {
-  from {
-    transform: translateY(0);
-  }
-
-  to {
-    transform: translateY(-50%);
-  }
-}
-
-@utility animate-marquee-vertical {
-  animation: marquee-vertical 14s linear infinite;
-}
-
 @keyframes marquee-horizontal {
   from {
     transform: translateX(0);
@@ -155,22 +141,6 @@
 
 @utility animate-marquee-horizontal {
   animation: marquee-horizontal 70s linear infinite;
-}
-
-@keyframes hero-veil {
-  from {
-    opacity: 1;
-    backdrop-filter: blur(32px);
-  }
-
-  to {
-    opacity: 0;
-    backdrop-filter: blur(0);
-  }
-}
-
-@utility animate-hero-veil {
-  animation: hero-veil 2s var(--ease-out) 0.15s both;
 }
 
 @keyframes hero-image {
@@ -214,25 +184,21 @@
 @utility animate-hero-title {
   background-image: linear-gradient(
     90deg,
-    var(--ink) 0%,
-    var(--ink) 40%,
+    var(--sweep-color, var(--ink)) 0%,
+    var(--sweep-color, var(--ink)) 33.33%,
     var(--accent) 50%,
-    var(--ink) 60%,
-    var(--ink) 100%
+    transparent 66.67%,
+    transparent 100%
   );
   background-size: 300% 100%;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  animation: hero-title-sweep 1.6s var(--ease-out) 0.3s both;
+  animation: hero-title-sweep 0.9s var(--ease-out) both;
 }
 
 @utility animate-navbar-in {
-  animation: hero-text 0.6s var(--ease-out) 0.15s backwards;
-}
-
-@utility animate-hero-text {
-  animation: hero-text 0.6s var(--ease-out) both;
+  animation: hero-text 0.4s var(--ease-out) backwards;
 }
 
 @keyframes scroll-fade-out {
@@ -322,8 +288,14 @@ body [data-rmiz-modal-overlay="hidden"] {
   }
 
   & a:not(:where(.not-prose a)) {
+    color: var(--ink);
     font-weight: 600;
     text-decoration-line: none;
+    transition: opacity 200ms var(--ease-out);
+  }
+
+  & a:not(:where(.not-prose a)):hover {
+    opacity: 0.7;
   }
 
   & a:focus-visible {
@@ -374,38 +346,4 @@ body [data-rmiz-modal-overlay="hidden"] {
   & code {
     border-radius: var(--radius-sm);
   }
-}
-
-@keyframes hero-rise {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-    filter: blur(6px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-    filter: blur(0);
-  }
-}
-
-@keyframes hero-rise-soft {
-  from {
-    transform: translateY(12px);
-    filter: blur(6px);
-  }
-
-  to {
-    transform: translateY(0);
-    filter: blur(0);
-  }
-}
-
-@utility animate-hero-rise {
-  animation: hero-rise 0.7s var(--ease-out) both;
-}
-
-@utility animate-hero-rise-soft {
-  animation: hero-rise-soft 0.7s var(--ease-out) both;
 }

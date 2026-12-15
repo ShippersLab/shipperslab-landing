@@ -32,7 +32,7 @@ export function ImageZoom({ zoomInProps, zoomProps, className, ...props }: Image
         ...zoomInProps,
       }}
     >
-      <Image className={cn("cursor-zoom-in", className)} {...props} />
+      <Image quality={100} className={cn("cursor-zoom-in", className)} {...props} />
     </Zoom>
   );
 }

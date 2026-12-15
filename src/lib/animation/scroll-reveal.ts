@@ -38,9 +38,10 @@ type StaggerOptions = {
   trigger: Element;
   targets: gsap.TweenTarget;
   delay: number;
+  stagger?: number;
 };
 
-export function staggerReveal({ trigger, targets, delay }: StaggerOptions) {
+export function staggerReveal({ trigger, targets, delay, stagger = 0.13 }: StaggerOptions) {
   const mm = gsap.matchMedia();
 
   mm.add("(prefers-reduced-motion: no-preference)", () => {
@@ -53,7 +54,7 @@ export function staggerReveal({ trigger, targets, delay }: StaggerOptions) {
         filter: "blur(0px)",
         duration: 0.6,
         delay,
-        stagger: 0.13,
+        stagger,
         ease: "ease-out",
         clearProps: "all",
         scrollTrigger: { trigger, start: "top 85%", once: true },

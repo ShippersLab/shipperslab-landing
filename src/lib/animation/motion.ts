@@ -2,6 +2,9 @@ import type { Variants } from "motion/react";
 
 export const BLUR_EASE = [0.23, 1, 0.32, 1] as const;
 
+export const REDUCED_MOTION_VISIBLE =
+  "motion-reduce:opacity-100! motion-reduce:filter-none! motion-reduce:transform-none!";
+
 export const blurItem: Variants = {
   hidden: { opacity: 0, filter: "blur(8px)" },
   visible: {

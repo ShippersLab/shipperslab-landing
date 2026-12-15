@@ -137,14 +137,6 @@ export function DiaTextReveal({
   const prefersReducedMotion = useReducedMotion();
   const canAnimate = !prefersReducedMotion && (!startOnView || isInView);
 
-  const [hydrated, setHydrated] = useState(false);
-
-  useEffect(() => {
-    setHydrated(true);
-  }, []);
-
-  const showReducedMotionStyle = hydrated && prefersReducedMotion;
-
   const texts = useMemo(() => (Array.isArray(text) ? text : [text]), [text]);
   const isMulti = texts.length > 1;
   const [activeIndex, setActiveIndex] = useState(0);
@@ -266,15 +258,18 @@ export function DiaTextReveal({
 
   return (
     <MotionComponent
-      className={cn("inline-block bg-clip-text", className)}
+      className={cn(
+        "inline-block bg-clip-text motion-reduce:bg-[position:0%_50%]! motion-reduce:opacity-100!",
+        className,
+      )}
       ref={elementRef}
       style={{
         color: resolvedColor,
         WebkitTextFillColor: "transparent",
         backgroundImage: buildGradient(colors, textColor, angle),
         backgroundSize: "300% 100%",
-        backgroundPosition: showReducedMotionStyle ? "0% 50%" : backgroundPosition,
-        opacity: showReducedMotionStyle ? 1 : textOpacity,
+        backgroundPosition,
+        opacity: textOpacity,
         ...(lockedWidth != null && {
           width: lockedWidth,
           whiteSpace: "nowrap",
@@ -285,5 +280,3 @@ export function DiaTextReveal({
     </MotionComponent>
   );
 }
-
-export default DiaTextReveal;
