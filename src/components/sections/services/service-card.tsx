@@ -1,13 +1,14 @@
 "use client";
 
-import { motion, useReducedMotion } from "motion/react";
+import { motion } from "motion/react";
 
-import { EASE_OUT } from "@/components/sections/services/demos/motion-presets";
+import { EASE_OUT } from "@/components/sections/services/motion";
 import { ServiceVisual, type ServiceId } from "@/components/sections/services/service-visual";
 import { DiaTextReveal } from "@/components/ui/animation/dia-text-reveal";
 import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
 import { WordReveal } from "@/components/ui/animation/word-reveal";
 import { CheckIcon } from "@/components/ui/icons";
+import { REDUCED_MOTION_VISIBLE } from "@/lib/animation/motion";
 import { cn } from "@/lib/utils";
 
 type ServiceCardProps = {
@@ -21,7 +22,6 @@ type ServiceCardProps = {
 
 export function ServiceCard({ id, index, label, title, description, benefits }: ServiceCardProps) {
   const reverse = index % 2 === 1;
-  const reduce = useReducedMotion();
 
   return (
     <li
@@ -35,11 +35,14 @@ export function ServiceCard({ id, index, label, title, description, benefits }: 
       </div>
       <div className="flex max-w-md flex-col items-start">
         <motion.span
-          initial={reduce ? false : { opacity: 0, y: 14, scale: 0.9, filter: "blur(6px)" }}
-          whileInView={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
+          initial={{ opacity: 0, y: 14, scale: 0.9, filter: "blur(6px)" }}
+          whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
           viewport={{ once: true, margin: "0px 0px -12% 0px" }}
           transition={{ duration: 0.7, ease: EASE_OUT }}
-          className="inline-flex origin-left rounded-full border border-paper/50 bg-accent/85 px-3.5 py-1.5 text-sm font-medium text-paper ring-1 ring-accent/30 backdrop-blur-md"
+          className={cn(
+            "inline-flex origin-left rounded-full border border-paper/50 bg-accent/85 px-3.5 py-1.5 text-sm font-medium text-paper ring-1 ring-accent/30 backdrop-blur-md",
+            REDUCED_MOTION_VISIBLE,
+          )}
         >
           {label}
         </motion.span>

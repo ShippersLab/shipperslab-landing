@@ -1,203 +1,114 @@
 "use client";
 
-import { animate, AnimatePresence, motion, useReducedMotion } from "motion/react";
-import { useEffect, useState } from "react";
+import { motion } from "motion/react";
 
-import { DemoHeader } from "@/components/sections/services/demos/demo-header";
+import { CountUp } from "@/components/sections/services/demos/kit/count-up";
 import {
-  EASE_OUT,
-  RISE,
-  SPRING,
-  STAGGER_IN,
+  Card,
+  DemoStage,
+  Pop,
   type DemoProps,
-} from "@/components/sections/services/demos/motion-presets";
-import { Segmented } from "@/components/sections/services/demos/segmented";
+} from "@/components/sections/services/demos/kit/stage";
+import { useHeight } from "@/components/sections/services/demos/kit/use-height";
+import { NoteStack } from "@/components/sections/services/demos/note-stack";
+import { EASE_OUT, SPRING } from "@/components/sections/services/motion";
 import { useDemoLoop } from "@/components/sections/services/use-demo-loop";
-import { DashboardIcon } from "@/components/ui/icons";
+import { StockIcon } from "@/components/ui/icons";
 import { useI18n } from "@/i18n/provider";
 import { cn } from "@/lib/utils";
 
-const TAB_DURATIONS = [4200, 3600, 3600] as const;
-const STOCK_LEVELS = [78, 56, 14] as const;
-const SALES_TOTAL = 184500;
-const SALES_BARS = [38, 52, 44, 66, 58, 80, 92] as const;
-
-function StatusPill({ delay, pending, done }: { delay: number; pending: string; done: string }) {
-  const reduce = useReducedMotion();
-  const [ready, setReady] = useState(Boolean(reduce));
-
-  useEffect(() => {
-    if (reduce) return undefined;
-    const timer = setTimeout(() => setReady(true), delay);
-    return () => clearTimeout(timer);
-  }, [delay, reduce]);
-
-  return (
-    <motion.span
-      layout
-      transition={SPRING}
-      className={cn(
-        "rounded-sm border px-2 py-0.5 text-xs tabular-nums transition-colors duration-300",
-        ready ? "border-ink bg-ink text-paper" : "border-border text-muted",
-      )}
-    >
-      {ready ? done : pending}
-    </motion.span>
-  );
-}
-
-function OrdersView() {
-  const { messages } = useI18n();
-  const { orders, pending, done } = messages.home.services.demo.systems;
-
-  return (
-    <ul className="flex flex-col divide-y divide-border">
-      {orders.map((order, index) => (
-        <motion.li
-          key={order}
-          initial={{ opacity: 0, x: -10 }}
-          animate={{ opacity: 1, x: 0 }}
-          transition={{ duration: 0.5, ease: EASE_OUT, delay: index * 0.12 }}
-          className="flex items-center justify-between gap-3 py-3 text-sm text-ink"
-        >
-          <span className="flex items-center gap-2.5">
-            <span className="text-xs tabular-nums text-muted">#{1042 + index}</span>
-            {order}
-          </span>
-          <StatusPill delay={900 + index * 700} pending={pending} done={done} />
-        </motion.li>
-      ))}
-    </ul>
-  );
-}
-
-function StockView() {
-  const { messages } = useI18n();
-  const { stock, restock } = messages.home.services.demo.systems;
-
-  return (
-    <ul className="flex flex-col gap-4 pt-1">
-      {stock.map((item, index) => {
-        const level = STOCK_LEVELS[index];
-        const low = level < 20;
-        return (
-          <li key={item} className="flex flex-col gap-2 text-sm text-ink">
-            <span className="flex items-center justify-between">
-              {item}
-              {low ? (
-                <motion.span
-                  initial={{ opacity: 0, scale: 0.9 }}
-                  animate={{ opacity: 1, scale: 1 }}
-                  transition={{ ...SPRING, delay: 1 }}
-                  className="rounded-sm bg-accent/10 px-2 py-0.5 text-xs tabular-nums text-ink"
-                >
-                  {restock}
-                </motion.span>
-              ) : (
-                <span className="text-xs tabular-nums text-muted">{level}%</span>
-              )}
-            </span>
-            <span className="h-1.5 overflow-hidden rounded-full bg-ink/8">
-              <motion.span
-                className={cn("block h-full rounded-full", low ? "bg-accent" : "bg-ink")}
-                initial={{ width: 0 }}
-                animate={{ width: `${level}%` }}
-                transition={{
-                  duration: 0.9,
-                  ease: EASE_OUT,
-                  delay: index * 0.12,
-                }}
-              />
-            </span>
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-function CashView() {
-  const { messages, locale } = useI18n();
-  const reduce = useReducedMotion();
-  const [value, setValue] = useState(reduce ? SALES_TOTAL : 0);
-
-  useEffect(() => {
-    if (reduce) return undefined;
-    const controls = animate(0, SALES_TOTAL, {
-      duration: 1.4,
-      ease: EASE_OUT,
-      onUpdate: (latest) => setValue(Math.round(latest / 100) * 100),
-    });
-    return () => controls.stop();
-  }, [reduce]);
-
-  return (
-    <div className="flex flex-col gap-4">
-      <div className="flex flex-col gap-1">
-        <span className="text-sm text-muted">{messages.home.services.demo.systems.cash}</span>
-        <span className="text-3xl font-semibold tracking-tight text-ink tabular-nums">
-          ${value.toLocaleString(locale === "es" ? "es-AR" : "en-US")}
-        </span>
-      </div>
-      <div className="flex h-20 items-end gap-1.5">
-        {SALES_BARS.map((height, index) => (
-          <motion.span
-            key={index}
-            className={cn(
-              "flex-1 rounded-t-sm",
-              index === SALES_BARS.length - 1 ? "bg-accent" : "bg-ink/12",
-            )}
-            initial={{ height: "0%" }}
-            animate={{ height: `${height}%` }}
-            transition={{ ...SPRING, delay: 0.2 + index * 0.05 }}
-          />
-        ))}
-      </div>
-    </div>
-  );
-}
-
-const VIEWS = [OrdersView, StockView, CashView] as const;
+const DURATIONS = [350, 1300, 1200, 1300, 1300, 2500, 700] as const;
+const BARS = [38, 52, 44, 66, 58, 74];
+const LAST_BAR = { before: 30, after: 96 };
+const CASH = { before: 184200, after: 190600 };
+const GAP = 12;
 
 export function SystemsDemo({ playing }: DemoProps) {
-  const { messages } = useI18n();
-  const { tabs, title, subtitle } = messages.home.services.demo.systems;
-  const [pinned, setPinned] = useState<number | null>(null);
-  const { step } = useDemoLoop(TAB_DURATIONS, playing && pinned === null);
-  const active = pinned ?? step;
-  const View = VIEWS[active];
+  const t = useI18n().messages.home.services.demos.systems;
+  const { step, cycle, leaving, reduce } = useDemoLoop(DURATIONS, playing);
+  const [stackRef, stackHeight] = useHeight();
+  const [stockRef, stockHeight] = useHeight();
+  const sold = step >= 3;
+  const stocked = step >= 4;
+  const offset =
+    step < 2 ? (stockHeight - stackHeight) / 2 : step === 2 ? -(stackHeight + GAP) / 2 : 0;
 
   return (
-    <div className="flex flex-col gap-5">
-      <motion.div variants={STAGGER_IN} initial="hidden" animate="shown" custom={0}>
-        <DemoHeader
-          icon={<DashboardIcon size={18} />}
-          title={title}
-          status={subtitle}
-          live={false}
-        />
-      </motion.div>
-      <motion.div variants={STAGGER_IN} initial="hidden" animate="shown" custom={1}>
-        <Segmented
-          id="systems"
-          active={active}
-          onSelect={setPinned}
-          options={tabs.map((tab) => ({ key: tab, label: tab }))}
-        />
-      </motion.div>
+    <DemoStage key={cycle} leaving={leaving}>
       <motion.div
-        variants={STAGGER_IN}
-        initial="hidden"
-        animate="shown"
-        custom={2}
-        className="h-44"
+        animate={{ y: offset }}
+        transition={reduce ? { duration: 0 } : SPRING}
+        className="flex flex-col gap-3"
       >
-        <AnimatePresence mode="wait" initial={false}>
-          <motion.div key={active} {...RISE} transition={{ duration: 0.35, ease: EASE_OUT }}>
-            <View />
-          </motion.div>
-        </AnimatePresence>
+        <div ref={stackRef}>
+          <NoteStack count={Math.min(Math.max(step - 2, 0), 3)} />
+        </div>
+
+        <Pop show={step >= 1} reduce={reduce} y={20}>
+          <Card className="p-5">
+            <p className="text-sm text-muted">{t.cash}</p>
+            <CountUp
+              from={CASH.before}
+              to={CASH.after}
+              prefix="$ "
+              active={sold}
+              reduce={reduce}
+              className="mt-1 block text-4xl font-medium tracking-tight text-ink"
+            />
+            <div className="mt-5 flex h-20 items-end gap-2">
+              {BARS.map((height, index) => (
+                <motion.span
+                  key={height}
+                  initial={reduce ? false : { height: 0 }}
+                  animate={{ height: step >= 1 ? `${height}%` : "0%" }}
+                  transition={{
+                    duration: 0.7,
+                    delay: 0.1 + index * 0.05,
+                    ease: EASE_OUT,
+                  }}
+                  className="flex-1 rounded-md bg-border"
+                />
+              ))}
+              <motion.span
+                initial={reduce ? false : { height: 0 }}
+                animate={{
+                  height: `${sold ? LAST_BAR.after : LAST_BAR.before}%`,
+                }}
+                transition={{ duration: 0.8, ease: EASE_OUT }}
+                className="flex-1 rounded-md bg-accent"
+              />
+            </div>
+          </Card>
+        </Pop>
+
+        <div ref={stockRef}>
+          <Pop show={step >= 2} reduce={reduce} y={20}>
+            <Card className="flex items-center gap-3 px-5 py-4">
+              <StockIcon size={20} className="shrink-0 text-muted" />
+              <div className="flex-1">
+                <div className="flex justify-between text-sm">
+                  <span className="text-ink">{t.stock}</span>
+                  <CountUp
+                    from={24}
+                    to={22}
+                    active={stocked}
+                    reduce={reduce}
+                    className="font-medium text-ink"
+                  />
+                </div>
+                <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-border">
+                  <span
+                    className={cn(
+                      "block h-full rounded-full bg-ink transition-[width] duration-1000 ease-out",
+                      stocked ? "w-7/12" : "w-9/12",
+                    )}
+                  />
+                </div>
+              </div>
+            </Card>
+          </Pop>
+        </div>
       </motion.div>
-    </div>
+    </DemoStage>
   );
 }
