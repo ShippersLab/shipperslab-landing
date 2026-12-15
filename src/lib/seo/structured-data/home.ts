@@ -1,4 +1,4 @@
-import type { Graph, Person, ProfessionalService, WebSite } from "schema-dts";
+import type { Graph, ProfessionalService, WebSite } from "schema-dts";
 
 import { services } from "@/content/services";
 import { getServiceContent } from "@/content/services/content";
@@ -6,22 +6,14 @@ import { languageTags, type Locale } from "@/i18n/config";
 import { getMessages } from "@/i18n/get-messages";
 import { localizedUrl } from "@/i18n/paths";
 import { getOrganizationCopy, organizationIdentity } from "@/lib/seo/shared/organization";
-import { ORGANIZATION_ID, websiteId } from "@/lib/seo/structured-data/shared";
-import { site, team } from "@/lib/site";
+import { buildFounders, ORGANIZATION_ID, websiteId } from "@/lib/seo/structured-data/shared";
+import { site } from "@/lib/site";
 
 export function buildHomeStructuredData(lang: Locale): Graph {
   const messages = getMessages(lang);
   const copy = getOrganizationCopy(lang);
 
-  const founders: Person[] = team.map((member) => ({
-    "@type": "Person",
-    "@id": `${site.url}/#${member.id}`,
-    name: member.name,
-    jobTitle: messages.team.members[member.id].role,
-    ...(member.avatar ? { image: `${site.url}${member.avatar}` } : {}),
-    worksFor: { "@id": ORGANIZATION_ID },
-    sameAs: member.links.map((link) => link.url),
-  }));
+  const founders = buildFounders(lang);
 
   const organization: ProfessionalService = {
     "@type": "ProfessionalService",
