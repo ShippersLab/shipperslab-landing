@@ -1,6 +1,6 @@
 export type ArticleEntry = {
   slug: string;
-  category: "systems" | "pricing" | "web";
+  category: "systems" | "pricing" | "web" | "automation";
   datePublished: string;
   dateModified: string;
   authorId: string;

@@ -1,0 +1,191 @@
+{
+  "title": "Order management for small businesses: a practical guide",
+  "metaDescription": "How a small business can organize order management: the path of every order, the statuses it needs and what to ask of an order management tool.",
+  "excerpt": "The path of an order from the moment it arrives until it is paid, the statuses it should have and when a custom system makes sense.",
+  "coverAlt": "Squares arriving from several directions and lining up on a single track with five stops",
+  "intro": [
+    "Orders come in through WhatsApp, email, phone calls and sales reps. Each channel ends up somewhere different and nobody has the full list. That is how you get orders nobody confirmed, deliveries with missing items and invoices that never go out.",
+    "This guide helps you organize order management before you pick a tool, and shows what to ask of a [custom management system](/sistemas-de-gestion) if you need one."
+  ],
+  "sections": [
+    {
+      "title": "Map the path of an order",
+      "paragraphs": [
+        "Take a real order from last week and follow it from start to finish. Almost every order goes through these steps:"
+      ],
+      "ordered": true,
+      "items": [
+        "It arrives. Which channel it came through and who received it.",
+        "It is confirmed. Price, available stock, payment terms and delivery date.",
+        "It is prepared. Who puts it together and what happens when something is missing.",
+        "It is delivered. Shipping, pickup or deliveries in several batches.",
+        "It is invoiced and paid. Upfront, bank transfer or on account."
+      ],
+      "closing": "For each step, write down who does it and where it gets recorded. The steps that only live in someone's head are the first ones to fix."
+    },
+    {
+      "title": "The statuses every order needs",
+      "paragraphs": [
+        "An organized order is always in a status the whole team reads the same way. These cover most small businesses:"
+      ],
+      "table": {
+        "caption": "Order statuses and who moves each one",
+        "labelColumn": "Status",
+        "columns": [
+          "What it means",
+          "Who moves it"
+        ],
+        "rows": [
+          {
+            "label": "Received",
+            "cells": [
+              "It arrived, but nobody has checked price or stock yet.",
+              "Whoever handles the channel."
+            ]
+          },
+          {
+            "label": "Confirmed",
+            "cells": [
+              "The customer accepted price and date. Stock is reserved.",
+              "Sales or admin."
+            ]
+          },
+          {
+            "label": "In preparation",
+            "cells": [
+              "It is being put together in the warehouse or in production.",
+              "Warehouse or production."
+            ]
+          },
+          {
+            "label": "Delivered",
+            "cells": [
+              "The customer received it, in full or in part.",
+              "Logistics or whoever delivers."
+            ]
+          },
+          {
+            "label": "Paid",
+            "cells": [
+              "It is invoiced and paid, or charged to the customer's account.",
+              "Admin."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Signs that orders are slipping through",
+      "paragraphs": [
+        "If two or more of these happen in a month, it is time to fix the process:"
+      ],
+      "items": [
+        "A customer asks about their order and nobody can answer without calling someone.",
+        "Someone confirms an item that is out of stock.",
+        "Each sales rep keeps their own spreadsheet or their own chat with customers.",
+        "Some delivered orders have not been invoiced yet.",
+        "Finding out what is pending means opening three files."
+      ]
+    },
+    {
+      "title": "What an order management tool should do",
+      "paragraphs": [
+        "Whether it is a spreadsheet, off-the-shelf software or a custom system, ask for this:"
+      ],
+      "items": [
+        "One inbox. Orders from WhatsApp, email, sales reps and the online store land on the same list.",
+        "Stock on confirmation. Confirming an order reserves the goods so nobody sells them twice.",
+        "Prices per customer. Price lists, discounts and payment terms for each customer.",
+        "Visible statuses. Anyone on the team can see which step each order is in.",
+        "Permissions. Each person sees and changes only what they should.",
+        "Today's pending work. What needs to be prepared, delivered and collected today."
+      ]
+    },
+    {
+      "title": "Wholesale and B2B orders",
+      "paragraphs": [
+        "When you sell to other companies, things show up that tools built for retail rarely include: a different price list per customer, customer purchase orders, partial deliveries, accounts with running balances and make-to-order production.",
+        "If the way you work depends on those rules, check carefully whether an off-the-shelf tool covers them or pushes you to handle them on the side, back in a spreadsheet."
+      ]
+    },
+    {
+      "title": "Spreadsheet, off-the-shelf software or a custom system",
+      "paragraphs": [],
+      "table": {
+        "caption": "Three ways to manage orders",
+        "labelColumn": "Option",
+        "columns": [
+          "When it works",
+          "Watch out for"
+        ],
+        "rows": [
+          {
+            "label": "Organized spreadsheet",
+            "cells": [
+              "A few orders a day and one or two people entering them.",
+              "Nothing warns you when someone overwrites data or enters the same order twice."
+            ]
+          },
+          {
+            "label": "Off-the-shelf software",
+            "cells": [
+              "You sell like most of your industry and the software covers your steps.",
+              "Test it with real orders before paying for a year."
+            ]
+          },
+          {
+            "label": "Custom system",
+            "cells": [
+              "You have your own rules for pricing, deliveries or production.",
+              "Get the scope in writing and start with the part that hurts most."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "How we help",
+      "paragraphs": [
+        "We build [custom management systems](/sistemas-de-gestion) for small businesses, with orders connected to stock, cash and invoicing. If orders come in through WhatsApp, an [AI agent](/bots-con-ia) can take them and leave them in the system, and an [integration](/integraciones) connects them with the tools you already use.",
+        "If you still work in Excel, start with [Excel or a management system?](/articulos/excel-o-sistema-de-gestion). To see what it could cost, continue with [how much a custom system costs](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before choosing an order system",
+    "intro": "With these points clear, any provider can tell you whether their tool fits:",
+    "items": [
+      "I have mapped the path of an order, step by step.",
+      "I know which channels orders come through and how many arrive on each.",
+      "I defined the statuses and who moves each one.",
+      "I have the price lists and terms for each customer at hand.",
+      "I know what it has to connect with: stock, invoicing, WhatsApp or an online store."
+    ],
+    "closing": "With that, you can write the scope and compare options."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "What is an order management system?",
+        "answer": "It is the tool where each order is entered and tracked, from the moment it arrives until it is paid, with stock and prices connected."
+      },
+      {
+        "question": "Can WhatsApp orders be entered automatically?",
+        "answer": "Yes. An agent connected to the official WhatsApp Business API can take the order, confirm it with the customer and leave it in the system for someone to review."
+      },
+      {
+        "question": "Does it work for wholesale orders?",
+        "answer": "Yes, as long as it handles price lists per customer, partial deliveries and customer accounts. That is the first thing to ask before choosing."
+      },
+      {
+        "question": "Does it connect with invoicing?",
+        "answer": "It can. Usually, delivering or collecting an order creates the invoice in the system you already use."
+      },
+      {
+        "question": "Can I start with orders only and add the rest later?",
+        "answer": "Yes. Starting with orders and adding stock or cash later is a common way to begin without slowing the business down."
+      }
+    ]
+  }
+}

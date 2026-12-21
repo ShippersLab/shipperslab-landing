@@ -1,0 +1,191 @@
+{
+  "title": "Sistema de gestión de pedidos para pymes: cómo ordenarlos",
+  "metaDescription": "Cómo ordenar la gestión de pedidos de una pyme: el recorrido de cada pedido, los estados que necesita y qué pedirle a un gestor de pedidos.",
+  "excerpt": "El recorrido de un pedido desde que entra hasta que se cobra, los estados que tiene que tener y cuándo conviene un sistema a medida.",
+  "coverAlt": "Cuadrados que llegan desde varios lados y se ordenan en una sola línea con cinco paradas",
+  "intro": [
+    "Los pedidos entran por WhatsApp, por mail, por teléfono y por los vendedores. Cada canal termina en un lugar distinto y nadie tiene la lista completa. Así aparecen los pedidos que nadie confirmó, las entregas con faltantes y las facturas que se olvidan.",
+    "Esta guía te ayuda a ordenar la gestión de pedidos antes de elegir una herramienta, y a saber qué pedirle a un [sistema de gestión a medida](/sistemas-de-gestion) si lo necesitás."
+  ],
+  "sections": [
+    {
+      "title": "Dibujá el recorrido de un pedido",
+      "paragraphs": [
+        "Tomá un pedido real de la semana pasada y seguilo de punta a punta. Casi todos pasan por estos pasos:"
+      ],
+      "ordered": true,
+      "items": [
+        "Entra. Por qué canal llegó y quién lo recibió.",
+        "Se confirma. Precio, stock disponible, condición de pago y fecha de entrega.",
+        "Se prepara. Quién arma el pedido y qué pasa si falta algo.",
+        "Se entrega. Envío, retiro o entregas en varias tandas.",
+        "Se factura y se cobra. Contado, transferencia o cuenta corriente."
+      ],
+      "closing": "En cada paso anotá quién lo hace y dónde queda registrado. Los pasos que solo existen en la cabeza de alguien son los primeros que hay que ordenar."
+    },
+    {
+      "title": "Los estados que necesita cada pedido",
+      "paragraphs": [
+        "Un pedido ordenado siempre está en un estado que todo el equipo entiende igual. Estos alcanzan para la mayoría de las pymes:"
+      ],
+      "table": {
+        "caption": "Estados de un pedido y quién lo mueve",
+        "labelColumn": "Estado",
+        "columns": [
+          "Qué significa",
+          "Quién lo mueve"
+        ],
+        "rows": [
+          {
+            "label": "Recibido",
+            "cells": [
+              "Llegó, pero todavía nadie revisó precio ni stock.",
+              "Quien atiende el canal."
+            ]
+          },
+          {
+            "label": "Confirmado",
+            "cells": [
+              "El cliente aceptó precio y fecha. El stock queda reservado.",
+              "Ventas o administración."
+            ]
+          },
+          {
+            "label": "En preparación",
+            "cells": [
+              "Se está armando en el depósito o en producción.",
+              "Depósito o producción."
+            ]
+          },
+          {
+            "label": "Entregado",
+            "cells": [
+              "El cliente lo recibió, completo o en parte.",
+              "Logística o quien entrega."
+            ]
+          },
+          {
+            "label": "Cobrado",
+            "cells": [
+              "Está facturado y pagado, o cargado en la cuenta corriente.",
+              "Administración."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Señales de que los pedidos se te escapan",
+      "paragraphs": [
+        "Si te pasan dos o más de estas cosas por mes, toca ordenar el proceso:"
+      ],
+      "items": [
+        "Un cliente pregunta cómo viene su pedido y nadie sabe responder sin llamar a alguien.",
+        "Se confirma algo que no hay en stock.",
+        "Cada vendedor tiene su propia planilla o su propio chat con los clientes.",
+        "Hay pedidos entregados que todavía no se facturaron.",
+        "Para saber qué hay pendiente hay que juntar tres archivos."
+      ]
+    },
+    {
+      "title": "Qué tiene que hacer un gestor de pedidos",
+      "paragraphs": [
+        "Sea una planilla, un programa ya hecho o un sistema a medida, pedile esto:"
+      ],
+      "items": [
+        "Una sola entrada. Los pedidos de WhatsApp, mail, vendedores y tienda online terminan en la misma lista.",
+        "Stock al confirmar. Al confirmar un pedido se reserva la mercadería y nadie la vuelve a vender.",
+        "Precios por cliente. Listas de precios, descuentos y condiciones de pago de cada cliente.",
+        "Estados a la vista. Cualquiera del equipo ve en qué paso está cada pedido.",
+        "Permisos. Cada persona ve y cambia lo que le corresponde.",
+        "Pendientes del día. Qué hay que preparar, entregar y cobrar hoy."
+      ]
+    },
+    {
+      "title": "Pedidos mayoristas e industriales",
+      "paragraphs": [
+        "Cuando le vendés a otras empresas aparecen cosas que los programas pensados para comercios no suelen traer: listas de precios distintas por cliente, órdenes de compra del cliente, entregas parciales, cuenta corriente con saldo y producción contra pedido.",
+        "Si tu forma de trabajar depende de esas reglas, conviene revisar con cuidado si un programa ya hecho las cubre o si te obliga a resolverlas por fuera, otra vez en una planilla."
+      ]
+    },
+    {
+      "title": "Planilla, programa ya hecho o sistema a medida",
+      "paragraphs": [],
+      "table": {
+        "caption": "Tres caminos para gestionar pedidos",
+        "labelColumn": "Camino",
+        "columns": [
+          "Cuándo sirve",
+          "Ojo con"
+        ],
+        "rows": [
+          {
+            "label": "Planilla ordenada",
+            "cells": [
+              "Pocos pedidos por día y una o dos personas que cargan.",
+              "Nadie te avisa si alguien pisa un dato o carga dos veces el mismo pedido."
+            ]
+          },
+          {
+            "label": "Programa ya hecho",
+            "cells": [
+              "Vendés como la mayoría de tu rubro y el programa cubre tus pasos.",
+              "Probalo con pedidos reales antes de pagar el año."
+            ]
+          },
+          {
+            "label": "Sistema a medida",
+            "cells": [
+              "Tenés reglas propias de precios, entregas o producción.",
+              "Pedí el alcance por escrito y arrancá por la parte que más duele."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Construimos [sistemas de gestión a medida](/sistemas-de-gestion) para pymes, con los pedidos conectados al stock, la caja y la facturación. Si los pedidos llegan por WhatsApp, un [agente de IA](/bots-con-ia) puede tomarlos y dejarlos cargados, y con una [integración](/integraciones) se conectan con lo que ya usás.",
+        "Si todavía trabajás en Excel, empezá por la guía [¿Excel o sistema de gestión?](/articulos/excel-o-sistema-de-gestion). Para saber cuánto puede salir, seguí con [cuánto cuesta un sistema a medida](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Antes de elegir un sistema de pedidos",
+    "intro": "Con estos puntos claros, cualquier proveedor te puede decir si su herramienta sirve:",
+    "items": [
+      "Tengo dibujado el recorrido de un pedido, paso por paso.",
+      "Sé por qué canales entran los pedidos y cuántos llegan por cada uno.",
+      "Definí los estados y quién mueve cada uno.",
+      "Tengo a mano las listas de precios y las condiciones de cada cliente.",
+      "Sé con qué se tiene que conectar: stock, facturación, WhatsApp o tienda online."
+    ],
+    "closing": "Con eso ya se puede escribir el alcance y comparar opciones."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Qué es un sistema de gestión de pedidos?",
+        "answer": "Es la herramienta donde se carga cada pedido y se sigue su estado, desde que entra hasta que se cobra, con el stock y los precios conectados."
+      },
+      {
+        "question": "¿Los pedidos de WhatsApp pueden quedar cargados solos?",
+        "answer": "Sí. Un agente conectado a la API oficial de WhatsApp Business puede tomar el pedido, confirmarlo con el cliente y dejarlo en el sistema para que alguien lo revise."
+      },
+      {
+        "question": "¿Sirve para pedidos mayoristas?",
+        "answer": "Sí, siempre que maneje listas de precios por cliente, entregas parciales y cuenta corriente. Es lo primero que conviene preguntar antes de elegir."
+      },
+      {
+        "question": "¿Se conecta con la facturación?",
+        "answer": "Puede hacerlo. Lo habitual es que al entregar o cobrar un pedido se genere la factura en el sistema que ya usás."
+      },
+      {
+        "question": "¿Puedo empezar solo con pedidos y sumar el resto después?",
+        "answer": "Sí. Empezar por pedidos y sumar stock o caja más adelante es una forma común de arrancar sin frenar el negocio."
+      }
+    ]
+  }
+}

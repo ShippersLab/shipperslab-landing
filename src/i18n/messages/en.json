@@ -402,9 +402,9 @@
   "articles": {
     "navLabel": "Articles",
     "metaTitle": "Articles",
-    "metaDescription": "Guides for small business owners in Argentina: when to leave Excel, how to request a software quote and whether you need a website.",
+    "metaDescription": "Guides for small business owners in Argentina: when to leave Excel, how to organize orders, whether a sales bot pays off and how to request a quote.",
     "title": "Guides to make better calls in your business.",
-    "description": "Tests, tables and checklists on systems, quotes and websites for shops and small businesses.",
+    "description": "Tests, tables and checklists on systems, orders, bots, quotes and websites for shops and small businesses.",
     "servicesTitle": "Other services",
     "moreTitle": "More articles",
     "breadcrumbLabel": "Breadcrumb",
@@ -414,7 +414,8 @@
     "categories": {
       "systems": "Systems",
       "pricing": "Quotes",
-      "web": "Websites"
+      "web": "Websites",
+      "automation": "Automation"
     }
   },
   "home": {

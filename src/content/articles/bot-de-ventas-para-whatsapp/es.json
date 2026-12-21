@@ -1,0 +1,149 @@
+{
+  "title": "Bot de ventas para WhatsApp: qué hace y cuándo conviene",
+  "metaDescription": "Qué tareas de venta puede resolver un bot de WhatsApp, cuáles conviene dejar a una persona, qué cuesta mantenerlo y cómo probarlo antes de invertir.",
+  "excerpt": "Qué tareas puede resolver solo, cuáles dejarle a tu equipo y una prueba con tus propios chats para saber si te conviene.",
+  "coverAlt": "Burbujas de chat apiladas, algunas en naranja, con una línea punteada que pasa a un círculo aparte",
+  "intro": [
+    "Muchas ventas empiezan con un mensaje corto: precio, talle, stock, envío. Si la respuesta tarda horas, el cliente sigue buscando en otro lado. Y el equipo pasa buena parte del día contestando lo mismo.",
+    "Un bot de ventas responde esas consultas al momento, arma el pedido y le pasa la conversación a una persona cuando hace falta. Esta guía te ayuda a decidir si te conviene y qué pedirle a un [bot con IA](/bots-con-ia)."
+  ],
+  "sections": [
+    {
+      "title": "Qué puede hacer un bot de ventas",
+      "paragraphs": [
+        "Con los datos de tu negocio al día, un bot puede:"
+      ],
+      "items": [
+        "Responder consultas. Precios, stock, horarios, zonas de envío y medios de pago.",
+        "Armar el pedido. Pregunta lo que falta y lo deja cargado para preparar.",
+        "Pasar los datos de pago. Un link de pago o los datos para transferir.",
+        "Retomar consultas. Escribe a quien preguntó y no terminó de comprar.",
+        "Avisar al equipo. Manda un resumen cuando una venta necesita a alguien."
+      ]
+    },
+    {
+      "title": "Lo que conviene dejar a una persona",
+      "paragraphs": [
+        "El bot rinde en lo que se repite. Estas conversaciones conviene que las tome alguien del equipo:"
+      ],
+      "items": [
+        "Descuentos o precios fuera de la lista.",
+        "Reclamos y devoluciones.",
+        "Pedidos grandes o con condiciones especiales.",
+        "Cualquier respuesta que el bot no pueda confirmar con un dato."
+      ],
+      "closing": "Un buen bot lo dice de entrada y deriva la charla con todo el contexto, para que el cliente no repita nada."
+    },
+    {
+      "title": "Bot con menú, bot con IA o los dos",
+      "paragraphs": [],
+      "table": {
+        "caption": "Tres formas de armar un bot de ventas",
+        "labelColumn": "Tipo",
+        "columns": [
+          "Sirve cuando",
+          "Límite"
+        ],
+        "rows": [
+          {
+            "label": "Menú con opciones",
+            "cells": [
+              "Las preguntas son pocas y siempre iguales.",
+              "El cliente tiene que seguir el menú y muchos lo abandonan."
+            ]
+          },
+          {
+            "label": "Bot con IA",
+            "cells": [
+              "Los clientes preguntan a su manera y con errores de tipeo.",
+              "Necesita datos al día y límites claros sobre lo que puede prometer."
+            ]
+          },
+          {
+            "label": "Mixto",
+            "cells": [
+              "Querés que entienda cualquier pregunta y que precios y confirmaciones sigan reglas fijas.",
+              "Lleva más trabajo al principio."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "La prueba antes de invertir",
+      "paragraphs": [
+        "Antes de pedir presupuesto, mirá tus propios chats:"
+      ],
+      "ordered": true,
+      "items": [
+        "Elegí las conversaciones de las últimas dos semanas.",
+        "Marcá las que repiten una pregunta: precio, stock, envío, horario.",
+        "Contá cuántas se resolvían con un dato que ya tenés en una lista o planilla.",
+        "Contá cuántas llegaron fuera de horario o tardaron más de una hora en tener respuesta.",
+        "Anotá en cuántas el cliente dejó de contestar después de la primera respuesta."
+      ],
+      "closing": "Si buena parte se responde con un dato o llega cuando nadie puede atender, un bot tiene trabajo de sobra. Si casi todas son consultas únicas, conviene ordenar primero la información."
+    },
+    {
+      "title": "Qué necesita para funcionar",
+      "paragraphs": [],
+      "items": [
+        "La API oficial de WhatsApp Business. Es la forma permitida de conectar un bot a tu número.",
+        "Datos al día. Lista de precios y stock en un sistema o, para empezar, en una planilla bien cuidada.",
+        "Límites escritos. Qué puede responder, qué no puede prometer y cuándo deriva.",
+        "Alguien que lea los avisos. Las ventas que el bot deriva necesitan respuesta rápida."
+      ]
+    },
+    {
+      "title": "Cuánto cuesta mantenerlo",
+      "paragraphs": [
+        "Además de construirlo hay costos mensuales: los mensajes de WhatsApp, que cobra Meta según el tipo de mensaje y el país; el uso del modelo de IA, si lo tiene; y el servidor donde corre. Pedí que cada uno figure por separado en la propuesta.",
+        "Sumá también un tiempo de ajuste: las primeras semanas con conversaciones reales muestran qué preguntas faltaban y qué respuestas hay que corregir."
+      ]
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Armamos [bots con IA](/bots-con-ia) que atienden, toman pedidos y avisan a tu equipo, conectados a tus herramientas con [integraciones](/integraciones). Usamos IA donde suma y reglas simples donde alcanzan.",
+        "Si los pedidos que toma el bot no tienen dónde quedar ordenados, leé también la guía de [gestión de pedidos](/articulos/sistema-de-gestion-de-pedidos)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Antes de pedir un bot de ventas",
+    "intro": "Con esto listo, la primera charla rinde mucho más:",
+    "items": [
+      "Hice la prueba de dos semanas con mis chats.",
+      "Tengo la lista de precios y el stock en un solo lugar.",
+      "Sé qué consultas quiero que responda y cuáles no.",
+      "Sé quién del equipo toma las conversaciones derivadas.",
+      "Sé dónde tienen que quedar los pedidos: planilla, sistema o tienda online."
+    ],
+    "closing": "Con eso se puede escribir el alcance y calcular los costos mensuales."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Un bot puede cerrar la venta solo?",
+        "answer": "En compras simples, sí: responde, arma el pedido y pasa los datos de pago. En ventas con negociación o condiciones especiales, conviene que derive a una persona."
+      },
+      {
+        "question": "¿Qué pasa si el cliente pregunta algo que el bot no sabe?",
+        "answer": "Lo dice y pasa la conversación a alguien del equipo con el contexto, para que el cliente no tenga que repetir nada."
+      },
+      {
+        "question": "¿Sirve también para Instagram?",
+        "answer": "Sí. Instagram tiene su propia API oficial para mensajes y la lógica del bot puede ser la misma."
+      },
+      {
+        "question": "¿Necesito un sistema de gestión para tener un bot?",
+        "answer": "No hace falta para empezar. El bot necesita leer precios y stock de algún lado, y una planilla al día alcanza al principio."
+      },
+      {
+        "question": "¿Cuánto tarda en estar listo?",
+        "answer": "Depende de cuántas tareas tenga. Lo habitual es arrancar con una sola, como responder precios y stock, y sumar el resto con conversaciones reales."
+      }
+    ]
+  }
+}

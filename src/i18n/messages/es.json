@@ -402,9 +402,9 @@
   "articles": {
     "navLabel": "Artículos",
     "metaTitle": "Artículos",
-    "metaDescription": "Guías para dueños de pymes y comercios en Argentina: cuándo dejar Excel, cómo pedir un presupuesto de software y si te conviene una web.",
+    "metaDescription": "Guías para dueños de pymes y comercios en Argentina: cuándo dejar Excel, cómo ordenar los pedidos, si te conviene un bot de ventas y cómo pedir presupuesto.",
     "title": "Guías para decidir mejor en tu negocio.",
-    "description": "Pruebas, tablas y checklists sobre sistemas, presupuestos y webs para pymes y comercios.",
+    "description": "Pruebas, tablas y checklists sobre sistemas, pedidos, bots, presupuestos y webs para pymes y comercios.",
     "servicesTitle": "Otros servicios",
     "moreTitle": "Más artículos",
     "breadcrumbLabel": "Ruta de navegación",
@@ -414,7 +414,8 @@
     "categories": {
       "systems": "Sistemas",
       "pricing": "Presupuestos",
-      "web": "Webs"
+      "web": "Webs",
+      "automation": "Automatizaciones"
     }
   },
   "home": {
