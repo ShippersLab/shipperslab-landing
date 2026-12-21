@@ -1,0 +1,149 @@
+{
+  "title": "WhatsApp sales bot: what it does and when it pays off",
+  "metaDescription": "Which sales tasks a WhatsApp bot can handle, which ones to leave to a person, what it costs to run and how to test the idea before investing.",
+  "excerpt": "What it can handle alone, what to leave to your team and a test with your own chats to see if it is worth it.",
+  "coverAlt": "Stacked chat bubbles, some in orange, with a dotted line handing off to a separate circle",
+  "intro": [
+    "Many sales start with a short message: price, size, stock, shipping. If the reply takes hours, the customer keeps looking elsewhere. Meanwhile, your team spends a good part of the day answering the same questions.",
+    "A sales bot answers those questions right away, builds the order and hands the conversation to a person when needed. This guide helps you decide whether it makes sense and what to ask of an [AI bot](/bots-con-ia)."
+  ],
+  "sections": [
+    {
+      "title": "What a sales bot can do",
+      "paragraphs": [
+        "With your business data up to date, a bot can:"
+      ],
+      "items": [
+        "Answer questions. Prices, stock, opening hours, delivery areas and payment methods.",
+        "Build the order. It asks for what is missing and leaves the order ready to prepare.",
+        "Share payment details. A payment link or bank transfer details.",
+        "Follow up. It writes back to people who asked and did not finish buying.",
+        "Alert the team. It sends a summary when a sale needs someone."
+      ]
+    },
+    {
+      "title": "What to leave to a person",
+      "paragraphs": [
+        "A bot pays off on what repeats. These conversations are better handled by someone on the team:"
+      ],
+      "items": [
+        "Discounts or prices outside the list.",
+        "Complaints and returns.",
+        "Large orders or orders with special terms.",
+        "Any answer the bot cannot back with data."
+      ],
+      "closing": "A good bot says so upfront and hands over the conversation with its full context, so the customer does not have to repeat anything."
+    },
+    {
+      "title": "Menu bot, AI bot or both",
+      "paragraphs": [],
+      "table": {
+        "caption": "Three ways to build a sales bot",
+        "labelColumn": "Type",
+        "columns": [
+          "Works when",
+          "Limit"
+        ],
+        "rows": [
+          {
+            "label": "Menu of options",
+            "cells": [
+              "Questions are few and always the same.",
+              "Customers have to follow the menu and many drop off."
+            ]
+          },
+          {
+            "label": "AI bot",
+            "cells": [
+              "Customers ask in their own words, typos included.",
+              "It needs current data and clear limits on what it can promise."
+            ]
+          },
+          {
+            "label": "Hybrid",
+            "cells": [
+              "You want it to understand any question while prices and confirmations follow fixed rules.",
+              "More work at the start."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "The test before investing",
+      "paragraphs": [
+        "Before asking for a quote, look at your own chats:"
+      ],
+      "ordered": true,
+      "items": [
+        "Pick the conversations from the last two weeks.",
+        "Mark the ones that repeat a question: price, stock, shipping, opening hours.",
+        "Count how many could be answered with data you already have in a list or spreadsheet.",
+        "Count how many arrived after hours or waited more than an hour for a reply.",
+        "Note how many customers stopped replying after the first answer."
+      ],
+      "closing": "If a good share can be answered with data or arrives when nobody can reply, a bot has plenty of work to do. If almost all are one-off questions, organize your information first."
+    },
+    {
+      "title": "What it needs to work",
+      "paragraphs": [],
+      "items": [
+        "The official WhatsApp Business API. It is the approved way to connect a bot to your number.",
+        "Current data. Price list and stock in a system or, to start, in a well-kept spreadsheet.",
+        "Written limits. What it can answer, what it cannot promise and when it hands over.",
+        "Someone who reads the alerts. Sales the bot hands over need a quick reply."
+      ]
+    },
+    {
+      "title": "What it costs to run",
+      "paragraphs": [
+        "Beyond building it, there are monthly costs: WhatsApp messages, which Meta charges by message type and country; AI model usage, if it has one; and the server it runs on. Ask for each one to appear separately in the proposal.",
+        "Plan for a tuning period too: the first weeks of real conversations show which questions were missing and which answers need fixing."
+      ]
+    },
+    {
+      "title": "How we help",
+      "paragraphs": [
+        "We build [AI bots](/bots-con-ia) that answer customers, take orders and alert your team, connected to your tools through [integrations](/integraciones). We use AI where it adds value and simple rules where they are enough.",
+        "If the orders the bot takes have nowhere organized to go, read the guide on [order management](/articulos/sistema-de-gestion-de-pedidos) too."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before asking for a sales bot",
+    "intro": "With this ready, the first call goes much further:",
+    "items": [
+      "I ran the two-week test with my chats.",
+      "I have the price list and stock in one place.",
+      "I know which questions I want it to answer and which ones not.",
+      "I know who on the team takes the conversations it hands over.",
+      "I know where orders should end up: spreadsheet, system or online store."
+    ],
+    "closing": "With that, the scope can be written and the monthly costs estimated."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Can a bot close a sale on its own?",
+        "answer": "For simple purchases, yes: it answers, builds the order and shares payment details. For sales with negotiation or special terms, it should hand over to a person."
+      },
+      {
+        "question": "What happens if a customer asks something the bot does not know?",
+        "answer": "It says so and hands the conversation to someone on the team with the context, so the customer does not have to repeat anything."
+      },
+      {
+        "question": "Does it work on Instagram too?",
+        "answer": "Yes. Instagram has its own official messaging API and the bot logic can stay the same."
+      },
+      {
+        "question": "Do I need a management system to have a bot?",
+        "answer": "Not to start. The bot needs to read prices and stock from somewhere, and an up-to-date spreadsheet is enough at first."
+      },
+      {
+        "question": "How long does it take to be ready?",
+        "answer": "It depends on how many tasks it has. The usual path is to start with one, such as answering price and stock questions, and add the rest with real conversations."
+      }
+    ]
+  }
+}

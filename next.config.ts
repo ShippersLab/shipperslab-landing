@@ -13,7 +13,7 @@ const retiredPages = {
   "/blog/como-pagarle-al-personal-de-eventos": "/casos/eventops",
   "/blog/como-migrar-de-woocommerce-a-tiendanube": "/integraciones",
   "/integraciones/tiendanube": "/integraciones",
-  "/sistemas-de-gestion/pedidos": "/sistemas-de-gestion",
+  "/sistemas-de-gestion/pedidos": "/articulos/sistema-de-gestion-de-pedidos",
   "/como-trabajamos": "/nosotros",
   "/empecemos": "/",
 };
