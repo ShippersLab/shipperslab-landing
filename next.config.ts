@@ -8,7 +8,27 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
-const blogRedirects = ["", "/en"].flatMap((prefix) => [
+const retiredPages = {
+  "/blog/como-organizar-una-empresa-de-eventos": "/casos/eventops",
+  "/blog/como-pagarle-al-personal-de-eventos": "/casos/eventops",
+  "/blog/como-migrar-de-woocommerce-a-tiendanube": "/integraciones",
+  "/integraciones/tiendanube": "/integraciones",
+  "/sistemas-de-gestion/pedidos": "/sistemas-de-gestion",
+  "/como-trabajamos": "/nosotros",
+  "/empecemos": "/",
+};
+
+function localizedDestination(prefix: string, destination: string) {
+  if (destination === "/") return prefix || "/";
+  return `${prefix}${destination}`;
+}
+
+const legacyRedirects = ["", "/en"].flatMap((prefix) => [
+  ...Object.entries(retiredPages).map(([source, destination]) => ({
+    source: `${prefix}${source}`,
+    destination: localizedDestination(prefix, destination),
+    permanent: true,
+  })),
   { source: `${prefix}/blog`, destination: `${prefix}/articulos`, permanent: true },
   { source: `${prefix}/blog/:slug`, destination: `${prefix}/articulos/:slug`, permanent: true },
 ]);
@@ -28,7 +48,7 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
-      ...blogRedirects,
+      ...legacyRedirects,
       { source: "/llms-full.txt", destination: "/llms.txt", permanent: true },
     ];
   },
