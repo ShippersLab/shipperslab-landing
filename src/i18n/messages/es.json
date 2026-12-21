@@ -168,8 +168,16 @@
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
       "metaTitle": "Tuturnero: turnos online con link y QR",
-      "metaDescription": "Tuturnero es nuestro turnero online para canchas y profesionales en Argentina. Tus clientes reservan con un link o un QR, sin cuenta y sin comisión.",
+      "metaDescription": "Tuturnero es nuestro turnero online para canchas, consultorios y peluquerías en Argentina. Tus clientes reservan con un link o un QR, sin cuenta y sin comisión.",
       "visitLabel": "Probar Tuturnero",
+      "features": [
+        "Página de reservas con link corto y QR",
+        "Reserva sin crear una cuenta",
+        "Reservas sin comisión",
+        "Sincronización con Google Calendar",
+        "Link de Google Meet para turnos a distancia",
+        "Galería de fotos del negocio"
+      ],
       "galleryTitle": "Galería",
       "galleryAlts": [
         "Inicio de Tuturnero con la vista previa de una página de reservas",
@@ -181,7 +189,7 @@
         "Planes de Tuturnero: Inicial gratis, Negocio, Pro y Cadena",
         "Página de reservas de ShippersLab en Tuturnero con el calendario y los horarios libres de un día"
       ],
-      "lead": "La página de turnos para canchas y profesionales. Tus clientes reservan con un link o un QR, sin cuenta y sin comisión.",
+      "lead": "La página de turnos para canchas, consultorios, profesionales independientes, peluquerías y estética. Tus clientes reservan con un link o un QR, sin cuenta y sin comisión.",
       "backLabel": "Todos los casos",
       "facts": [
         {
@@ -194,7 +202,7 @@
         },
         {
           "label": "Pensado para",
-          "value": "Canchas y profesionales"
+          "value": "Canchas, consultorios y peluquerías"
         },
         {
           "label": "Servicio",
@@ -205,8 +213,8 @@
         {
           "title": "Por qué lo construimos",
           "body": [
-            "Los complejos con canchas y los profesionales que atienden con turno suelen agendar por WhatsApp. Cada reserva es una charla: qué hay libre, a qué hora, confirmame.",
-            "Quisimos que reservar una cancha de pádel o un turno con el kinesiólogo tome un minuto y no dependa de que alguien conteste."
+            "Los complejos con canchas, los consultorios, las peluquerías y los profesionales que atienden con turno suelen agendar por WhatsApp. Cada reserva es una charla: qué hay libre, a qué hora, confirmame.",
+            "Quisimos que reservar una cancha de pádel, un turno con el kinesiólogo o un corte de pelo tome un minuto y no dependa de que alguien conteste."
           ]
         },
         {
@@ -219,7 +227,7 @@
         {
           "title": "Qué construimos",
           "body": [
-            "Una página de reservas con la marca del negocio, sus horarios y un link corto con QR. El cliente elige un horario libre, deja su nombre y reserva sin crear una cuenta. Ese horario se bloquea al instante y el negocio acepta o rechaza el pedido.",
+            "Una página de reservas con la marca del negocio, sus horarios y un link corto con QR. El cliente elige un horario libre, deja su nombre y reserva sin crear una cuenta. Ese horario se bloquea al instante y el negocio acepta o rechaza el pedido. Cada página suma una galería de fotos del negocio.",
             "En canchas, la misma página lista fútbol 5, fútbol 7 y pádel, con turnos de 60 o 90 minutos, y se puede cerrar una cancha por un torneo. Mirá cómo se ve en [tuturnero.app](https://tuturnero.app)."
           ]
         },

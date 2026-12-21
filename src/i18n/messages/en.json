@@ -168,8 +168,16 @@
       "title": "Tuturnero",
       "identity": "Tuturnero, de ShippersLab",
       "metaTitle": "Tuturnero: online bookings with a link and QR",
-      "metaDescription": "Tuturnero is our online booking page for courts and professionals in Argentina. Clients book with a link or a QR code, with no account and no commission.",
+      "metaDescription": "Tuturnero is our online booking page for courts, clinics and salons in Argentina. Clients book with a link or a QR code, with no account and no commission.",
       "visitLabel": "Try Tuturnero",
+      "features": [
+        "Booking page with a short link and QR code",
+        "Booking without an account",
+        "No commission on bookings",
+        "Google Calendar sync",
+        "Google Meet link for remote appointments",
+        "A photo gallery of the business"
+      ],
       "galleryTitle": "Gallery",
       "galleryAlts": [
         "Tuturnero home page with a preview of a booking page",
@@ -181,7 +189,7 @@
         "Tuturnero plans: free Inicial, Negocio, Pro and Cadena",
         "ShippersLab's booking page on Tuturnero with the calendar and a day's open time slots"
       ],
-      "lead": "The booking page for sports courts and professionals. Clients book with a link or a QR code, with no account and no commission.",
+      "lead": "The booking page for sports courts, clinics, independent professionals, and hair and beauty salons. Clients book with a link or a QR code, with no account and no commission.",
       "backLabel": "All projects",
       "facts": [
         {
@@ -194,7 +202,7 @@
         },
         {
           "label": "Built for",
-          "value": "Courts and professionals"
+          "value": "Courts, clinics and salons"
         },
         {
           "label": "Service",
@@ -205,8 +213,8 @@
         {
           "title": "Why we built it",
           "body": [
-            "Sports complexes and professionals who work by appointment usually book over WhatsApp. Every booking is a conversation: what is free, what time, can you confirm.",
-            "We wanted booking a padel court or a physical therapy slot to take a minute, without waiting on someone to reply."
+            "Sports complexes, clinics, salons and professionals who work by appointment usually book over WhatsApp. Every booking is a conversation: what is free, what time, can you confirm.",
+            "We wanted booking a padel court, a physical therapy slot or a haircut to take a minute, without waiting on someone to reply."
           ]
         },
         {
@@ -219,7 +227,7 @@
         {
           "title": "What we built",
           "body": [
-            "A booking page with the business's brand, its hours and a short link with a QR code. The client picks an open time, leaves a name and books without creating an account. That time is blocked right away, and the business accepts or declines the request.",
+            "A booking page with the business's brand, its hours and a short link with a QR code. The client picks an open time, leaves a name and books without creating an account. That time is blocked right away, and the business accepts or declines the request. Each page also has a photo gallery of the business.",
             "For courts, the same page lists five-a-side, seven-a-side and padel, with 60 or 90 minute slots, and a court can be closed for a tournament. See how it looks at [tuturnero.app](https://tuturnero.app)."
           ]
         },
