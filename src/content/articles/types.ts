@@ -28,6 +28,7 @@ type ArticleSection = {
   closing?: string;
   table?: ArticleTable;
   link?: ArticleLink;
+  download?: ArticleLink;
 };
 
 export type ArticleContent = {

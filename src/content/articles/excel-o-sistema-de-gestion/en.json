@@ -31,7 +31,11 @@
         "Multiply by 4 for a rough monthly figure.",
         "Multiply that by what an hour of work costs you. That is what you pay today to keep the spreadsheet going."
       ],
-      "closing": "Add up separately what each mistake cost: returned goods, discounts to make up for it, lost sales. With that total you can tell whether a quote is expensive or cheap for your business."
+      "closing": "Add up separately what each mistake cost: returned goods, discounts to make up for it, lost sales. With that total you can tell whether a quote is expensive or cheap for your business. If you would rather not do it by hand, this spreadsheet adds up the minutes and works out the monthly cost.",
+      "download": {
+        "label": "Download the spreadsheet",
+        "href": "/plantillas/one-week-test.xlsx"
+      }
     },
     {
       "title": "What to do with what you wrote down",
@@ -108,7 +112,7 @@
       "title": "How we help",
       "paragraphs": [
         "We build [custom management systems](/sistemas-de-gestion) for small and mid-size businesses. We start with the part that costs you most and you use it while we build the rest. If all you need is to join programs that already work, an [integration](/integraciones) is enough.",
-        "To see what it could cost in your case, read the guide to [custom system pricing](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+        "To see what it could cost in your case, read the guide to [custom system pricing](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida). If you have already decided to change, continue with [how to move from Excel to a system](/articulos/como-pasar-de-excel-a-un-sistema)."
       ]
     }
   ],
