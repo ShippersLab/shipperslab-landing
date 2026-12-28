@@ -30,16 +30,18 @@ export function ServicePage({ content, homeLabel, related, relatedTitle }: Servi
     <div className="mx-auto w-full max-w-article px-4 py-12 sm:px-6 sm:py-20">
       <article>
         <header>
-          <nav
-            aria-label={messages.articles.breadcrumbLabel}
-            className="flex flex-wrap gap-2 text-sm text-muted"
-          >
-            <LocalizedLink href="/" className={CRUMB_CLASS}>
-              {homeLabel}
-            </LocalizedLink>
-            <span aria-hidden>·</span>
-            <span className="text-ink">{content.navLabel}</span>
-          </nav>
+          <BlurReveal>
+            <nav
+              aria-label={messages.articles.breadcrumbLabel}
+              className="flex flex-wrap gap-2 text-sm text-muted"
+            >
+              <LocalizedLink href="/" className={CRUMB_CLASS}>
+                {homeLabel}
+              </LocalizedLink>
+              <span aria-hidden>·</span>
+              <span className="text-ink">{content.navLabel}</span>
+            </nav>
+          </BlurReveal>
           <h1 className="mt-6 font-display text-4xl leading-[1.12] tracking-display text-balance text-ink">
             <DiaTextReveal
               text={content.title}

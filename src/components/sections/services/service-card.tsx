@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 
 import { EASE_OUT } from "@/components/sections/services/motion";
 import { ServiceVisual, type ServiceId } from "@/components/sections/services/service-visual";
+import { BlurReveal } from "@/components/ui/animation/blur-reveal";
 import { DiaTextReveal } from "@/components/ui/animation/dia-text-reveal";
 import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
 import { WordReveal } from "@/components/ui/animation/word-reveal";
@@ -92,16 +93,18 @@ export function ServiceCard({
             </li>
           ))}
         </StaggerReveal>
-        <LocalizedLink
-          href={href}
-          className="group mt-6 inline-flex items-center gap-2 rounded-sm text-base font-medium text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink pointer-coarse:py-3"
-        >
-          {linkLabel}
-          <ArrowUpRightIcon
-            size={16}
-            className="shrink-0 text-muted transition-colors duration-200 ease-out group-hover:text-ink"
-          />
-        </LocalizedLink>
+        <BlurReveal delay={0.8} className="mt-6">
+          <LocalizedLink
+            href={href}
+            className="group inline-flex items-center gap-2 rounded-sm text-base font-medium text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink pointer-coarse:py-3"
+          >
+            {linkLabel}
+            <ArrowUpRightIcon
+              size={16}
+              className="shrink-0 text-muted transition-colors duration-200 ease-out group-hover:text-ink"
+            />
+          </LocalizedLink>
+        </BlurReveal>
       </div>
     </li>
   );
