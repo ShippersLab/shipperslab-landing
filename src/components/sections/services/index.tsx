@@ -3,7 +3,15 @@
 import { ServiceCard } from "@/components/sections/services/service-card";
 import type { ServiceId } from "@/components/sections/services/service-visual";
 import { SectionHeading } from "@/components/ui/section/section-heading";
+import type { ServicePageId } from "@/content/services";
 import { useI18n } from "@/i18n/provider";
+
+const SERVICE_PAGES: Record<ServiceId, ServicePageId> = {
+  systems: "sistemas-de-gestion",
+  bots: "bots-con-ia",
+  presence: "webs-y-catalogos",
+  products: "productos-digitales",
+};
 
 export function Services() {
   const { messages } = useI18n();
@@ -25,6 +33,8 @@ export function Services() {
             title={item.title}
             description={item.description}
             benefits={item.benefits}
+            href={`/${SERVICE_PAGES[item.id as ServiceId]}`}
+            linkLabel={item.linkLabel}
           />
         ))}
       </ul>

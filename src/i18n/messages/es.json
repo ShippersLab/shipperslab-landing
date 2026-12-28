@@ -62,6 +62,13 @@
     "call": "Agendá una llamada",
     "legal": "Hecho en Argentina.",
     "servicesTitle": "Servicios",
+    "services": {
+      "sistemas-de-gestion": "Sistemas de gestión",
+      "bots-con-ia": "Bots con IA",
+      "webs-y-catalogos": "Webs y tiendas",
+      "integraciones": "Integraciones",
+      "productos-digitales": "Productos digitales"
+    },
     "exploreTitle": "Explorar",
     "contactTitle": "Contacto",
     "message": "Mandanos un mensaje"
@@ -446,7 +453,8 @@
             "Stock y pedidos al día",
             "Cada venta registrada al momento",
             "Permisos por rol para tu equipo"
-          ]
+          ],
+          "linkLabel": "Ver sistemas de gestión"
         },
         {
           "id": "bots",
@@ -457,7 +465,8 @@
             "Atiende clientes a toda hora",
             "Automatiza tareas repetitivas",
             "Te avisa cuando hace falta una persona"
-          ]
+          ],
+          "linkLabel": "Ver bots con IA"
         },
         {
           "id": "presence",
@@ -468,7 +477,8 @@
             "Landing pages que convierten",
             "Tiendas y catálogos online",
             "Listas para Google y agentes de IA"
-          ]
+          ],
+          "linkLabel": "Ver webs y tiendas"
         },
         {
           "id": "products",
@@ -479,7 +489,8 @@
             "Validación antes de invertir",
             "Un solo equipo de punta a punta",
             "Un producto en uso, no una presentación"
-          ]
+          ],
+          "linkLabel": "Ver productos digitales"
         }
       ],
       "demos": {
