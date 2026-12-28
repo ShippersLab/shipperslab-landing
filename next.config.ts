@@ -11,7 +11,6 @@ const securityHeaders = [
 const retiredPages = {
   "/blog/como-organizar-una-empresa-de-eventos": "/casos/eventops",
   "/blog/como-pagarle-al-personal-de-eventos": "/casos/eventops",
-  "/blog/como-migrar-de-woocommerce-a-tiendanube": "/integraciones",
   "/integraciones/tiendanube": "/integraciones",
   "/sistemas-de-gestion/pedidos": "/articulos/sistema-de-gestion-de-pedidos",
   "/como-trabajamos": "/nosotros",

@@ -1,0 +1,194 @@
+{
+  "title": "Industrial order management: what the software has to handle",
+  "metaDescription": "What to ask of an industrial order management system: prices per customer, committed stock, partial deliveries and production. Includes a free spreadsheet.",
+  "excerpt": "Prices per customer, committed stock, partial deliveries and make-to-order production. Includes a free order tracking spreadsheet.",
+  "coverAlt": "A block of squares split into three deliveries, with one part still pending in a dashed outline",
+  "intro": [
+    "An order at a factory or a wholesaler is rarely done in a day. The customer has their own price list, orders a hundred units, takes sixty, and the other forty depend on what comes out of production.",
+    "This guide covers what an industrial order management system has to handle and how to test one before you pay for it. There is also a spreadsheet to keep you organized while you decide. If you are only starting to sort out the process, read the guide to [order management for small businesses](/articulos/sistema-de-gestion-de-pedidos) first."
+  ],
+  "sections": [
+    {
+      "title": "How it differs from a counter sale",
+      "paragraphs": [
+        "In a shop, the customer pays and leaves with the goods. When you sell to other companies, the order stays open for days or weeks and changes along the way."
+      ],
+      "table": {
+        "caption": "Counter sale and industrial order, point by point",
+        "labelColumn": "Point",
+        "columns": [
+          "Counter",
+          "Factory or wholesaler"
+        ],
+        "rows": [
+          {
+            "label": "Price",
+            "cells": [
+              "One for everybody.",
+              "Depends on the customer, the volume and the date."
+            ]
+          },
+          {
+            "label": "Delivery",
+            "cells": [
+              "On the spot.",
+              "On a promised date, often in parts."
+            ]
+          },
+          {
+            "label": "Stock",
+            "cells": [
+              "What is on the shelf.",
+              "What you have, minus what is committed, plus what is in production."
+            ]
+          },
+          {
+            "label": "Payment",
+            "cells": [
+              "Cash or card.",
+              "On account, with terms and a limit."
+            ]
+          },
+          {
+            "label": "Paperwork",
+            "cells": [
+              "A receipt or an invoice.",
+              "Purchase order, delivery note and invoice, and the quantities may not match."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "What it has to handle",
+      "paragraphs": [
+        "These are the rules that slip through most when the software was designed for a shop:"
+      ],
+      "items": [
+        "Price per customer. Entering the order brings up the right list and discounts, without the salesperson looking for them.",
+        "Committed stock. What you already promised to one customer is no longer available to the rest.",
+        "Partial deliveries. Each delivery note is deducted from the order and the balance stays in view.",
+        "Make to order. Whatever is missing goes onto a production list with its date.",
+        "Customer purchase order. The number is stored with the order, so the invoice does not bounce.",
+        "Customer account. Before confirming, you see the balance and whether they are over their limit.",
+        "Promised date. A list of what is due this week, sorted by urgency."
+      ]
+    },
+    {
+      "title": "The sum that stops you selling the same goods twice",
+      "paragraphs": [
+        "Physical stock is not enough to tell whether you can deliver. The useful sum is physical stock, minus what is committed to open orders, plus what production will add before the date.",
+        "Here is an example with made-up numbers. There are 200 boxes in the warehouse and 150 are already promised. Another 80 come out of production by Thursday. If someone wants 100 for tomorrow, you can deliver 50. If they need them on Friday, you can promise all 100 and still have 30 left."
+      ],
+      "closing": "Ask any vendor to show you that sum on screen, with your products. If you have to export to Excel to get the number, the problem is still there."
+    },
+    {
+      "title": "Free spreadsheet to track orders",
+      "paragraphs": [
+        "Use it to get organized today and to learn what you need before talking to a vendor. It has one row per product ordered, works out the pending quantity and the amount, and builds a summary by status and by customer. It works in Excel and Google Sheets."
+      ],
+      "download": {
+        "label": "Download the spreadsheet",
+        "href": "/plantillas/order-tracking.xlsx"
+      }
+    },
+    {
+      "title": "How to test a system before paying",
+      "paragraphs": [
+        "Demos go well because they use a simple order. Bring a hard one:"
+      ],
+      "ordered": true,
+      "items": [
+        "Pick a real order that got complicated: a special price, two deliveries and a change halfway through.",
+        "Enter it from scratch, with the price that customer gets.",
+        "Deliver part of it and see where the balance shows up.",
+        "Change a quantity after confirming and check that it records who did it.",
+        "Find what has to be produced and delivered this week.",
+        "Ask the person who enters orders every day to repeat it alone."
+      ],
+      "closing": "Whatever you cannot do in that test will end up in a side spreadsheet."
+    },
+    {
+      "title": "Off-the-shelf software, ERP or custom system",
+      "paragraphs": [
+        "All three can work. It depends on how many rules of your own you have."
+      ],
+      "table": {
+        "caption": "Three options for managing industrial orders",
+        "labelColumn": "Option",
+        "columns": [
+          "A good fit when",
+          "Watch out for"
+        ],
+        "rows": [
+          {
+            "label": "Off-the-shelf software",
+            "cells": [
+              "You sell from stock and your prices fit into a few lists.",
+              "It often falls short on partial deliveries and production."
+            ]
+          },
+          {
+            "label": "ERP",
+            "cells": [
+              "You need orders, purchasing, production and accounting together, and someone can run the rollout.",
+              "Ask for the cost of implementation separately from the license."
+            ]
+          },
+          {
+            "label": "Custom system",
+            "cells": [
+              "You have your own pricing or production rules, or you tried a program and went back to Excel.",
+              "Start with orders and add the rest later, with the scope in writing."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "How we can help",
+      "paragraphs": [
+        "We build [custom management systems](/sistemas-de-gestion) and start with the part that gets messy first. If you already have invoicing or stock software that works, we connect it with an [integration](/integraciones).",
+        "If a good share of your orders comes in by chat, continue with [WhatsApp orders for distributors](/articulos/pedidos-por-whatsapp-para-distribuidoras)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "What to bring to the first meeting",
+    "intro": "With this at hand, any vendor can give you a concrete answer:",
+    "items": [
+      "How many price lists I have and which customers get special terms.",
+      "How many orders are open today and how many are delivered in parts.",
+      "Which products ship from stock and which are made to order.",
+      "Who can change a price and who can confirm an order.",
+      "Which software I use for invoicing.",
+      "One real order that got complicated, with all its paperwork."
+    ],
+    "closing": "That complicated order explains more than any list of requirements."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "What is an industrial order management system?",
+        "answer": "It is the tool that follows a factory's or wholesaler's orders from the moment they arrive until they are paid, with prices per customer, committed stock, partial deliveries and pending production."
+      },
+      {
+        "question": "Can I run this in Excel?",
+        "answer": "With few orders and one person entering them, yes. It starts to fail when several people touch the same stock or when many partial deliveries are open."
+      },
+      {
+        "question": "Can salespeople enter orders on the road?",
+        "answer": "Yes, if the system works on a phone. They should see available stock and the customer's price list, and the office should confirm the order if there are credit limits."
+      },
+      {
+        "question": "Does it connect to my invoicing software?",
+        "answer": "It depends on whether that software can share or receive data. Check that first, before asking for a quote."
+      },
+      {
+        "question": "Do I need to manage production too?",
+        "answer": "At first, a list of what is left to produce and by when is enough. Materials and times can be added later."
+      }
+    ]
+  }
+}

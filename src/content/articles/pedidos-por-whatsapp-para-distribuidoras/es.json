@@ -1,0 +1,171 @@
+{
+  "title": "Pedidos por WhatsApp: cómo ordenarlos en una distribuidora",
+  "metaDescription": "Cómo ordenar los pedidos por WhatsApp de una distribuidora: un mensaje tipo para copiar, una lista única y cuándo sumar un formulario o un bot.",
+  "excerpt": "Un mensaje tipo para copiar, reglas simples para el equipo y cuándo conviene pasar a un formulario, un portal o un bot.",
+  "coverAlt": "Burbujas de chat que se convierten en filas ordenadas de una lista",
+  "intro": [
+    "«Mandame lo de siempre, pero sin la gaseosa.» En una distribuidora, un pedido puede llegar así, en un audio, en la foto de un cuaderno o en cinco mensajes separados. Alguien lo interpreta y lo vuelve a escribir en otro lado.",
+    "Podés ordenar bastante sin comprar nada. Acá va por dónde empezar y cómo darte cuenta de que ya hace falta automatizar."
+  ],
+  "sections": [
+    {
+      "title": "Dónde se pierden los pedidos",
+      "paragraphs": [
+        "Antes de elegir una herramienta, fijate en cuál de estos puntos se te caen:"
+      ],
+      "items": [
+        "En el celular de cada vendedor. Si está de licencia o deja la empresa, el historial se va con esa persona.",
+        "Entre el chat y la planilla. Alguien lee, interpreta y copia. Ahí aparecen los códigos cambiados y las cantidades mal.",
+        "En los audios. Nadie los puede buscar, y para revisar un reclamo hay que escucharlos de nuevo.",
+        "En los cambios de último momento. El cliente agrega algo a la tarde y el depósito ya armó el pedido.",
+        "En el «dale, te confirmo». El cliente lo da por hecho y del otro lado nadie lo cargó."
+      ]
+    },
+    {
+      "title": "Primer paso: un número, un formato y una lista",
+      "paragraphs": [
+        "Esto se puede hacer esta semana:"
+      ],
+      "ordered": true,
+      "items": [
+        "Un número de la empresa. Los pedidos entran ahí, aunque cada vendedor siga hablando con sus clientes.",
+        "Un formato de pedido. Pasales a los clientes un mensaje para completar.",
+        "Una hora de corte. Lo que entra después sale en el reparto siguiente, y todos lo saben.",
+        "Una lista única. Cada pedido se carga en el mismo lugar apenas llega, con su estado.",
+        "Una confirmación escrita. Productos, cantidades, total y fecha. Sin esa respuesta, el pedido no está tomado."
+      ],
+      "closing": "Para la lista única podés usar la planilla gratis de la guía de [gestor de pedidos industriales](/articulos/gestor-de-pedidos-industriales)."
+    },
+    {
+      "title": "Mensaje tipo para copiar",
+      "paragraphs": [
+        "Guardalo como respuesta rápida en WhatsApp Business y mandalo cuando un cliente quiera pedir:"
+      ],
+      "items": [
+        "Cliente. Nombre del comercio y localidad.",
+        "Pedido. Un producto por línea: cantidad, producto y presentación. Por ejemplo, «6 cajas, yerba 500 g».",
+        "Entrega. Día y horario en que pueden recibir.",
+        "Pago. Contado, transferencia o cuenta corriente.",
+        "Si falta algo. Reemplazar por otra marca, mandar lo que haya o avisar antes."
+      ],
+      "closing": "La última línea ahorra muchas idas y vueltas: el depósito resuelve el faltante sin tener que llamar a nadie."
+    },
+    {
+      "title": "Cuándo pasar al siguiente nivel",
+      "paragraphs": [
+        "Cada opción resuelve un problema distinto. Subí un escalón cuando el actual ya no alcance."
+      ],
+      "table": {
+        "caption": "Cuatro formas de recibir pedidos por WhatsApp",
+        "labelColumn": "Forma",
+        "columns": [
+          "Sirve cuando",
+          "Qué te sigue quedando a mano"
+        ],
+        "rows": [
+          {
+            "label": "Mensaje tipo y lista única",
+            "cells": [
+              "Una persona llega a cargar todos los pedidos del día.",
+              "Toda la carga."
+            ]
+          },
+          {
+            "label": "Catálogo de WhatsApp Business",
+            "cells": [
+              "Tenés pocos productos y un mismo precio para todos.",
+              "Los precios por cliente, el stock y pasar el pedido a tu lista."
+            ]
+          },
+          {
+            "label": "Formulario o portal de pedidos",
+            "cells": [
+              "Los clientes repiten productos y cada uno tiene su lista de precios.",
+              "Lograr que lo usen. Muchos van a seguir escribiendo."
+            ]
+          },
+          {
+            "label": "Bot conectado a tu sistema",
+            "cells": [
+              "Hay muchos pedidos por día y copiarlos ya ocupa a una persona.",
+              "Revisar los dudosos y atender los casos especiales."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Qué tiene que hacer un bot de pedidos",
+      "paragraphs": [
+        "Tomar el texto es la parte fácil. Para que ayude en una distribuidora tiene que:"
+      ],
+      "items": [
+        "Reconocer al cliente por su número y usar su lista de precios.",
+        "Entender «lo de siempre» mirando los pedidos anteriores, y pedir confirmación.",
+        "Consultar el stock antes de prometer.",
+        "Preguntar cuando algo no está claro, en vez de adivinar la presentación o la marca.",
+        "Repetir el pedido completo y esperar el sí del cliente.",
+        "Dejarlo cargado en tu sistema, listo para preparar.",
+        "Pasarle la charla a una persona ante un reclamo, un descuento o un cliente con deuda."
+      ],
+      "closing": "Si querés ver qué más puede hacer y qué cuesta mantenerlo, seguí con la guía de [bots de ventas para WhatsApp](/articulos/bot-de-ventas-para-whatsapp)."
+    },
+    {
+      "title": "Cómo saber si te conviene automatizar",
+      "paragraphs": [
+        "Hacé esta cuenta con una semana normal:"
+      ],
+      "ordered": true,
+      "items": [
+        "Contá cuántos pedidos entraron por WhatsApp.",
+        "Medí cuánto lleva pasar uno, desde que lo leés hasta que queda cargado. Tomá diez y sacá el promedio.",
+        "Multiplicá los dos números. Son los minutos por semana que se van en copiar.",
+        "Sumá los errores: entregas que volvieron, productos cambiados, notas de crédito."
+      ],
+      "closing": "Compará ese total con lo que cuesta construir y mantener la automatización. Si los pedidos son pocos, el mensaje tipo y la lista única alcanzan."
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Armamos [bots con IA](/bots-con-ia) que toman pedidos y los dejan cargados, y los conectamos con tu stock y tu facturación con [integraciones](/integraciones). Si todavía no hay un sistema donde dejarlos, empezamos por [ese sistema](/sistemas-de-gestion)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Para arrancar esta semana",
+    "intro": "Cinco cosas que no cuestan plata:",
+    "items": [
+      "Elegí un solo número para recibir pedidos.",
+      "Armá el mensaje tipo y guardalo como respuesta rápida.",
+      "Definí la hora de corte y avisala a todos los clientes.",
+      "Abrí la lista única y decidí quién la carga.",
+      "Medí cuánto tarda cargar diez pedidos."
+    ],
+    "closing": "Con dos semanas de esa lista ya vas a saber si te hace falta algo más."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Puedo tomar pedidos con WhatsApp Business sin programar nada?",
+        "answer": "Sí. Con respuestas rápidas, etiquetas y catálogo podés ordenar bastante. Lo que vas a seguir haciendo a mano es pasar cada pedido a tu planilla o sistema."
+      },
+      {
+        "question": "¿Un bot entiende audios y fotos?",
+        "answer": "Hoy se puede: el audio se pasa a texto y la foto se lee con IA. Con mala letra o mucho ruido se equivoca, así que tiene que repetir el pedido y esperar la confirmación."
+      },
+      {
+        "question": "¿Los clientes van a querer hablar con un bot?",
+        "answer": "Muchos solo quieren que su pedido quede tomado rápido. Conviene que el bot avise que es un asistente y que siempre se pueda pedir por una persona."
+      },
+      {
+        "question": "¿Cada vendedor puede seguir usando su WhatsApp?",
+        "answer": "Para charlar con el cliente, sí. El pedido conviene que entre por el número de la empresa, así queda registrado aunque esa persona no esté."
+      },
+      {
+        "question": "¿Qué necesito para conectar un bot a mi número?",
+        "answer": "La API oficial de WhatsApp Business, una lista de productos con códigos y precios al día, y un lugar donde dejar los pedidos cargados."
+      }
+    ]
+  }
+}

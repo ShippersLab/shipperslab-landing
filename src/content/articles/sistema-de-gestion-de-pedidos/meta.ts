@@ -3,7 +3,7 @@ import type { ArticleEntry } from "@/content/articles/types";
 export const meta = {
   slug: "sistema-de-gestion-de-pedidos",
   datePublished: "2026-12-21",
-  dateModified: "2026-12-21",
+  dateModified: "2026-12-28",
   category: "systems",
   authorId: "juani",
   published: true,

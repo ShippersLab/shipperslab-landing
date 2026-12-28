@@ -1,0 +1,171 @@
+{
+  "title": "WhatsApp orders: how a distributor can keep them organized",
+  "metaDescription": "How a distributor can organize WhatsApp orders: a message template to copy, one shared list, and when to add a form, a portal or a bot.",
+  "excerpt": "A message template to copy, simple rules for the team, and when it is worth moving to a form, a portal or a bot.",
+  "coverAlt": "Chat bubbles turning into tidy rows on a list",
+  "intro": [
+    "\"Send me the usual, but skip the soda.\" At a distributor, an order can arrive like that, as a voice note, as a photo of a notebook or across five separate messages. Someone interprets it and types it again somewhere else.",
+    "You can fix a lot of this without buying anything. Here is where to start and how to tell when it is time to automate."
+  ],
+  "sections": [
+    {
+      "title": "Where orders get lost",
+      "paragraphs": [
+        "Before choosing a tool, find out which of these is costing you orders:"
+      ],
+      "items": [
+        "On each salesperson's phone. If they are on leave or quit, the history goes with them.",
+        "Between the chat and the spreadsheet. Someone reads, interprets and copies. That is where codes get swapped and quantities go wrong.",
+        "In voice notes. Nobody can search them, and checking a complaint means listening again.",
+        "In last-minute changes. The customer adds something in the afternoon and the warehouse has already packed the order.",
+        "In \"sure, I'll confirm\". The customer takes it as done and nobody on your side entered it."
+      ]
+    },
+    {
+      "title": "First step: one number, one format, one list",
+      "paragraphs": [
+        "You can do this in a week:"
+      ],
+      "ordered": true,
+      "items": [
+        "One company number. Orders come in there, even if each salesperson keeps talking to their customers.",
+        "One order format. Give customers a message to fill in.",
+        "A cut-off time. Anything later goes out on the next delivery, and everyone knows it.",
+        "One list. Every order is entered in the same place as soon as it arrives, with its status.",
+        "A written confirmation. Products, quantities, total and date. Without that reply, the order has not been taken."
+      ],
+      "closing": "For the shared list you can use the free spreadsheet in the guide to [industrial order management](/articulos/gestor-de-pedidos-industriales)."
+    },
+    {
+      "title": "Message template to copy",
+      "paragraphs": [
+        "Save it as a quick reply in WhatsApp Business and send it when a customer wants to order:"
+      ],
+      "items": [
+        "Customer. Business name and town.",
+        "Order. One product per line: quantity, product and size. For example, \"6 boxes, coffee 500 g\".",
+        "Delivery. Day and time they can receive it.",
+        "Payment. Cash, bank transfer or on account.",
+        "If something is missing. Swap it for another brand, send what there is, or ask first."
+      ],
+      "closing": "The last line saves a lot of back and forth: the warehouse can sort out a shortage without calling anyone."
+    },
+    {
+      "title": "When to move up a level",
+      "paragraphs": [
+        "Each option solves a different problem. Move up when the current one stops being enough."
+      ],
+      "table": {
+        "caption": "Four ways to receive orders over WhatsApp",
+        "labelColumn": "Option",
+        "columns": [
+          "Works when",
+          "What is still manual"
+        ],
+        "rows": [
+          {
+            "label": "Template and one list",
+            "cells": [
+              "One person can enter all of the day's orders.",
+              "All of the data entry."
+            ]
+          },
+          {
+            "label": "WhatsApp Business catalog",
+            "cells": [
+              "You have few products and one price for everybody.",
+              "Prices per customer, stock, and moving the order to your list."
+            ]
+          },
+          {
+            "label": "Order form or portal",
+            "cells": [
+              "Customers reorder the same products and each has a price list.",
+              "Getting them to use it. Many will keep writing."
+            ]
+          },
+          {
+            "label": "Bot connected to your system",
+            "cells": [
+              "There are many orders a day and copying them takes up one person.",
+              "Checking the unclear ones and handling special cases."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "What an order bot has to do",
+      "paragraphs": [
+        "Reading the text is the easy part. To be useful at a distributor it has to:"
+      ],
+      "items": [
+        "Recognize the customer by their number and use their price list.",
+        "Understand \"the usual\" by looking at past orders, and ask for confirmation.",
+        "Check stock before promising anything.",
+        "Ask when something is unclear instead of guessing the size or the brand.",
+        "Repeat the full order and wait for the customer's yes.",
+        "Leave it entered in your system, ready to pack.",
+        "Hand the chat to a person for a complaint, a discount or a customer with an overdue balance."
+      ],
+      "closing": "To see what else it can do and what it costs to run, continue with the guide to [WhatsApp sales bots](/articulos/bot-de-ventas-para-whatsapp)."
+    },
+    {
+      "title": "How to tell whether automating pays off",
+      "paragraphs": [
+        "Do this with a normal week:"
+      ],
+      "ordered": true,
+      "items": [
+        "Count how many orders came in over WhatsApp.",
+        "Time how long one takes, from reading it to having it entered. Take ten and work out the average.",
+        "Multiply the two numbers. Those are the minutes a week spent copying.",
+        "Add the mistakes: returned deliveries, swapped products, credit notes."
+      ],
+      "closing": "Compare that total with the cost of building and running the automation. If you get few orders, the template and one list are enough."
+    },
+    {
+      "title": "How we can help",
+      "paragraphs": [
+        "We build [AI bots](/bots-con-ia) that take orders and enter them for you, and connect them to your stock and invoicing with [integrations](/integraciones). If there is no system to put them in yet, we start with [that system](/sistemas-de-gestion)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "To get started this week",
+    "intro": "Five things that cost nothing:",
+    "items": [
+      "Choose a single number to receive orders.",
+      "Write the template and save it as a quick reply.",
+      "Set the cut-off time and tell every customer.",
+      "Open the shared list and decide who enters orders.",
+      "Time how long it takes to enter ten orders."
+    ],
+    "closing": "After two weeks with that list you will know whether you need anything else."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Can I take orders with WhatsApp Business without any coding?",
+        "answer": "Yes. Quick replies, labels and the catalog go a long way. You will still copy each order into your spreadsheet or system by hand."
+      },
+      {
+        "question": "Can a bot understand voice notes and photos?",
+        "answer": "It can: audio is turned into text and photos are read with AI. Messy handwriting or background noise cause mistakes, so it has to repeat the order and wait for confirmation."
+      },
+      {
+        "question": "Will customers want to talk to a bot?",
+        "answer": "Many just want their order taken quickly. The bot should say it is an assistant, and asking for a person should always be possible."
+      },
+      {
+        "question": "Can salespeople keep using their own WhatsApp?",
+        "answer": "To talk with the customer, yes. The order itself should come in through the company number, so there is a record even when that person is away."
+      },
+      {
+        "question": "What do I need to connect a bot to my number?",
+        "answer": "The official WhatsApp Business API, a product list with codes and current prices, and somewhere to store the orders."
+      }
+    ]
+  }
+}

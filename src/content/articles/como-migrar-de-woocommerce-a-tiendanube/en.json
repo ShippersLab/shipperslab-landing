@@ -1,0 +1,222 @@
+{
+  "title": "How to migrate from WooCommerce to Tiendanube and keep rankings",
+  "metaDescription": "How to move your store from WooCommerce to Tiendanube: catalog, variants, 301 redirects, domain and email, and which plan you need to sell wholesale.",
+  "excerpt": "What can move, what has to be rebuilt, and how to protect your URLs, domain and email along the way.",
+  "coverAlt": "Two store windows joined by lines that connect each old page to the new one",
+  "intro": [
+    "WooCommerce keeps your catalog, product addresses and often your email on the same domain. When you move to Tiendanube, an ecommerce platform widely used in Argentina, Google keeps sending people to the old addresses. If they lead nowhere, you lose those visits.",
+    "Here is the order we recommend. If you are choosing a platform from scratch, see how we build [online stores and catalogs](/webs-y-catalogos)."
+  ],
+  "sections": [
+    {
+      "title": "What moves and what has to be redone",
+      "paragraphs": [
+        "There are three ways to move the catalog: Tiendanube's bulk upload spreadsheet, a migration app, or a script that uses its API. Before paying for an app, get what it moves in writing."
+      ],
+      "table": {
+        "caption": "What to check for each part of the store when migrating",
+        "labelColumn": "Part",
+        "columns": [
+          "What to keep in mind"
+        ],
+        "rows": [
+          {
+            "label": "Products and prices",
+            "cells": [
+              "Tiendanube's spreadsheet takes one row per variant."
+            ]
+          },
+          {
+            "label": "Images",
+            "cells": [
+              "The spreadsheet has no column for photos. Decide whether they go through an app, the API or by hand."
+            ]
+          },
+          {
+            "label": "Categories",
+            "cells": [
+              "Merge duplicates before loading them."
+            ]
+          },
+          {
+            "label": "Customers",
+            "cells": [
+              "Passwords do not move. Let customers know they will need a new one."
+            ]
+          },
+          {
+            "label": "Past orders",
+            "cells": [
+              "Keep a copy. Decide whether you need them in the new store or a file is enough."
+            ]
+          },
+          {
+            "label": "Page addresses",
+            "cells": [
+              "They change. Each one needs a redirect."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Tidy the catalog before you move it",
+      "paragraphs": [
+        "This takes the most hours, so get it quoted separately."
+      ],
+      "items": [
+        "Variants. If each size is a separate product today, group them into one with variants.",
+        "Categories. Keep the ones in use and merge those that say the same thing in singular and plural.",
+        "Names. Fix typos now: the new address is usually built from the name.",
+        "Photos. List the products without an image and sort them out before publishing.",
+        "Codes. One unique code per variant, the same one you use in the warehouse."
+      ],
+      "closing": "After loading, check a sample from each category: price, photo, code and variants."
+    },
+    {
+      "title": "301 redirects: what protects your rankings",
+      "paragraphs": [
+        "A 301 redirect tells Google, and anyone using an old link, that the page now lives at another address."
+      ],
+      "ordered": true,
+      "items": [
+        "Export the list of current addresses: products, categories and pages.",
+        "Check in Search Console which ones get visits. Those go first.",
+        "Build a spreadsheet with two columns: old address and new address.",
+        "Send each product to that same product. Pointing everything at the home page loses the ranking.",
+        "Ask how they are loaded in Tiendanube and whether they can go in all at once. With a large catalog, that changes the workload.",
+        "After launch, try twenty old links on your phone and watch for errors in Search Console during the first month."
+      ],
+      "closing": "Even when everything is done right, rankings can move in the first weeks. Nobody can guarantee you a position on Google."
+    },
+    {
+      "title": "Domain and email",
+      "paragraphs": [
+        "The domain can stay with its current registrar. What changes is where the website points. The risk is changing too much and leaving the company without email."
+      ],
+      "items": [
+        "Copy of the DNS zone. Export it before changing anything, so you can go back.",
+        "Website records. These are the ones that will point at the new store.",
+        "Email records. Leave the MX records alone.",
+        "Old hosting. If your email lives there, do not cancel it until you have moved it."
+      ]
+    },
+    {
+      "title": "Which plan you need",
+      "paragraphs": [
+        "It depends on two things: whether you use your own domain and whether you sell wholesale inside the store."
+      ],
+      "table": {
+        "caption": "Custom domain, wholesale lists and transaction cost on each Tiendanube plan",
+        "labelColumn": "Plan",
+        "columns": [
+          "Custom domain",
+          "Wholesale lists",
+          "Cost per sale with another payment method"
+        ],
+        "rows": [
+          {
+            "label": "Inicial",
+            "cells": [
+              "No.",
+              "Not included.",
+              "Check the pricing page."
+            ]
+          },
+          {
+            "label": "Esencial",
+            "cells": [
+              "Yes.",
+              "Not included.",
+              "2%"
+            ]
+          },
+          {
+            "label": "Impulso",
+            "cells": [
+              "Yes.",
+              "One.",
+              "1%"
+            ]
+          },
+          {
+            "label": "Escala",
+            "cells": [
+              "Yes.",
+              "Up to three.",
+              "0.7%"
+            ]
+          },
+          {
+            "label": "Evolución",
+            "cells": [
+              "Yes.",
+              "Unlimited.",
+              "Negotiable."
+            ]
+          }
+        ]
+      },
+      "closing": "This is Tiendanube Argentina's data, checked in December 2026. With Pago Nube that transaction cost is zero, although the payment method charges its own fee. Confirm it on the [pricing page](https://www.tiendanube.com/planes-y-precios) before deciding."
+    },
+    {
+      "title": "Switchover day",
+      "paragraphs": [
+        "Pick a day with few sales and follow this order:"
+      ],
+      "ordered": true,
+      "items": [
+        "Freeze price and stock changes in the old store.",
+        "Move the last sales across and adjust stock.",
+        "Place a real test order: payment, shipping, invoice and confirmation email.",
+        "Load the redirects and point the domain.",
+        "Send and receive an email to confirm it still works.",
+        "Keep the old store open to your team until every open order is closed."
+      ]
+    },
+    {
+      "title": "How we can help",
+      "paragraphs": [
+        "We build [online stores and catalogs](/webs-y-catalogos) and [connect them](/integraciones) to your stock and invoicing. We can handle the whole migration or just the part that worries you, such as the redirects."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before you point the domain",
+    "intro": "Go through this with whoever is doing the migration:",
+    "items": [
+      "The catalog is loaded and I checked a sample from each category.",
+      "The pages with the most visits have a redirect.",
+      "I have a copy of the DNS zone and of past orders.",
+      "The email records were left out of the change.",
+      "The plan covers my own domain and, if needed, wholesale lists.",
+      "A test order went through payment, shipping and invoicing."
+    ],
+    "closing": "If anything is unchecked, it is better to move the date."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Do I lose my Google rankings when I migrate?",
+        "answer": "You lose the ones for pages that end in an error. With the same domain and a 301 redirect per page, you will most likely keep a good part of them, though there can be movement at first."
+      },
+      {
+        "question": "How long does the migration take?",
+        "answer": "It mostly depends on the catalog: how many products there are, whether variants are tidy and how many photos are missing. Moving the data is usually the short part."
+      },
+      {
+        "question": "Which Tiendanube plan do I need to sell wholesale?",
+        "answer": "Impulso or higher. Impulso includes one wholesale price list, Escala allows up to three and Evolución has no limit, as published in December 2026."
+      },
+      {
+        "question": "Will email stop working if I change the domain?",
+        "answer": "No, as long as only the website records change and the MX records stay as they are."
+      },
+      {
+        "question": "Should I migrate or fix WooCommerce?",
+        "answer": "If the problem is that it is slow or outdated, fixing it is sometimes enough. Migrating makes sense when you do not want to look after hosting, updates and security."
+      }
+    ]
+  }
+}

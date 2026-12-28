@@ -1,0 +1,177 @@
+{
+  "title": "Cómo pasar de Excel a un sistema de gestión, paso a paso",
+  "metaDescription": "Cómo pasar de Excel a un sistema de gestión sin perder datos: qué limpiar, qué cargar primero, cómo probar en paralelo y cuándo cerrar la planilla.",
+  "excerpt": "Qué datos limpiar, qué cargar primero, cómo trabajar en paralelo y qué revisar antes de cerrar la planilla.",
+  "coverAlt": "Una grilla desordenada que cruza por tres etapas hasta quedar alineada",
+  "intro": [
+    "Ya decidiste dejar la planilla. Ahora viene la parte que da miedo: mover años de datos sin frenar las ventas ni perder un saldo en el camino.",
+    "Esta guía sirve para cualquier sistema, comprado o a medida. Si todavía estás dudando, empezá por [¿Excel o sistema de gestión?](/articulos/excel-o-sistema-de-gestion)."
+  ],
+  "sections": [
+    {
+      "title": "El plan completo",
+      "paragraphs": [
+        "Son cinco etapas. No pases a la siguiente hasta que la anterior esté cerrada."
+      ],
+      "table": {
+        "caption": "Etapas para pasar de Excel a un sistema",
+        "labelColumn": "Etapa",
+        "columns": [
+          "Qué se hace",
+          "Está lista cuando"
+        ],
+        "rows": [
+          {
+            "label": "1. Inventario",
+            "cells": [
+              "Juntar todas las planillas y anotar quién usa cada una.",
+              "Nadie recuerda otra más."
+            ]
+          },
+          {
+            "label": "2. Limpieza",
+            "cells": [
+              "Un código por producto y un registro por cliente.",
+              "No quedan repetidos ni códigos vacíos."
+            ]
+          },
+          {
+            "label": "3. Carga de prueba",
+            "cells": [
+              "Subir una parte chica y compararla.",
+              "Los totales coinciden con la planilla."
+            ]
+          },
+          {
+            "label": "4. Paralelo",
+            "cells": [
+              "Trabajar en el sistema y usar la planilla para controlar.",
+              "Pasó un ciclo completo sin diferencias sin explicar."
+            ]
+          },
+          {
+            "label": "5. Cierre",
+            "cells": [
+              "La planilla queda en solo lectura.",
+              "Todos cargan en un solo lugar."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Etapa 1: encontrá todas las planillas",
+      "paragraphs": [
+        "Siempre hay más de las que creés. Preguntale a cada persona del equipo y anotá:"
+      ],
+      "items": [
+        "Dónde está el archivo y quién lo actualiza.",
+        "Qué decisión se toma mirándolo.",
+        "Qué columnas se usan de verdad.",
+        "De dónde sale cada dato y adónde se vuelve a copiar.",
+        "Qué fórmulas tiene que solo entiende una persona."
+      ],
+      "closing": "Esas fórmulas suelen ser reglas del negocio: descuentos, comisiones, redondeos. Escribilas en palabras, porque el sistema las va a necesitar."
+    },
+    {
+      "title": "Etapa 2: limpiá antes de mover",
+      "paragraphs": [
+        "Un sistema nuevo con datos sucios da los mismos problemas que la planilla. Hacé una copia del archivo original y trabajá sobre la copia."
+      ],
+      "items": [
+        "Productos. Un código único para cada uno. «Tornillo 6mm» y «tornillo 6 mm» son el mismo.",
+        "Clientes. Un registro por cliente, con el CUIT como referencia cuando lo tengas.",
+        "Fechas. Todas en el mismo formato y como fecha, no como texto.",
+        "Números. Sin el signo pesos ni la unidad escritos adentro de la celda.",
+        "Celdas combinadas y colores. Si el amarillo quiere decir «debe», eso tiene que ser una columna.",
+        "Lo que no se usa. Productos discontinuados y clientes sin movimientos quedan en el archivo viejo."
+      ]
+    },
+    {
+      "title": "Qué historial conviene llevar",
+      "paragraphs": [
+        "Pasar todo sale caro y casi nadie lo consulta. Una división que suele funcionar:"
+      ],
+      "items": [
+        "Se carga. Productos, clientes, listas de precios, stock contado, pedidos abiertos y saldos.",
+        "Se carga si está completo. Las ventas del último año, para poder comparar.",
+        "Queda en el archivo. Lo anterior, guardado en solo lectura y con copia de seguridad."
+      ],
+      "closing": "Antes de borrar o archivar comprobantes, consultá con tu contador cuánto tiempo tenés que guardarlos."
+    },
+    {
+      "title": "Etapas 3 y 4: probá con datos reales",
+      "paragraphs": [
+        "Elegí una sola parte del negocio, por ejemplo stock o pedidos."
+      ],
+      "ordered": true,
+      "items": [
+        "Cargá veinte productos o diez clientes y revisalos uno por uno.",
+        "Corregí la planilla y volvé a cargar. Es normal repetirlo dos o tres veces.",
+        "Elegí una fecha de corte y contá el stock ese día.",
+        "Cargá el total y compará tres números: cantidad de registros, suma del stock y suma de los saldos.",
+        "Desde esa fecha, todo movimiento nuevo va al sistema.",
+        "Al final de cada día, compará con la planilla y anotá cada diferencia con su motivo."
+      ],
+      "closing": "Poné una fecha de fin para el paralelo. Cargar dos veces cansa, y si se estira el equipo vuelve a lo conocido."
+    },
+    {
+      "title": "Lo que suele salir mal",
+      "paragraphs": [
+        "Con esto se traban muchos cambios de sistema:"
+      ],
+      "items": [
+        "Querer cambiar todo el mismo día. Si falla una parte, se frena el negocio entero.",
+        "Que nadie sea responsable. Tiene que haber una persona que decida cuando un dato no coincide.",
+        "Dejar la planilla abierta. Mientras se pueda editar, alguien la va a seguir usando.",
+        "Capacitar una sola vez. Las dudas aparecen con el trabajo real, en la segunda semana.",
+        "Arrancar en temporada alta. Buscá el mes más tranquilo del año."
+      ]
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Construimos [sistemas de gestión a medida](/sistemas-de-gestion) y la carga de tus datos es parte del trabajo. Arrancamos por una sola área y acompañamos al equipo en el cambio.",
+        "Para pedir precios que se puedan comparar, seguí con [cuánto cuesta un sistema a medida](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Antes de cerrar la planilla",
+    "intro": "Pasala a solo lectura cuando puedas marcar todo:",
+    "items": [
+      "La cantidad de productos y clientes coincide.",
+      "El stock del sistema coincide con el contado.",
+      "La suma de saldos de clientes es la misma en los dos lados.",
+      "Pasó un ciclo completo: pedido, entrega, factura y cobro.",
+      "Todo el equipo sabe cargar lo suyo sin ayuda.",
+      "Hay una copia de la planilla guardada en otro lugar."
+    ],
+    "closing": "Desde ese día, si un dato no está en el sistema, no existe."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Se puede importar una planilla de Excel a un sistema?",
+        "answer": "En general sí, si cada columna tiene un solo tipo de dato y no hay celdas combinadas. La mayoría de los sistemas te da un modelo de archivo para completar."
+      },
+      {
+        "question": "¿Cuánto tarda el cambio?",
+        "answer": "Depende del estado de las planillas y de cuántas áreas muevas. La limpieza suele llevar más que la carga, por eso conviene empezar por una sola parte."
+      },
+      {
+        "question": "¿Quién tiene que hacer la limpieza?",
+        "answer": "Alguien del negocio, porque hay que saber si dos clientes parecidos son el mismo. El proveedor puede ayudar a detectar los repetidos."
+      },
+      {
+        "question": "¿Puedo seguir usando Excel para los reportes?",
+        "answer": "Sí. Un buen sistema permite exportar. Lo importante es que la carga de datos se haga en un solo lugar."
+      },
+      {
+        "question": "¿Qué pasa si el sistema nuevo no funciona?",
+        "answer": "Por eso existe el paralelo: mientras la planilla siga al día podés volver atrás sin perder nada."
+      }
+    ]
+  }
+}
