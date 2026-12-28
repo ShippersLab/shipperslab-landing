@@ -1,6 +1,7 @@
 import { ArticleList } from "@/components/sections/articles/article-list";
 import { BlurReveal } from "@/components/ui/animation/blur-reveal";
 import { Reveal } from "@/components/ui/animation/reveal";
+import { FaqAccordion } from "@/components/ui/faq-accordion";
 import { RichText } from "@/components/ui/rich-text";
 import type { ServiceContent } from "@/content/services/types";
 import { slugifyHeading } from "@/lib/articles";
@@ -26,12 +27,9 @@ export function ServiceBody({ content }: { content: ServiceContent }) {
         <BlurReveal>
           <h2>{content.faq.title}</h2>
         </BlurReveal>
-        {content.faq.items.map((item) => (
-          <Reveal key={item.question}>
-            <h3>{item.question}</h3>
-            <p>{item.answer}</p>
-          </Reveal>
-        ))}
+        <BlurReveal className="not-prose">
+          <FaqAccordion items={content.faq.items} className="mt-6" />
+        </BlurReveal>
       </section>
     </div>
   );

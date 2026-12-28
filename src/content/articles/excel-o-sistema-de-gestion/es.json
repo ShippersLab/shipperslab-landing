@@ -31,7 +31,11 @@
         "Multiplicalas por 4 para tener una aproximación del mes.",
         "Multiplicá ese número por lo que te cuesta una hora de trabajo. Eso pagás hoy por sostener la planilla."
       ],
-      "closing": "Sumá aparte lo que costó cada error: mercadería que volvió, descuentos para compensar, ventas que se cayeron. Con ese total ya podés juzgar si un presupuesto es caro o barato para tu negocio."
+      "closing": "Sumá aparte lo que costó cada error: mercadería que volvió, descuentos para compensar, ventas que se cayeron. Con ese total ya podés juzgar si un presupuesto es caro o barato para tu negocio. Si preferís no hacerla a mano, esta planilla suma los minutos y calcula el costo del mes.",
+      "download": {
+        "label": "Descargar la planilla",
+        "href": "/plantillas/prueba-de-una-semana.xlsx"
+      }
     },
     {
       "title": "Qué hacer según lo que anotaste",
@@ -108,7 +112,7 @@
       "title": "Cómo te ayudamos",
       "paragraphs": [
         "Construimos [sistemas de gestión a medida](/sistemas-de-gestion) para pymes y comercios. Arrancamos por la parte que más te cuesta y la usás mientras armamos el resto. Si lo que falta es unir programas que ya funcionan, alcanza con una [integración](/integraciones).",
-        "Para saber cuánto puede salir en tu caso, seguí con la guía de [precios de un sistema a medida](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+        "Para saber cuánto puede salir en tu caso, seguí con la guía de [precios de un sistema a medida](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida). Si ya decidiste cambiar, seguí con [cómo pasar de Excel a un sistema](/articulos/como-pasar-de-excel-a-un-sistema)."
       ]
     }
   ],

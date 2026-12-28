@@ -1,4 +1,4 @@
-export const SERVICES_UPDATED = "2026-12-15";
+export const SERVICES_UPDATED = "2026-12-28";
 
 export const services = [
   { id: "sistemas-de-gestion", path: "/sistemas-de-gestion" },

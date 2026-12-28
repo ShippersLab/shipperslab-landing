@@ -8,6 +8,14 @@ import cuantoCuestaUnSistemaDeGestionAMedidaEn from "@/content/articles/cuanto-c
 import cuantoCuestaUnSistemaDeGestionAMedidaEs from "@/content/articles/cuanto-cuesta-un-sistema-de-gestion-a-medida/es.json";
 import excelOSistemaDeGestionEn from "@/content/articles/excel-o-sistema-de-gestion/en.json";
 import excelOSistemaDeGestionEs from "@/content/articles/excel-o-sistema-de-gestion/es.json";
+import comoMigrarDeWoocommerceATiendanubeEn from "@/content/articles/como-migrar-de-woocommerce-a-tiendanube/en.json";
+import comoMigrarDeWoocommerceATiendanubeEs from "@/content/articles/como-migrar-de-woocommerce-a-tiendanube/es.json";
+import comoPasarDeExcelAUnSistemaEn from "@/content/articles/como-pasar-de-excel-a-un-sistema/en.json";
+import comoPasarDeExcelAUnSistemaEs from "@/content/articles/como-pasar-de-excel-a-un-sistema/es.json";
+import gestorDePedidosIndustrialesEn from "@/content/articles/gestor-de-pedidos-industriales/en.json";
+import gestorDePedidosIndustrialesEs from "@/content/articles/gestor-de-pedidos-industriales/es.json";
+import pedidosPorWhatsappParaDistribuidorasEn from "@/content/articles/pedidos-por-whatsapp-para-distribuidoras/en.json";
+import pedidosPorWhatsappParaDistribuidorasEs from "@/content/articles/pedidos-por-whatsapp-para-distribuidoras/es.json";
 import sistemaDeGestionDePedidosEn from "@/content/articles/sistema-de-gestion-de-pedidos/en.json";
 import sistemaDeGestionDePedidosEs from "@/content/articles/sistema-de-gestion-de-pedidos/es.json";
 
@@ -16,6 +24,22 @@ import type { ArticleContent, ArticleSummary } from "@/content/articles/types";
 import type { Locale } from "@/i18n/config";
 
 const articleContent = {
+  "gestor-de-pedidos-industriales": {
+    es: gestorDePedidosIndustrialesEs,
+    en: gestorDePedidosIndustrialesEn,
+  },
+  "pedidos-por-whatsapp-para-distribuidoras": {
+    es: pedidosPorWhatsappParaDistribuidorasEs,
+    en: pedidosPorWhatsappParaDistribuidorasEn,
+  },
+  "como-pasar-de-excel-a-un-sistema": {
+    es: comoPasarDeExcelAUnSistemaEs,
+    en: comoPasarDeExcelAUnSistemaEn,
+  },
+  "como-migrar-de-woocommerce-a-tiendanube": {
+    es: comoMigrarDeWoocommerceATiendanubeEs,
+    en: comoMigrarDeWoocommerceATiendanubeEn,
+  },
   "sistema-de-gestion-de-pedidos": {
     es: sistemaDeGestionDePedidosEs,
     en: sistemaDeGestionDePedidosEn,

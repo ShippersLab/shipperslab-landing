@@ -1,0 +1,222 @@
+{
+  "title": "Cómo migrar de WooCommerce a Tiendanube sin perder posiciones",
+  "metaDescription": "Cómo pasar tu tienda de WooCommerce a Tiendanube: catálogo, variantes, redirecciones 301, dominio y correo, y qué plan hace falta para vender mayorista.",
+  "excerpt": "Qué se puede pasar, qué hay que rehacer y cómo cuidar las URLs, el dominio y el correo en el cambio.",
+  "coverAlt": "Dos ventanas de tienda unidas por líneas que conectan cada página vieja con la nueva",
+  "intro": [
+    "WooCommerce guarda el catálogo, las direcciones de cada producto y muchas veces el correo en el mismo dominio. Cuando pasás a Tiendanube, Google sigue mandando gente a las direcciones viejas. Si no llevan a ningún lado, perdés esas visitas.",
+    "Acá va el orden que conviene seguir. Si estás eligiendo plataforma desde cero, mirá cómo armamos [tiendas online y catálogos](/webs-y-catalogos)."
+  ],
+  "sections": [
+    {
+      "title": "Qué se pasa y qué hay que rehacer",
+      "paragraphs": [
+        "Hay tres caminos para mover el catálogo: la planilla de carga masiva de Tiendanube, una app de migración o un script contra su API. Antes de pagar una app, pedí por escrito qué mueve."
+      ],
+      "table": {
+        "caption": "Qué revisar de cada parte de la tienda al migrar",
+        "labelColumn": "Parte",
+        "columns": [
+          "Qué tener en cuenta"
+        ],
+        "rows": [
+          {
+            "label": "Productos y precios",
+            "cells": [
+              "En la planilla de Tiendanube va una fila por cada variante."
+            ]
+          },
+          {
+            "label": "Imágenes",
+            "cells": [
+              "La planilla no tiene una columna para fotos. Definí si van por app, por API o a mano."
+            ]
+          },
+          {
+            "label": "Categorías",
+            "cells": [
+              "Unificá las repetidas antes de cargarlas."
+            ]
+          },
+          {
+            "label": "Clientes",
+            "cells": [
+              "Las contraseñas no se pasan. Avisales que van a tener que crear una nueva."
+            ]
+          },
+          {
+            "label": "Pedidos viejos",
+            "cells": [
+              "Guardá una copia. Decidí si los necesitás adentro de la tienda nueva o alcanza con un archivo."
+            ]
+          },
+          {
+            "label": "Direcciones de cada página",
+            "cells": [
+              "Cambian. Cada una necesita su redirección."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Ordená el catálogo antes de moverlo",
+      "paragraphs": [
+        "Es la parte que más horas lleva y conviene cotizarla aparte."
+      ],
+      "items": [
+        "Variantes. Si hoy cada talle es un producto distinto, juntalos en uno solo con variantes.",
+        "Categorías. Dejá las que se usan y fusioná las que dicen lo mismo en singular y plural.",
+        "Nombres. Corregí los errores ahora: la dirección nueva suele armarse con el nombre.",
+        "Fotos. Hacé la lista de productos sin imagen y resolvela antes de publicar.",
+        "Códigos. Un código único por variante, el mismo que usás en el depósito."
+      ],
+      "closing": "Después de cargar, revisá una muestra de cada categoría: precio, foto, código y variantes."
+    },
+    {
+      "title": "Redirecciones 301: lo que cuida tus posiciones",
+      "paragraphs": [
+        "Una redirección 301 le avisa a Google, y a quien entra por un link viejo, que esa página ahora vive en otra dirección."
+      ],
+      "ordered": true,
+      "items": [
+        "Exportá la lista de direcciones actuales: productos, categorías y páginas.",
+        "Mirá en Search Console cuáles reciben visitas. Esas van primero.",
+        "Armá una planilla con dos columnas: dirección vieja y dirección nueva.",
+        "Llevá cada producto a ese mismo producto. Mandar todo a la portada hace perder la posición.",
+        "Preguntá cómo se cargan en Tiendanube y si se pueden subir todas juntas. En un catálogo grande eso cambia el tiempo de trabajo.",
+        "Después de lanzar, probá veinte links viejos desde el celular y mirá los errores en Search Console durante el primer mes."
+      ],
+      "closing": "Aun con todo bien hecho puede haber movimiento en las primeras semanas. Nadie puede garantizarte un puesto en Google."
+    },
+    {
+      "title": "Dominio y correo",
+      "paragraphs": [
+        "El dominio puede quedarse donde está registrado. Lo que cambia es adónde apunta la web. El riesgo es tocar de más y dejar a la empresa sin mails."
+      ],
+      "items": [
+        "Copia de la zona DNS. Exportala antes de cambiar nada, así podés volver atrás.",
+        "Registros de la web. Son los que pasan a apuntar a la tienda nueva.",
+        "Registros del correo. Los MX no se tocan.",
+        "Hosting viejo. Si el correo vive ahí, no lo des de baja hasta mudarlo."
+      ]
+    },
+    {
+      "title": "Qué plan hace falta",
+      "paragraphs": [
+        "Depende de dos cosas: si usás dominio propio y si vendés mayorista adentro de la tienda."
+      ],
+      "table": {
+        "caption": "Dominio propio, listas mayoristas y costo por transacción en cada plan de Tiendanube",
+        "labelColumn": "Plan",
+        "columns": [
+          "Dominio propio",
+          "Listas mayoristas",
+          "Costo por venta con otro medio de pago"
+        ],
+        "rows": [
+          {
+            "label": "Inicial",
+            "cells": [
+              "No.",
+              "No incluye.",
+              "Consultalo en la página de planes."
+            ]
+          },
+          {
+            "label": "Esencial",
+            "cells": [
+              "Sí.",
+              "No incluye.",
+              "2%"
+            ]
+          },
+          {
+            "label": "Impulso",
+            "cells": [
+              "Sí.",
+              "Una.",
+              "1%"
+            ]
+          },
+          {
+            "label": "Escala",
+            "cells": [
+              "Sí.",
+              "Hasta tres.",
+              "0,7%"
+            ]
+          },
+          {
+            "label": "Evolución",
+            "cells": [
+              "Sí.",
+              "Sin límite.",
+              "Negociable."
+            ]
+          }
+        ]
+      },
+      "closing": "Son datos de Tiendanube Argentina, revisados en diciembre de 2026. Con Pago Nube ese costo por transacción es cero, aunque el medio de pago cobra su propia comisión. Confirmalos en la [página de planes](https://www.tiendanube.com/planes-y-precios) antes de decidir."
+    },
+    {
+      "title": "El día del cambio",
+      "paragraphs": [
+        "Elegí un día de pocas ventas y seguí este orden:"
+      ],
+      "ordered": true,
+      "items": [
+        "Congelá los cambios de precio y stock en la tienda vieja.",
+        "Pasá las últimas ventas y ajustá el stock.",
+        "Hacé una compra real de prueba: pago, envío, factura y mail de confirmación.",
+        "Cargá las redirecciones y apuntá el dominio.",
+        "Mandá y recibí un correo para confirmar que sigue andando.",
+        "Dejá la tienda vieja accesible para el equipo hasta cerrar los pedidos abiertos."
+      ]
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Hacemos [tiendas online y catálogos](/webs-y-catalogos) y las [conectamos](/integraciones) con tu stock y tu facturación. Podemos encargarnos de la migración completa o solo de la parte que te preocupa, como las redirecciones."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Antes de apuntar el dominio",
+    "intro": "Repasá esto con quien haga la migración:",
+    "items": [
+      "El catálogo está cargado y revisé una muestra de cada categoría.",
+      "Las páginas con más visitas tienen su redirección.",
+      "Tengo una copia de la zona DNS y de los pedidos viejos.",
+      "Los registros del correo quedaron fuera del cambio.",
+      "El plan cubre dominio propio y, si hace falta, listas mayoristas.",
+      "Una compra de prueba pasó por pago, envío y factura."
+    ],
+    "closing": "Si algo queda sin marcar, conviene mover la fecha."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Se pierden las posiciones en Google al migrar?",
+        "answer": "Se pierden las de las páginas que quedan en un error. Con el mismo dominio y una redirección 301 por página, lo más probable es que se mantenga buena parte, aunque puede haber movimiento al principio."
+      },
+      {
+        "question": "¿Cuánto tarda la migración?",
+        "answer": "Depende sobre todo del catálogo: cuántos productos hay, si las variantes están ordenadas y cuántas fotos faltan. Mover los datos suele ser la parte corta."
+      },
+      {
+        "question": "¿Qué plan de Tiendanube necesito para vender mayorista?",
+        "answer": "Desde Impulso, que incluye una lista de precios mayorista. Escala permite hasta tres y Evolución no tiene límite, según lo publicado en diciembre de 2026."
+      },
+      {
+        "question": "¿El correo deja de andar si cambio el dominio?",
+        "answer": "No, si solo se cambian los registros de la web y los MX quedan como están."
+      },
+      {
+        "question": "¿Conviene migrar o arreglar WooCommerce?",
+        "answer": "Si el problema es que está lento o desactualizado, a veces alcanza con arreglarlo. Migrar tiene sentido cuando no querés ocuparte de hosting, actualizaciones y seguridad."
+      }
+    ]
+  }
+}

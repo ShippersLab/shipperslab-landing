@@ -6,6 +6,7 @@ import { Wordmark } from "@/components/layout/footer/wordmark";
 import { LanguageToggle } from "@/components/layout/language-toggle";
 import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
 import { TextureButton } from "@/components/ui/button/texture-button";
+import { services } from "@/content/services";
 import { LocalizedLink } from "@/i18n/link";
 import { localizePath } from "@/i18n/paths";
 import { useI18n } from "@/i18n/provider";
@@ -32,7 +33,7 @@ export function Footer() {
   return (
     <footer className="overflow-hidden border-t border-border">
       <div className="mx-auto w-full max-w-content px-4 sm:px-6">
-        <StaggerReveal className="grid gap-12 py-12 sm:grid-cols-[1.4fr_1fr_1fr]">
+        <StaggerReveal className="grid gap-12 py-12 sm:grid-cols-2 lg:grid-cols-[1fr_auto_auto_auto] lg:gap-x-20">
           <div className="flex flex-col gap-4">
             <LocalizedLink
               href="/"
@@ -56,6 +57,18 @@ export function Footer() {
               </a>
             </TextureButton>
           </div>
+
+          <nav
+            aria-label={footer.servicesTitle}
+            className="flex flex-col gap-3 pointer-coarse:gap-0"
+          >
+            <p className={TITLE_CLASS}>{footer.servicesTitle}</p>
+            {services.map((service) => (
+              <LocalizedLink key={service.id} href={service.path} className={LINK_CLASS}>
+                {footer.services[service.id]}
+              </LocalizedLink>
+            ))}
+          </nav>
 
           <nav
             aria-label={footer.exploreTitle}

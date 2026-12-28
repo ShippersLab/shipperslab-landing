@@ -39,6 +39,15 @@ export function ArticleBody({ article }: { article: ArticleContent }) {
               <RichText text={section.closing} />
             </Reveal>
           ) : null}
+          {section.download ? (
+            <Reveal className="not-prose mt-6 flex">
+              <TextureButton asChild variant="secondary" size="round" className="w-fit">
+                <a href={section.download.href} download>
+                  {section.download.label}
+                </a>
+              </TextureButton>
+            </Reveal>
+          ) : null}
           {section.link ? (
             <Reveal className="not-prose mt-6 flex">
               <TextureButton asChild variant="secondary" size="round" className="w-fit">

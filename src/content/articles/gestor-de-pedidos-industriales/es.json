@@ -1,0 +1,194 @@
+{
+  "title": "Gestor de pedidos industriales: qué tiene que resolver",
+  "metaDescription": "Qué pedirle a un gestor de pedidos industriales: listas por cliente, stock comprometido, entregas parciales y producción. Con una planilla para descargar.",
+  "excerpt": "Listas por cliente, stock comprometido, entregas parciales y producción contra pedido. Con una planilla gratis para seguir los pedidos.",
+  "coverAlt": "Un bloque de cuadrados que se reparte en tres entregas, con una parte todavía pendiente en línea punteada",
+  "intro": [
+    "Un pedido de una fábrica o de un mayorista casi nunca se resuelve en el día. El cliente tiene su propia lista de precios, pide cien unidades, se lleva sesenta, y las otras cuarenta dependen de lo que salga de producción.",
+    "Esta guía repasa lo que tiene que resolver un gestor de pedidos industriales y cómo probarlo antes de pagarlo. También hay una planilla para ordenarte mientras decidís. Si recién empezás a ordenar el circuito, leé antes la guía de [gestión de pedidos para pymes](/articulos/sistema-de-gestion-de-pedidos)."
+  ],
+  "sections": [
+    {
+      "title": "En qué se diferencia de un pedido de mostrador",
+      "paragraphs": [
+        "En un comercio, el cliente paga y se lleva la mercadería. Cuando le vendés a otras empresas, el pedido queda abierto durante días o semanas y cambia en el camino."
+      ],
+      "table": {
+        "caption": "Venta de mostrador y pedido industrial, punto por punto",
+        "labelColumn": "Punto",
+        "columns": [
+          "Mostrador",
+          "Fábrica o mayorista"
+        ],
+        "rows": [
+          {
+            "label": "Precio",
+            "cells": [
+              "Uno para todos.",
+              "Depende del cliente, del volumen y de la fecha."
+            ]
+          },
+          {
+            "label": "Entrega",
+            "cells": [
+              "En el momento.",
+              "En una fecha prometida y muchas veces en partes."
+            ]
+          },
+          {
+            "label": "Stock",
+            "cells": [
+              "Lo que hay en el estante.",
+              "Lo que hay, menos lo comprometido, más lo que está en producción."
+            ]
+          },
+          {
+            "label": "Cobro",
+            "cells": [
+              "Al contado o con tarjeta.",
+              "Cuenta corriente, con plazo y límite."
+            ]
+          },
+          {
+            "label": "Documento",
+            "cells": [
+              "Un ticket o una factura.",
+              "Orden de compra, remito y factura, que pueden no coincidir en cantidad."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Lo que tiene que resolver",
+      "paragraphs": [
+        "Estas son las reglas que más se escapan cuando el programa está pensado para un comercio:"
+      ],
+      "items": [
+        "Precio por cliente. Al cargar el pedido sale la lista que le corresponde, con sus descuentos, sin que el vendedor la busque.",
+        "Stock comprometido. Lo que ya prometiste a un cliente deja de estar disponible para el resto.",
+        "Entregas parciales. Cada remito descuenta del pedido y el saldo pendiente queda a la vista.",
+        "Producción contra pedido. Lo que falta pasa a una lista para producir, con su fecha.",
+        "Orden de compra del cliente. El número queda guardado en el pedido, así la factura no vuelve rechazada.",
+        "Cuenta corriente. Antes de confirmar se ve el saldo del cliente y si pasó su límite.",
+        "Fecha prometida. Una lista de lo que vence esta semana, ordenada por urgencia."
+      ]
+    },
+    {
+      "title": "La cuenta que evita vender dos veces lo mismo",
+      "paragraphs": [
+        "El stock físico no alcanza para responder si podés entregar. La cuenta que sirve es: stock físico, menos lo comprometido en pedidos abiertos, más lo que entra de producción antes de la fecha.",
+        "Un ejemplo con números inventados. Hay 200 cajas en el depósito y 150 ya están prometidas. Para el jueves salen 80 de producción. Si alguien pide 100 para mañana, podés entregar 50. Si las necesita el viernes, podés prometer las 100 y te quedan 30."
+      ],
+      "closing": "Pedile a cualquier proveedor que te muestre esa cuenta en pantalla, con tus productos. Si para llegar al número hay que exportar a Excel, el problema sigue ahí."
+    },
+    {
+      "title": "Planilla gratis para seguir los pedidos",
+      "paragraphs": [
+        "Sirve para ordenarte hoy y para saber qué necesitás antes de hablar con un proveedor. Tiene una fila por producto pedido, calcula lo pendiente y el importe, y arma un resumen por estado y por cliente. Funciona en Excel y en Google Sheets."
+      ],
+      "download": {
+        "label": "Descargar la planilla",
+        "href": "/plantillas/seguimiento-de-pedidos.xlsx"
+      }
+    },
+    {
+      "title": "Cómo probar un sistema antes de pagarlo",
+      "paragraphs": [
+        "Las demos salen bien porque usan un pedido simple. Llevá uno difícil:"
+      ],
+      "ordered": true,
+      "items": [
+        "Elegí un pedido real que se haya complicado: precio especial, entrega en dos tandas y un cambio a mitad de camino.",
+        "Cargalo desde cero, con el precio que le corresponde a ese cliente.",
+        "Entregá una parte y fijate dónde aparece lo que falta.",
+        "Cambiá una cantidad después de confirmar y mirá si queda registrado quién lo hizo.",
+        "Buscá qué hay que producir y qué hay que entregar esta semana.",
+        "Pedile a la persona que carga los pedidos todos los días que lo repita sola."
+      ],
+      "closing": "Lo que no se pueda hacer en esa prueba va a terminar en una planilla paralela."
+    },
+    {
+      "title": "Programa ya hecho, ERP o sistema a medida",
+      "paragraphs": [
+        "Los tres pueden andar. Depende de cuántas reglas propias tengas."
+      ],
+      "table": {
+        "caption": "Tres opciones para gestionar pedidos industriales",
+        "labelColumn": "Opción",
+        "columns": [
+          "Conviene cuando",
+          "Ojo con"
+        ],
+        "rows": [
+          {
+            "label": "Programa ya hecho",
+            "cells": [
+              "Vendés de stock y tus precios entran en unas pocas listas.",
+              "Suele quedarse corto con entregas parciales y producción."
+            ]
+          },
+          {
+            "label": "ERP",
+            "cells": [
+              "Necesitás unir pedidos, compras, producción y contabilidad, y hay alguien para llevar la implementación.",
+              "Preguntá el costo de implementarlo aparte del de la licencia."
+            ]
+          },
+          {
+            "label": "Sistema a medida",
+            "cells": [
+              "Tenés reglas propias de precio o producción, o ya probaste un programa y volviste a Excel.",
+              "Arrancá por pedidos y sumá el resto después, con el alcance por escrito."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Cómo te ayudamos",
+      "paragraphs": [
+        "Construimos [sistemas de gestión a medida](/sistemas-de-gestion) y empezamos por la parte que más se desordena. Si ya tenés un sistema de facturación o de stock que funciona, lo conectamos con una [integración](/integraciones).",
+        "Si buena parte de los pedidos llega por chat, seguí con [pedidos por WhatsApp para distribuidoras](/articulos/pedidos-por-whatsapp-para-distribuidoras)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Qué llevar a la primera reunión",
+    "intro": "Con esto a mano, cualquier proveedor puede darte una respuesta concreta:",
+    "items": [
+      "Cuántas listas de precios tengo y qué clientes tienen condiciones especiales.",
+      "Cuántos pedidos abiertos hay hoy y cuántos se entregan en partes.",
+      "Qué productos salen de stock y cuáles se fabrican contra pedido.",
+      "Quién puede cambiar un precio y quién puede confirmar un pedido.",
+      "Qué programa uso para facturar.",
+      "Un pedido real que se haya complicado, con todos sus papeles."
+    ],
+    "closing": "Ese pedido complicado explica más que cualquier lista de requisitos."
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "items": [
+      {
+        "question": "¿Qué es un gestor de pedidos industriales?",
+        "answer": "Es la herramienta que sigue los pedidos de una fábrica o un mayorista desde que entran hasta que se cobran, con precios por cliente, stock comprometido, entregas parciales y producción pendiente."
+      },
+      {
+        "question": "¿Puedo manejarlo con Excel?",
+        "answer": "Con pocos pedidos y una sola persona que carga, sí. Empieza a fallar cuando varias personas tocan el mismo stock o cuando hay muchas entregas parciales abiertas."
+      },
+      {
+        "question": "¿Los vendedores pueden cargar pedidos desde la calle?",
+        "answer": "Sí, si el sistema funciona en el celular. Conviene que vean el stock disponible y la lista del cliente, y que la confirmación quede en manos de administración si hay límites de crédito."
+      },
+      {
+        "question": "¿Se conecta con mi sistema de facturación?",
+        "answer": "Depende de que ese programa permita leer o recibir datos. Es lo primero que hay que revisar, antes de pedir un presupuesto."
+      },
+      {
+        "question": "¿Hace falta controlar también la producción?",
+        "answer": "Al principio alcanza con una lista de lo que falta producir y para cuándo. El detalle de materiales y tiempos se puede sumar después."
+      }
+    ]
+  }
+}

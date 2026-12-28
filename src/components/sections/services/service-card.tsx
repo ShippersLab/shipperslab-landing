@@ -4,10 +4,12 @@ import { motion } from "motion/react";
 
 import { EASE_OUT } from "@/components/sections/services/motion";
 import { ServiceVisual, type ServiceId } from "@/components/sections/services/service-visual";
+import { BlurReveal } from "@/components/ui/animation/blur-reveal";
 import { DiaTextReveal } from "@/components/ui/animation/dia-text-reveal";
 import { StaggerReveal } from "@/components/ui/animation/stagger-reveal";
 import { WordReveal } from "@/components/ui/animation/word-reveal";
-import { CheckIcon } from "@/components/ui/icons";
+import { ArrowUpRightIcon, CheckIcon } from "@/components/ui/icons";
+import { LocalizedLink } from "@/i18n/link";
 import { REDUCED_MOTION_VISIBLE } from "@/lib/animation/motion";
 import { cn } from "@/lib/utils";
 
@@ -18,9 +20,20 @@ type ServiceCardProps = {
   title: string;
   description: string;
   benefits: readonly string[];
+  href: string;
+  linkLabel: string;
 };
 
-export function ServiceCard({ id, index, label, title, description, benefits }: ServiceCardProps) {
+export function ServiceCard({
+  id,
+  index,
+  label,
+  title,
+  description,
+  benefits,
+  href,
+  linkLabel,
+}: ServiceCardProps) {
   const reverse = index % 2 === 1;
 
   return (
@@ -80,6 +93,18 @@ export function ServiceCard({ id, index, label, title, description, benefits }: 
             </li>
           ))}
         </StaggerReveal>
+        <BlurReveal delay={0.8} className="mt-6">
+          <LocalizedLink
+            href={href}
+            className="group inline-flex items-center gap-2 rounded-sm text-base font-medium text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ink pointer-coarse:py-3"
+          >
+            {linkLabel}
+            <ArrowUpRightIcon
+              size={16}
+              className="shrink-0 text-muted transition-colors duration-200 ease-out group-hover:text-ink"
+            />
+          </LocalizedLink>
+        </BlurReveal>
       </div>
     </li>
   );

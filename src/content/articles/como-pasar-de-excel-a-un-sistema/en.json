@@ -1,0 +1,177 @@
+{
+  "title": "How to move from Excel to a management system, step by step",
+  "metaDescription": "How to move from Excel to a management system without losing data: what to clean, what to load first, how to run both and when to close the spreadsheet.",
+  "excerpt": "Which data to clean, what to load first, how to run both in parallel and what to check before closing the spreadsheet.",
+  "coverAlt": "A messy grid passing through three stages until it lines up",
+  "intro": [
+    "You have decided to leave the spreadsheet behind. Now comes the scary part: moving years of data without stopping sales or losing a balance along the way.",
+    "This guide works for any system, bought or custom. If you are still unsure, start with [Excel or a management system?](/articulos/excel-o-sistema-de-gestion)."
+  ],
+  "sections": [
+    {
+      "title": "The full plan",
+      "paragraphs": [
+        "There are five stages. Do not start one until the previous one is closed."
+      ],
+      "table": {
+        "caption": "Stages for moving from Excel to a system",
+        "labelColumn": "Stage",
+        "columns": [
+          "What happens",
+          "It is done when"
+        ],
+        "rows": [
+          {
+            "label": "1. Inventory",
+            "cells": [
+              "Collect every spreadsheet and note who uses it.",
+              "Nobody can think of another one."
+            ]
+          },
+          {
+            "label": "2. Cleanup",
+            "cells": [
+              "One code per product and one record per customer.",
+              "No duplicates or empty codes are left."
+            ]
+          },
+          {
+            "label": "3. Trial load",
+            "cells": [
+              "Load a small part and compare it.",
+              "Totals match the spreadsheet."
+            ]
+          },
+          {
+            "label": "4. Parallel run",
+            "cells": [
+              "Work in the system and use the spreadsheet as a check.",
+              "A full cycle has passed with no unexplained differences."
+            ]
+          },
+          {
+            "label": "5. Close",
+            "cells": [
+              "The spreadsheet becomes read-only.",
+              "Everyone enters data in one place."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "title": "Stage 1: find every spreadsheet",
+      "paragraphs": [
+        "There are always more than you think. Ask everyone on the team and write down:"
+      ],
+      "items": [
+        "Where the file is and who updates it.",
+        "What decision is made by looking at it.",
+        "Which columns are really used.",
+        "Where each piece of data comes from and where it gets copied again.",
+        "Which formulas only one person understands."
+      ],
+      "closing": "Those formulas are often business rules: discounts, commissions, rounding. Write them down in words, because the system will need them."
+    },
+    {
+      "title": "Stage 2: clean before you move",
+      "paragraphs": [
+        "A new system with dirty data gives you the same problems as the spreadsheet. Make a copy of the original file and work on the copy."
+      ],
+      "items": [
+        "Products. One unique code each. \"Screw 6mm\" and \"screw 6 mm\" are the same thing.",
+        "Customers. One record per customer, with the tax ID as a reference when you have it.",
+        "Dates. All in the same format and stored as dates, not text.",
+        "Numbers. No currency sign or unit typed inside the cell.",
+        "Merged cells and colors. If yellow means \"owes money\", that has to be a column.",
+        "What nobody uses. Discontinued products and inactive customers stay in the old file."
+      ]
+    },
+    {
+      "title": "How much history to bring",
+      "paragraphs": [
+        "Moving everything is expensive and hardly anyone looks at it. A split that tends to work:"
+      ],
+      "items": [
+        "Load it. Products, customers, price lists, counted stock, open orders and balances.",
+        "Load it if it is complete. Last year's sales, so you can compare.",
+        "Keep it in the file. Anything older, saved as read-only and backed up."
+      ],
+      "closing": "Before deleting or archiving invoices, ask your accountant how long you have to keep them."
+    },
+    {
+      "title": "Stages 3 and 4: test with real data",
+      "paragraphs": [
+        "Choose one part of the business, such as stock or orders."
+      ],
+      "ordered": true,
+      "items": [
+        "Load twenty products or ten customers and check them one by one.",
+        "Fix the spreadsheet and load again. Doing this two or three times is normal.",
+        "Choose a cut-off date and count stock that day.",
+        "Load everything and compare three numbers: record count, total stock and total balances.",
+        "From that date, every new movement goes into the system.",
+        "At the end of each day, compare with the spreadsheet and note each difference and its cause."
+      ],
+      "closing": "Set an end date for the parallel run. Entering everything twice is tiring, and if it drags on the team goes back to what it knows."
+    },
+    {
+      "title": "What usually goes wrong",
+      "paragraphs": [
+        "This is where many system changes get stuck:"
+      ],
+      "items": [
+        "Changing everything on the same day. If one part fails, the whole business stops.",
+        "Nobody in charge. Someone has to decide when a number does not match.",
+        "Leaving the spreadsheet open. While it can be edited, someone will keep using it.",
+        "Training once. Questions come up with real work, in the second week.",
+        "Starting in high season. Look for the quietest month of the year."
+      ]
+    },
+    {
+      "title": "How we can help",
+      "paragraphs": [
+        "We build [custom management systems](/sistemas-de-gestion), and loading your data is part of the job. We start with one area and support your team through the change.",
+        "To ask for quotes you can compare, continue with [how much a custom system costs](/articulos/cuanto-cuesta-un-sistema-de-gestion-a-medida)."
+      ]
+    }
+  ],
+  "checklist": {
+    "title": "Before closing the spreadsheet",
+    "intro": "Make it read-only when you can tick everything:",
+    "items": [
+      "The number of products and customers matches.",
+      "Stock in the system matches the physical count.",
+      "The sum of customer balances is the same on both sides.",
+      "A full cycle has gone through: order, delivery, invoice and payment.",
+      "Everyone on the team can enter their part without help.",
+      "A copy of the spreadsheet is stored somewhere else."
+    ],
+    "closing": "From that day on, if it is not in the system, it does not exist."
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "question": "Can I import an Excel spreadsheet into a system?",
+        "answer": "Usually yes, if each column holds one type of data and there are no merged cells. Most systems give you a template file to fill in."
+      },
+      {
+        "question": "How long does the change take?",
+        "answer": "It depends on the state of your spreadsheets and how many areas you move. Cleanup tends to take longer than loading, which is why it helps to start with one part."
+      },
+      {
+        "question": "Who should do the cleanup?",
+        "answer": "Someone from the business, because you need to know whether two similar customers are the same one. The vendor can help spot duplicates."
+      },
+      {
+        "question": "Can I keep using Excel for reports?",
+        "answer": "Yes. A good system lets you export. What matters is that data is entered in one place."
+      },
+      {
+        "question": "What if the new system does not work?",
+        "answer": "That is what the parallel run is for: while the spreadsheet is up to date, you can go back without losing anything."
+      }
+    ]
+  }
+}

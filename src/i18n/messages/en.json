@@ -58,10 +58,17 @@
     }
   },
   "footer": {
-    "tagline": "We design and build management systems, integrations, bots and websites for small businesses and shops. Engineers and designers from Argentina.",
+    "tagline": "We design and build custom systems for small businesses and shops. Engineers and designers from Argentina.",
     "call": "Book a call",
     "legal": "Made in Argentina.",
     "servicesTitle": "Services",
+    "services": {
+      "sistemas-de-gestion": "Management systems",
+      "bots-con-ia": "AI bots",
+      "webs-y-catalogos": "Websites and stores",
+      "integraciones": "Integrations",
+      "productos-digitales": "Digital products"
+    },
     "exploreTitle": "Explore",
     "contactTitle": "Contact",
     "message": "Send us a message"
@@ -446,7 +453,8 @@
             "Stock and orders up to date",
             "Every sale recorded as it happens",
             "Role permissions for your team"
-          ]
+          ],
+          "linkLabel": "See management systems"
         },
         {
           "id": "bots",
@@ -457,7 +465,8 @@
             "Serves customers around the clock",
             "Automates repetitive tasks",
             "Pings you when a person is needed"
-          ]
+          ],
+          "linkLabel": "See AI bots"
         },
         {
           "id": "presence",
@@ -468,7 +477,8 @@
             "Landing pages that convert",
             "Online stores and catalogs",
             "Ready for Google and AI agents"
-          ]
+          ],
+          "linkLabel": "See websites and stores"
         },
         {
           "id": "products",
@@ -479,7 +489,8 @@
             "Validation before you invest",
             "One team end to end",
             "A product in use, not a deck"
-          ]
+          ],
+          "linkLabel": "See digital products"
         }
       ],
       "demos": {
